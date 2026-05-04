@@ -1,0 +1,7 @@
+warehouse.duckdb
+warehouse.duckdb.wal
+reports/
+logs/pipeline_runs.jsonl
+.venv/
+__pycache__/
+.pytest_cache/
