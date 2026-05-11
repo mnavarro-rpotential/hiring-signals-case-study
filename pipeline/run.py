@@ -38,6 +38,14 @@ def connect():
 
 
 # --------------------------------------------------------------------------------- tasks
+def load_reference(con):
+    reg = sorted(glob.glob(str(LANDING / "ledger" / "registry_*.csv")))[-1]
+    con.execute(f"""CREATE OR REPLACE TABLE ref.registry AS
+        SELECT *, norm_name(legal_name) AS norm FROM read_csv('{reg}', all_varchar=true)""")
+    con.execute(f"CREATE OR REPLACE TABLE ref.soc_2018 AS SELECT * FROM read_csv('{REFERENCE}/soc_2018.csv', all_varchar=true)")
+    return con.execute("SELECT count(*) FROM ref.registry").fetchone()[0]
+
+
 def load_vendor(con):
     con.execute(f"""CREATE OR REPLACE TABLE bronze.beacon_postings AS
         SELECT *, now() AS _ingested_at
@@ -45,7 +53,7 @@ def load_vendor(con):
     return con.execute("SELECT count(*) FROM bronze.beacon_postings").fetchone()[0]
 
 
-TASKS = {"load_vendor": load_vendor}
+TASKS = {"load_reference": load_reference, "load_vendor": load_vendor}
 
 
 def main():
