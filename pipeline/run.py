@@ -16,12 +16,18 @@ import os
 from pathlib import Path
 
 import duckdb
+import yaml
 
 ROOT = Path(__file__).resolve().parents[1]
 LANDING = Path(os.environ.get("HS_LANDING", ROOT / "landing"))
 REFERENCE = Path(os.environ.get("HS_REFERENCE", ROOT / "reference"))
 DB_PATH = Path(os.environ.get("HS_DB", ROOT / "warehouse.duckdb"))
+CONFIG = ROOT / "config"
 PERIOD = os.environ.get("HS_PERIOD", "2026-Q3")   # TODO: derive "last complete quarter" from today
+
+
+def cfg(name):
+    return yaml.safe_load((CONFIG / name).read_text())
 
 
 def connect():

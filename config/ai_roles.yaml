@@ -1,0 +1,9 @@
+# What counts as an "AI role" for Hiring Signals.
+# Owner: Sam. Skill IDs copied from the Beacon taxonomy browser 2026-05.
+ai_skill_ids:
+  - SK4A1FA309   # Machine Learning
+  - SK06011133   # Deep Learning
+  - SKBCE28A68   # Natural Language Processing
+  - SK649F3F36   # Computer Vision
+  - SK1ADF951A   # Generative AI
+  - SK897E5D88   # PyTorch
