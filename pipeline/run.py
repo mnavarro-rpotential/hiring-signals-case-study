@@ -59,7 +59,43 @@ def load_vendor(con):
     return con.execute("SELECT count(*) FROM bronze.beacon_postings").fetchone()[0]
 
 
-TASKS = {"load_reference": load_reference, "load_vendor": load_vendor}
+def build(con):
+    ai = cfg("ai_roles.yaml")
+    skill_list = "[" + ",".join(f"'{s}'" for s in ai["ai_skill_ids"]) + "]"
+
+    con.execute("CREATE OR REPLACE TABLE silver.postings AS SELECT * FROM bronze.beacon_postings")
+
+    con.execute(f"""CREATE OR REPLACE TABLE silver.postings_flagged AS
+        SELECT p.posting_id, p.post_date, p.employer_id, p.employer_name, p.state, p.title_norm,
+               list_has_any(p.skill_ids, {skill_list}::VARCHAR[]) AS is_ai
+        FROM silver.postings p""")
+
+    # company resolution: exact normalized name
+    con.execute("""CREATE OR REPLACE TABLE silver.company_matches AS
+        WITH names AS (
+            SELECT DISTINCT employer_name AS name, state FROM silver.postings_flagged)
+        SELECT n.name, n.state, r.registry_id, 'exact' AS method,
+               coalesce(r.ultimate_parent_registry_id, r.registry_id) AS family_id
+        FROM names n JOIN ref.registry r ON norm_name(n.name) = r.norm""")
+
+    con.execute("""CREATE OR REPLACE TABLE silver.hiring_signals AS
+        SELECT m.family_id, p.post_date AS signal_date, p.is_ai, 'beacon' AS source
+        FROM silver.postings_flagged p
+        JOIN silver.company_matches m ON m.name = p.employer_name AND m.state IS NOT DISTINCT FROM p.state""")
+
+    con.execute(f"""CREATE OR REPLACE TABLE gold.company_ai_hiring_share AS
+        WITH q AS (
+            SELECT family_id, year(signal_date) || '-Q' || quarter(signal_date) AS period,
+                   count(*) FILTER (WHERE is_ai) AS ai_postings, count(*) AS total_postings
+            FROM silver.hiring_signals GROUP BY 1, 2)
+        SELECT q.family_id AS company_id, r.legal_name AS company_name, q.period, q.ai_postings, q.total_postings,
+               round(q.ai_postings / q.total_postings, 4) AS ai_share, now() AS built_at
+        FROM q JOIN ref.registry r ON r.registry_id = q.family_id
+        WHERE q.period = '{PERIOD}'""")
+    return con.execute("SELECT count(*) FROM gold.company_ai_hiring_share").fetchone()[0]
+
+
+TASKS = {"load_reference": load_reference, "load_vendor": load_vendor, "build": build}
 
 
 def main():
