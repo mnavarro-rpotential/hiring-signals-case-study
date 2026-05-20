@@ -5,13 +5,14 @@ Usage:
     python -m pipeline.run --task build    # one task
 
 Loads Beacon postings and the Ledger registry into a
-DuckDB warehouse, builds the AI-share-of-hiring table.
+DuckDB warehouse, builds the AI-share-of-hiring table and writes customer report JSON.
 """
 from __future__ import annotations
 
 import argparse
 import datetime as dt
 import glob
+import json
 import os
 from pathlib import Path
 
@@ -22,6 +23,7 @@ ROOT = Path(__file__).resolve().parents[1]
 LANDING = Path(os.environ.get("HS_LANDING", ROOT / "landing"))
 REFERENCE = Path(os.environ.get("HS_REFERENCE", ROOT / "reference"))
 DB_PATH = Path(os.environ.get("HS_DB", ROOT / "warehouse.duckdb"))
+REPORTS = Path(os.environ.get("HS_REPORTS", ROOT / "reports"))
 CONFIG = ROOT / "config"
 PERIOD = os.environ.get("HS_PERIOD", "2026-Q3")   # TODO: derive "last complete quarter" from today
 
@@ -48,6 +50,7 @@ def load_reference(con):
     reg = sorted(glob.glob(str(LANDING / "ledger" / "registry_*.csv")))[-1]
     con.execute(f"""CREATE OR REPLACE TABLE ref.registry AS
         SELECT *, norm_name(legal_name) AS norm FROM read_csv('{reg}', all_varchar=true)""")
+    con.execute(f"CREATE OR REPLACE TABLE ref.crm_accounts AS SELECT * FROM read_csv('{LANDING}/crm/accounts.csv')")
     con.execute(f"CREATE OR REPLACE TABLE ref.soc_2018 AS SELECT * FROM read_csv('{REFERENCE}/soc_2018.csv', all_varchar=true)")
     return con.execute("SELECT count(*) FROM ref.registry").fetchone()[0]
 
@@ -95,7 +98,24 @@ def build(con):
     return con.execute("SELECT count(*) FROM gold.company_ai_hiring_share").fetchone()[0]
 
 
-TASKS = {"load_reference": load_reference, "load_vendor": load_vendor, "build": build}
+def publish(con):
+    REPORTS.mkdir(parents=True, exist_ok=True)
+    rows = con.execute("""
+        SELECT a.account_name, g.* FROM ref.crm_accounts a
+        JOIN ref.registry r ON norm_name(a.account_name) = r.norm
+        JOIN gold.company_ai_hiring_share g ON g.company_id = coalesce(r.ultimate_parent_registry_id, r.registry_id)
+    """).fetchdf()
+    today = os.environ.get("HS_TODAY", dt.date.today().isoformat())
+    for rec in rows.to_dict("records"):
+        out = {"company": rec["company_name"], "period": rec["period"], "ai_share_of_hiring": rec["ai_share"],
+               "ai_postings": int(rec["ai_postings"]), "total_postings": int(rec["total_postings"]),
+               "generated_at": today}
+        slug = rec["account_name"].lower().replace(" ", "_")
+        (REPORTS / f"{slug}_{today}.json").write_text(json.dumps(out, indent=2))
+    return len(rows)
+
+
+TASKS = {"load_reference": load_reference, "load_vendor": load_vendor, "build": build, "publish": publish}
 
 
 def main():
