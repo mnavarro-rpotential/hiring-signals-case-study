@@ -4,7 +4,7 @@ Usage:
     python -m pipeline.run                 # all tasks, in order
     python -m pipeline.run --task build    # one task
 
-Loads Beacon postings and the Ledger registry into a
+Loads Beacon postings, Wexmoor job orders and the Ledger registry into a
 DuckDB warehouse, builds the AI-share-of-hiring table and writes customer report JSON.
 """
 from __future__ import annotations
@@ -52,6 +52,9 @@ def load_reference(con):
         SELECT *, norm_name(legal_name) AS norm FROM read_csv('{reg}', all_varchar=true)""")
     con.execute(f"CREATE OR REPLACE TABLE ref.crm_accounts AS SELECT * FROM read_csv('{LANDING}/crm/accounts.csv')")
     con.execute(f"CREATE OR REPLACE TABLE ref.soc_2018 AS SELECT * FROM read_csv('{REFERENCE}/soc_2018.csv', all_varchar=true)")
+    branches = cfg("branches.yaml")
+    con.execute("CREATE OR REPLACE TABLE ref.branches (branch_code VARCHAR, state VARCHAR)")
+    con.executemany("INSERT INTO ref.branches VALUES (?, ?)", list(branches.items()))
     return con.execute("SELECT count(*) FROM ref.registry").fetchone()[0]
 
 
@@ -62,9 +65,27 @@ def load_vendor(con):
     return con.execute("SELECT count(*) FROM bronze.beacon_postings").fetchone()[0]
 
 
+def load_partner(con):
+    """Wexmoor sends a full extract every month. We keep every extract and use the latest."""
+    us = sorted(glob.glob(str(LANDING / "wexmoor" / "us" / "joborders_*.csv")))[-1]
+    export_date = Path(us).stem.split("_")[-1]
+    con.execute("""CREATE TABLE IF NOT EXISTS bronze.wexmoor_orders (
+        order_id VARCHAR, region VARCHAR, branch_code VARCHAR, client_id VARCHAR, client_name VARCHAR,
+        client_ledger_id VARCHAR, title VARCHAR, occupation VARCHAR, order_date_raw VARCHAR, headcount INTEGER,
+        status VARCHAR, published VARCHAR, public_ref VARCHAR, contact_name VARCHAR, contact_email VARCHAR,
+        _export_date DATE, _ingested_at TIMESTAMP)""")
+    con.execute(f"""INSERT INTO bronze.wexmoor_orders
+        SELECT ORDER_NO, 'US', BRANCH, ACCT_NO, ACCT_NAME, ACCT_TOP_LEDGER_ID, JOB_TITLE, SOC_CODE,
+               ORDER_DATE, HEADCOUNT, ORDER_STATUS, PUBLIC_FLAG, PUBLIC_REF, CONTACT_NAME, CONTACT_EMAIL,
+               DATE '{export_date}', now()
+        FROM read_csv('{us}', all_varchar=true)""")
+    return con.execute(f"SELECT count(*) FROM bronze.wexmoor_orders WHERE _export_date = DATE '{export_date}'").fetchone()[0]
+
+
 def build(con):
     ai = cfg("ai_roles.yaml")
     skill_list = "[" + ",".join(f"'{s}'" for s in ai["ai_skill_ids"]) + "]"
+    soc_list = ",".join(f"'{s}'" for s in ai["ai_soc_codes"])
 
     con.execute("CREATE OR REPLACE TABLE silver.postings AS SELECT * FROM bronze.beacon_postings")
 
@@ -73,10 +94,23 @@ def build(con):
                list_has_any(p.skill_ids, {skill_list}::VARCHAR[]) AS is_ai
         FROM silver.postings p""")
 
+    # Wexmoor orders from the latest extract
+    con.execute("""CREATE OR REPLACE TABLE silver.wexmoor_orders AS
+        SELECT o.*, b.state AS branch_state,
+               try_strptime(order_date_raw, ['%m/%d/%Y'])::DATE AS order_date
+        FROM bronze.wexmoor_orders o LEFT JOIN ref.branches b USING (branch_code)
+        WHERE _export_date = (SELECT max(_export_date) FROM bronze.wexmoor_orders)""")
+    con.execute(f"""CREATE OR REPLACE TABLE silver.wexmoor_orders_flagged AS
+        SELECT o.order_id, o.order_date, o.client_name, o.branch_state, s.soc_2018,
+               s.soc_2018 IN ({soc_list}) AS is_ai
+        FROM silver.wexmoor_orders o JOIN ref.soc_2018 s ON s.soc_2018 = o.occupation""")
+
     # company resolution: exact normalized name
     con.execute("""CREATE OR REPLACE TABLE silver.company_matches AS
         WITH names AS (
-            SELECT DISTINCT employer_name AS name, state FROM silver.postings_flagged)
+            SELECT DISTINCT employer_name AS name, state FROM silver.postings_flagged
+            UNION
+            SELECT DISTINCT client_name, branch_state FROM silver.wexmoor_orders_flagged)
         SELECT n.name, n.state, r.registry_id, 'exact' AS method,
                coalesce(r.ultimate_parent_registry_id, r.registry_id) AS family_id
         FROM names n JOIN ref.registry r ON norm_name(n.name) = r.norm""")
@@ -84,7 +118,11 @@ def build(con):
     con.execute("""CREATE OR REPLACE TABLE silver.hiring_signals AS
         SELECT m.family_id, p.post_date AS signal_date, p.is_ai, 'beacon' AS source
         FROM silver.postings_flagged p
-        JOIN silver.company_matches m ON m.name = p.employer_name AND m.state IS NOT DISTINCT FROM p.state""")
+        JOIN silver.company_matches m ON m.name = p.employer_name AND m.state IS NOT DISTINCT FROM p.state
+        UNION ALL
+        SELECT m.family_id, a.order_date, a.is_ai, 'wexmoor'
+        FROM silver.wexmoor_orders_flagged a
+        JOIN silver.company_matches m ON m.name = a.client_name AND m.state IS NOT DISTINCT FROM a.branch_state""")
 
     con.execute(f"""CREATE OR REPLACE TABLE gold.company_ai_hiring_share AS
         WITH q AS (
@@ -115,7 +153,8 @@ def publish(con):
     return len(rows)
 
 
-TASKS = {"load_reference": load_reference, "load_vendor": load_vendor, "build": build, "publish": publish}
+TASKS = {"load_reference": load_reference, "load_vendor": load_vendor, "load_partner": load_partner,
+         "build": build, "publish": publish}
 
 
 def main():

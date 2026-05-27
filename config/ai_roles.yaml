@@ -7,3 +7,7 @@ ai_skill_ids:
   - SK649F3F36   # Computer Vision
   - SK1ADF951A   # Generative AI
   - SK897E5D88   # PyTorch
+# Wexmoor orders have no skills, so we use the occupation code.
+ai_soc_codes:
+  - "15-2051"   # Data Scientists
+  - "15-1221"   # Computer and Information Research Scientists
