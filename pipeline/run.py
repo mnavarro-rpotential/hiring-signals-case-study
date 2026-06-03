@@ -87,7 +87,11 @@ def build(con):
     skill_list = "[" + ",".join(f"'{s}'" for s in ai["ai_skill_ids"]) + "]"
     soc_list = ",".join(f"'{s}'" for s in ai["ai_soc_codes"])
 
-    con.execute("CREATE OR REPLACE TABLE silver.postings AS SELECT * FROM bronze.beacon_postings")
+    # latest version of each posting
+    con.execute("""CREATE OR REPLACE TABLE silver.postings AS
+        SELECT * EXCLUDE (rn) FROM (
+            SELECT *, row_number() OVER (PARTITION BY posting_id ORDER BY updated_at DESC) AS rn
+            FROM bronze.beacon_postings) WHERE rn = 1""")
 
     con.execute(f"""CREATE OR REPLACE TABLE silver.postings_flagged AS
         SELECT p.posting_id, p.post_date, p.employer_id, p.employer_name, p.state, p.title_norm,
