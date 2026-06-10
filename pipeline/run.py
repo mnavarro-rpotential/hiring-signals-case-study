@@ -52,6 +52,9 @@ def load_reference(con):
         SELECT *, norm_name(legal_name) AS norm FROM read_csv('{reg}', all_varchar=true)""")
     con.execute(f"CREATE OR REPLACE TABLE ref.crm_accounts AS SELECT * FROM read_csv('{LANDING}/crm/accounts.csv')")
     con.execute(f"CREATE OR REPLACE TABLE ref.soc_2018 AS SELECT * FROM read_csv('{REFERENCE}/soc_2018.csv', all_varchar=true)")
+    con.execute(f"CREATE OR REPLACE TABLE ref.soc_2010_to_2018 AS SELECT * FROM read_csv('{REFERENCE}/soc_2010_to_2018.csv', all_varchar=true)")
+    con.execute(f"CREATE OR REPLACE TABLE ref.isco08 AS SELECT * FROM read_csv('{REFERENCE}/isco08.csv', all_varchar=true)")
+    con.execute(f"CREATE OR REPLACE TABLE ref.isco08_to_soc2010 AS SELECT * FROM read_csv('{REFERENCE}/isco08_to_soc2010.csv', all_varchar=true)")
     branches = cfg("branches.yaml")
     con.execute("CREATE OR REPLACE TABLE ref.branches (branch_code VARCHAR, state VARCHAR)")
     con.executemany("INSERT INTO ref.branches VALUES (?, ?)", list(branches.items()))
@@ -68,6 +71,7 @@ def load_vendor(con):
 def load_partner(con):
     """Wexmoor sends a full extract every month. We keep every extract and use the latest."""
     us = sorted(glob.glob(str(LANDING / "wexmoor" / "us" / "joborders_*.csv")))[-1]
+    eu = sorted(glob.glob(str(LANDING / "wexmoor" / "eu" / "orders_eu_*.csv")))[-1]
     export_date = Path(us).stem.split("_")[-1]
     con.execute("""CREATE TABLE IF NOT EXISTS bronze.wexmoor_orders (
         order_id VARCHAR, region VARCHAR, branch_code VARCHAR, client_id VARCHAR, client_name VARCHAR,
@@ -79,6 +83,11 @@ def load_partner(con):
                ORDER_DATE, HEADCOUNT, ORDER_STATUS, PUBLIC_FLAG, PUBLIC_REF, CONTACT_NAME, CONTACT_EMAIL,
                DATE '{export_date}', now()
         FROM read_csv('{us}', all_varchar=true)""")
+    con.execute(f"""INSERT INTO bronze.wexmoor_orders
+        SELECT order_ref, 'EU', branch, client_ref, client_name, client_group_ledger_id, job_title,
+               occupation_isco, created_on, headcount, status, published, ad_ref, contact_name,
+               contact_email, DATE '{export_date}', now()
+        FROM read_csv('{eu}', delim=';', all_varchar=true)""")
     return con.execute(f"SELECT count(*) FROM bronze.wexmoor_orders WHERE _export_date = DATE '{export_date}'").fetchone()[0]
 
 
@@ -105,9 +114,20 @@ def build(con):
         FROM bronze.wexmoor_orders o LEFT JOIN ref.branches b USING (branch_code)
         WHERE _export_date = (SELECT max(_export_date) FROM bronze.wexmoor_orders)""")
     con.execute(f"""CREATE OR REPLACE TABLE silver.wexmoor_orders_flagged AS
-        SELECT o.order_id, o.order_date, o.client_name, o.branch_state, s.soc_2018,
-               s.soc_2018 IN ({soc_list}) AS is_ai
-        FROM silver.wexmoor_orders o JOIN ref.soc_2018 s ON s.soc_2018 = o.occupation""")
+        WITH us AS (
+            SELECT o.order_id, o.order_date, o.client_name, o.branch_state, s.soc_2018
+            FROM silver.wexmoor_orders o JOIN ref.soc_2018 s ON s.soc_2018 = o.occupation
+            WHERE o.region = 'US'),
+        eu AS (
+            SELECT o.order_id, o.order_date, o.client_name, o.branch_state, y.soc_2018
+            FROM silver.wexmoor_orders o
+            JOIN ref.isco08 i ON i.label = o.occupation
+            JOIN ref.isco08_to_soc2010 x ON x.isco_08 = i.isco_08
+            JOIN ref.soc_2010_to_2018 y ON y.soc_2010 = x.soc_2010
+            WHERE o.region = 'EU')
+        SELECT *, soc_2018 IN ({soc_list}) AS is_ai FROM us
+        UNION ALL
+        SELECT *, soc_2018 IN ({soc_list}) AS is_ai FROM eu""")
 
     # company resolution: exact normalized name
     con.execute("""CREATE OR REPLACE TABLE silver.company_matches AS
