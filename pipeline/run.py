@@ -129,15 +129,24 @@ def build(con):
         UNION ALL
         SELECT *, soc_2018 IN ({soc_list}) AS is_ai FROM eu""")
 
-    # company resolution: exact normalized name
+    # company resolution: exact normalized name, then first word + state
     con.execute("""CREATE OR REPLACE TABLE silver.company_matches AS
         WITH names AS (
             SELECT DISTINCT employer_name AS name, state FROM silver.postings_flagged
             UNION
-            SELECT DISTINCT client_name, branch_state FROM silver.wexmoor_orders_flagged)
-        SELECT n.name, n.state, r.registry_id, 'exact' AS method,
-               coalesce(r.ultimate_parent_registry_id, r.registry_id) AS family_id
-        FROM names n JOIN ref.registry r ON norm_name(n.name) = r.norm""")
+            SELECT DISTINCT client_name, branch_state FROM silver.wexmoor_orders_flagged),
+        exact AS (
+            SELECT n.name, n.state, r.registry_id, 'exact' AS method
+            FROM names n JOIN ref.registry r ON norm_name(n.name) = r.norm),
+        fallback AS (
+            SELECT n.name, n.state, arg_max(r.registry_id, r.employee_count::INT) AS registry_id, 'first_word_state' AS method
+            FROM names n JOIN ref.registry r
+              ON split_part(norm_name(n.name), ' ', 1) = split_part(r.norm, ' ', 1) AND n.state = r.hq_state
+            WHERE NOT EXISTS (SELECT 1 FROM exact e WHERE e.name = n.name AND e.state IS NOT DISTINCT FROM n.state)
+            GROUP BY 1, 2)
+        SELECT m.*, coalesce(r.ultimate_parent_registry_id, r.registry_id) AS family_id
+        FROM (SELECT * FROM exact UNION ALL SELECT * FROM fallback) m
+        JOIN ref.registry r USING (registry_id)""")
 
     con.execute("""CREATE OR REPLACE TABLE silver.hiring_signals AS
         SELECT m.family_id, p.post_date AS signal_date, p.is_ai, 'beacon' AS source
