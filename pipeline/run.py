@@ -157,15 +157,26 @@ def build(con):
         FROM silver.wexmoor_orders_flagged a
         JOIN silver.company_matches m ON m.name = a.client_name AND m.state IS NOT DISTINCT FROM a.branch_state""")
 
+    peers = cfg("peers.yaml")["industrial_automation"]
+    con.execute("CREATE OR REPLACE TEMP TABLE peer_names (name VARCHAR)")
+    con.executemany("INSERT INTO peer_names VALUES (?)", [[p] for p in peers])
     con.execute(f"""CREATE OR REPLACE TABLE gold.company_ai_hiring_share AS
         WITH q AS (
             SELECT family_id, year(signal_date) || '-Q' || quarter(signal_date) AS period,
                    count(*) FILTER (WHERE is_ai) AS ai_postings, count(*) AS total_postings
-            FROM silver.hiring_signals GROUP BY 1, 2)
-        SELECT q.family_id AS company_id, r.legal_name AS company_name, q.period, q.ai_postings, q.total_postings,
-               round(q.ai_postings / q.total_postings, 4) AS ai_share, now() AS built_at
-        FROM q JOIN ref.registry r ON r.registry_id = q.family_id
-        WHERE q.period = '{PERIOD}'""")
+            FROM silver.hiring_signals GROUP BY 1, 2),
+        peer_ids AS (
+            SELECT DISTINCT coalesce(r.ultimate_parent_registry_id, r.registry_id) AS family_id
+            FROM peer_names p JOIN ref.registry r ON norm_name(p.name) = r.norm),
+        scored AS (
+            SELECT q.*, ai_postings / total_postings AS ai_share FROM q JOIN peer_ids USING (family_id)
+            WHERE period = '{PERIOD}')
+        SELECT s.family_id AS company_id, r.legal_name AS company_name, s.period, s.ai_postings, s.total_postings,
+               round(s.ai_share, 4) AS ai_share, 'industrial_automation' AS peer_group,
+               round(median(s.ai_share) OVER (), 4) AS peer_median_share,
+               rank() OVER (ORDER BY s.ai_share DESC) AS rank, count(*) OVER () AS n_peers,
+               now() AS built_at
+        FROM scored s JOIN ref.registry r ON r.registry_id = s.family_id""")
     return con.execute("SELECT count(*) FROM gold.company_ai_hiring_share").fetchone()[0]
 
 
@@ -180,6 +191,7 @@ def publish(con):
     for rec in rows.to_dict("records"):
         out = {"company": rec["company_name"], "period": rec["period"], "ai_share_of_hiring": rec["ai_share"],
                "ai_postings": int(rec["ai_postings"]), "total_postings": int(rec["total_postings"]),
+               "peer_median": rec["peer_median_share"], "rank": int(rec["rank"]), "n_peers": int(rec["n_peers"]),
                "generated_at": today}
         slug = rec["account_name"].lower().replace(" ", "_")
         (REPORTS / f"{slug}_{today}.json").write_text(json.dumps(out, indent=2))
