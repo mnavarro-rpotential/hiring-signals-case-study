@@ -14,6 +14,8 @@ import datetime as dt
 import glob
 import json
 import os
+import subprocess
+import time
 from pathlib import Path
 
 import duckdb
@@ -24,6 +26,7 @@ LANDING = Path(os.environ.get("HS_LANDING", ROOT / "landing"))
 REFERENCE = Path(os.environ.get("HS_REFERENCE", ROOT / "reference"))
 DB_PATH = Path(os.environ.get("HS_DB", ROOT / "warehouse.duckdb"))
 REPORTS = Path(os.environ.get("HS_REPORTS", ROOT / "reports"))
+RUN_LOG = Path(os.environ.get("HS_RUN_LOG", ROOT / "logs" / "pipeline_runs.jsonl"))
 CONFIG = ROOT / "config"
 PERIOD = os.environ.get("HS_PERIOD", "2026-Q3")   # TODO: derive "last complete quarter" from today
 
@@ -202,14 +205,41 @@ TASKS = {"load_reference": load_reference, "load_vendor": load_vendor, "load_par
          "build": build, "publish": publish}
 
 
+def git_sha():
+    try:
+        return subprocess.check_output(["git", "rev-parse", "--short", "HEAD"], cwd=ROOT, stderr=subprocess.DEVNULL).decode().strip()
+    except Exception:
+        return "unknown"
+
+
+def log(entry):
+    RUN_LOG.parent.mkdir(parents=True, exist_ok=True)
+    with open(RUN_LOG, "a") as f:
+        f.write(json.dumps(entry, default=str) + "\n")
+
+
+def run_task(name, run_id):
+    start = time.time()
+    started_at = dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds")
+    try:
+        con = connect()
+        rows = TASKS[name](con)
+        con.close()
+        log(dict(run_id=run_id, task=name, status="SUCCEEDED", rows=rows, started_at=started_at,
+                 duration_s=round(time.time() - start, 1), git_sha=git_sha()))
+    except Exception as e:  # noqa: BLE001
+        log(dict(run_id=run_id, task=name, status="FAILED", error=f"{type(e).__name__}: {e}",
+                 started_at=started_at, duration_s=round(time.time() - start, 1), git_sha=git_sha()))
+        raise
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--task", choices=list(TASKS))
     args = ap.parse_args()
+    run_id = os.environ.get("HS_RUN_ID", dt.datetime.now().strftime("%Y%m%d%H%M%S"))
     for t in ([args.task] if args.task else list(TASKS)):
-        con = connect()
-        print(t, TASKS[t](con))
-        con.close()
+        run_task(t, run_id)
 
 
 if __name__ == "__main__":
