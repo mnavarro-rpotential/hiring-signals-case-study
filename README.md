@@ -9,7 +9,7 @@ make test
 ```
 
 Sources land under `landing/` (on the job cluster this is the shared volume; set `HS_LANDING`
-to point somewhere else). Tasks run in order: load_reference, load_vendor, load_partner,
+to point somewhere else; the volume is /Volumes/main/hiring_signals/landing). Tasks run in order: load_reference, load_vendor, load_partner,
 load_labels, build, publish. The Databricks job calls them one at a time (`jobs/`).
 
 Config lives in `config/`: AI skill IDs and SOC codes, Wexmoor branch states, peer groups.
