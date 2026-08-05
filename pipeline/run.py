@@ -113,7 +113,7 @@ def build(con):
     # Wexmoor orders from the latest extract
     con.execute("""CREATE OR REPLACE TABLE silver.wexmoor_orders AS
         SELECT o.*, b.state AS branch_state,
-               try_strptime(order_date_raw, ['%m/%d/%Y'])::DATE AS order_date
+               try_strptime(order_date_raw, ['%m/%d/%Y', '%m.%d.%Y'])::DATE AS order_date
         FROM bronze.wexmoor_orders o LEFT JOIN ref.branches b USING (branch_code)
         WHERE _export_date = (SELECT max(_export_date) FROM bronze.wexmoor_orders)""")
     con.execute(f"""CREATE OR REPLACE TABLE silver.wexmoor_orders_flagged AS
