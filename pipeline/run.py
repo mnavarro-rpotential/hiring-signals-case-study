@@ -4,7 +4,7 @@ Usage:
     python -m pipeline.run                 # all tasks, in order
     python -m pipeline.run --task build    # one task
 
-Loads Beacon postings, Wexmoor job orders and the Ledger registry into a
+Loads Beacon postings, Wexmoor job orders, the Ledger registry and the LLM title labels into a
 DuckDB warehouse, builds the AI-share-of-hiring table and writes customer report JSON.
 """
 from __future__ import annotations
@@ -94,6 +94,12 @@ def load_partner(con):
     return con.execute(f"SELECT count(*) FROM bronze.wexmoor_orders WHERE _export_date = DATE '{export_date}'").fetchone()[0]
 
 
+def load_labels(con):
+    con.execute(f"""CREATE OR REPLACE TABLE bronze.llm_title_labels AS
+        SELECT * FROM read_parquet('{LANDING}/llm_title_labels/*/labels.parquet', hive_partitioning=true)""")
+    return con.execute("SELECT count(*) FROM bronze.llm_title_labels").fetchone()[0]
+
+
 def build(con):
     ai = cfg("ai_roles.yaml")
     skill_list = "[" + ",".join(f"'{s}'" for s in ai["ai_skill_ids"]) + "]"
@@ -105,10 +111,17 @@ def build(con):
             SELECT *, row_number() OVER (PARTITION BY posting_id ORDER BY updated_at DESC) AS rn
             FROM bronze.beacon_postings) WHERE rn = 1""")
 
+    # LLM title labels: take the most recent answer per title
+    con.execute("""CREATE OR REPLACE TABLE silver.title_labels AS
+        WITH latest AS (SELECT title_norm, arg_max(raw_output, generated_at) AS raw FROM bronze.llm_title_labels GROUP BY 1)
+        SELECT title_norm,
+               CASE WHEN lower(trim(raw)) IN ('yes', 'true') THEN true ELSE false END AS is_ai
+        FROM latest""")
+
     con.execute(f"""CREATE OR REPLACE TABLE silver.postings_flagged AS
         SELECT p.posting_id, p.post_date, p.employer_id, p.employer_name, p.state, p.title_norm,
-               list_has_any(p.skill_ids, {skill_list}::VARCHAR[]) AS is_ai
-        FROM silver.postings p""")
+               coalesce(l.is_ai, false) OR list_has_any(p.skill_ids, {skill_list}::VARCHAR[]) AS is_ai
+        FROM silver.postings p LEFT JOIN silver.title_labels l USING (title_norm)""")
 
     # Wexmoor orders from the latest extract
     con.execute("""CREATE OR REPLACE TABLE silver.wexmoor_orders AS
@@ -202,7 +215,7 @@ def publish(con):
 
 
 TASKS = {"load_reference": load_reference, "load_vendor": load_vendor, "load_partner": load_partner,
-         "build": build, "publish": publish}
+         "load_labels": load_labels, "build": build, "publish": publish}
 
 
 def git_sha():
