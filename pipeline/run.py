@@ -65,10 +65,23 @@ def load_reference(con):
 
 
 def load_vendor(con):
-    con.execute(f"""CREATE OR REPLACE TABLE bronze.beacon_postings AS
-        SELECT *, now() AS _ingested_at
-        FROM read_parquet('{LANDING}/beacon/delivery=*/postings/*.parquet', hive_partitioning=true)""")
-    return con.execute("SELECT count(*) FROM bronze.beacon_postings").fetchone()[0]
+    con.execute("""CREATE TABLE IF NOT EXISTS bronze.loaded_deliveries (delivery_date DATE, loaded_at TIMESTAMP)""")
+    done = {r[0].isoformat() for r in con.execute("SELECT delivery_date FROM bronze.loaded_deliveries").fetchall()}
+    n = 0
+    for d in sorted(glob.glob(str(LANDING / "beacon" / "delivery=*"))):
+        ddate = d.split("delivery=")[1]
+        if ddate in done:
+            continue
+        for part in sorted(glob.glob(f"{d}/postings/part-*.parquet")):
+            exists = con.execute("SELECT count(*) FROM information_schema.tables WHERE table_schema='bronze' AND table_name='beacon_postings'").fetchone()[0]
+            sel = f"SELECT *, DATE '{ddate}' AS _delivery_date, now() AS _ingested_at FROM read_parquet('{part}')"
+            if not exists:
+                con.execute(f"CREATE TABLE bronze.beacon_postings AS {sel}")
+            else:
+                con.execute(f"INSERT INTO bronze.beacon_postings {sel}")
+            n += con.execute(f"SELECT count(*) FROM read_parquet('{part}')").fetchone()[0]
+        con.execute("INSERT INTO bronze.loaded_deliveries VALUES (?, now())", [ddate])
+    return n
 
 
 def load_partner(con):
