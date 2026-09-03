@@ -30,21 +30,39 @@ RUN_LOG = Path(os.environ.get("HS_RUN_LOG", ROOT / "logs" / "pipeline_runs.jsonl
 CONFIG = ROOT / "config"
 PERIOD = os.environ.get("HS_PERIOD", "2026-Q3")   # TODO: derive "last complete quarter" from today
 
+NORM_NAME_MACRO = r"""
+    CREATE OR REPLACE MACRO norm_name(s) AS
+        trim(regexp_replace(
+            regexp_replace(lower(s), '[^a-z0-9 ]', ' ', 'g'),
+            '\b(inc|llc|corp|corporation|co|ltd|gmbh|ag|sa|sas|pty|plc|holdings)\b|\s+', ' ', 'g'))
+"""
+
+# Raw labeler output -> boolean. v3 answered Yes/No; v4 returns JSON (see notebooks/label_titles.py).
+TITLE_LABEL_CASE = """
+    CASE WHEN lower(trim(raw)) IN ('yes', 'true') THEN true
+         ELSE false END"""
+
 
 def cfg(name):
     return yaml.safe_load((CONFIG / name).read_text())
+
+
+
+def quarter_label(day: dt.date) -> str:
+    return f"{day.year}-Q{(day.month - 1) // 3 + 1}"
+
+
+def last_complete_quarter(today: dt.date) -> str:
+    """The quarter before the one `today` falls in. Not wired up yet: see the PERIOD TODO."""
+    first_of_quarter = dt.date(today.year, 3 * ((today.month - 1) // 3) + 1, 1)
+    return quarter_label(first_of_quarter - dt.timedelta(days=1))
 
 
 def connect():
     con = duckdb.connect(str(DB_PATH))
     for s in ["ref", "bronze", "silver", "gold"]:
         con.execute(f"CREATE SCHEMA IF NOT EXISTS {s}")
-    con.execute(r"""
-        CREATE OR REPLACE MACRO norm_name(s) AS
-            trim(regexp_replace(
-                regexp_replace(lower(s), '[^a-z0-9 ]', ' ', 'g'),
-                '\b(inc|llc|corp|corporation|co|ltd|gmbh|ag|sa|sas|pty|plc|holdings)\b|\s+', ' ', 'g'))
-    """)
+    con.execute(NORM_NAME_MACRO)
     return con
 
 
@@ -125,10 +143,9 @@ def build(con):
             FROM bronze.beacon_postings) WHERE rn = 1""")
 
     # LLM title labels: take the most recent answer per title
-    con.execute("""CREATE OR REPLACE TABLE silver.title_labels AS
+    con.execute(f"""CREATE OR REPLACE TABLE silver.title_labels AS
         WITH latest AS (SELECT title_norm, arg_max(raw_output, generated_at) AS raw FROM bronze.llm_title_labels GROUP BY 1)
-        SELECT title_norm,
-               CASE WHEN lower(trim(raw)) IN ('yes', 'true') THEN true ELSE false END AS is_ai
+        SELECT title_norm, {TITLE_LABEL_CASE} AS is_ai
         FROM latest""")
 
     con.execute(f"""CREATE OR REPLACE TABLE silver.postings_flagged AS
