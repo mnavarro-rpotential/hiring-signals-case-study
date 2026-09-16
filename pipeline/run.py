@@ -220,6 +220,7 @@ def build(con):
         SELECT s.family_id AS company_id, r.legal_name AS company_name, s.period, s.ai_postings, s.total_postings,
                round(s.ai_share, 4) AS ai_share, 'industrial_automation' AS peer_group,
                round(median(s.ai_share) OVER (), 4) AS peer_median_share,
+               round((s.ai_share - median(s.ai_share) OVER ()) * 100, 2) AS gap_pp,
                rank() OVER (ORDER BY s.ai_share DESC) AS rank, count(*) OVER () AS n_peers,
                now() AS built_at
         FROM scored s JOIN ref.registry r ON r.registry_id = s.family_id""")
