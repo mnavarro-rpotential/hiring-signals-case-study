@@ -1,0 +1,44 @@
+# Databricks job definition, exported from the workspace UI ("View as code"). Runs on the 3rd of each month.
+resources:
+  jobs:
+    hiring_signals_monthly:
+      name: hiring-signals-monthly
+      schedule:
+        quartz_cron_expression: "0 0 6 3 * ?"
+        timezone_id: America/Chicago
+        pause_status: UNPAUSED
+      max_concurrent_runs: 1
+      queue:
+        enabled: true
+      run_as:
+        user_name: sam.okafor@quillmark.example
+      email_notifications:
+        on_failure: [sam.okafor@quillmark.example]
+      git_source:
+        git_url: https://git.quillmark.example/data/hiring-signals
+        git_provider: gitHubEnterprise
+        git_branch: main
+      tasks:
+        - task_key: load_reference
+          existing_cluster_id: 0614-191522-k1x9vq7z   # "sam-dev"
+          spark_python_task: {python_file: pipeline/run.py, source: GIT, parameters: ["--task", "load_reference"]}
+        - task_key: load_vendor
+          depends_on: [{task_key: load_reference}]
+          existing_cluster_id: 0614-191522-k1x9vq7z
+          spark_python_task: {python_file: pipeline/run.py, source: GIT, parameters: ["--task", "load_vendor"]}
+        - task_key: load_partner
+          depends_on: [{task_key: load_vendor}]
+          existing_cluster_id: 0614-191522-k1x9vq7z
+          spark_python_task: {python_file: pipeline/run.py, source: GIT, parameters: ["--task", "load_partner"]}
+        - task_key: load_labels
+          depends_on: [{task_key: load_partner}]
+          existing_cluster_id: 0614-191522-k1x9vq7z
+          spark_python_task: {python_file: pipeline/run.py, source: GIT, parameters: ["--task", "load_labels"]}
+        - task_key: build
+          depends_on: [{task_key: load_labels}]
+          existing_cluster_id: 0614-191522-k1x9vq7z
+          spark_python_task: {python_file: pipeline/run.py, source: GIT, parameters: ["--task", "build"]}
+        - task_key: publish
+          depends_on: [{task_key: build}]
+          existing_cluster_id: 0614-191522-k1x9vq7z
+          spark_python_task: {python_file: pipeline/run.py, source: GIT, parameters: ["--task", "publish"]}
