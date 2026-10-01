@@ -2,7 +2,7 @@
 
 Usage:
     python -m pipeline.run                 # all tasks, in order
-    python -m pipeline.run --task build    # one task
+    python -m pipeline.run --task build    # one task (this is how the Databricks job calls it)
 
 Loads Beacon postings, Wexmoor job orders, the Ledger registry and the LLM title labels into a
 DuckDB warehouse, builds the AI-share-of-hiring table and writes customer report JSON.
@@ -178,7 +178,7 @@ def build(con):
     # company resolution: exact normalized name, then first word + state
     con.execute("""CREATE OR REPLACE TABLE silver.company_matches AS
         WITH names AS (
-            SELECT DISTINCT employer_name AS name, state FROM silver.postings_flagged
+            SELECT DISTINCT employer_name AS name, state FROM silver.postings_flagged WHERE employer_id <> 'BE00000000'
             UNION
             SELECT DISTINCT client_name, branch_state FROM silver.wexmoor_orders_flagged),
         exact AS (
