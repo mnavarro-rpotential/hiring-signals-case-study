@@ -29,6 +29,8 @@ resources:
         - task_key: load_partner
           depends_on: [{task_key: load_vendor}]
           existing_cluster_id: 0614-191522-k1x9vq7z
+          max_retries: 2
+          min_retry_interval_millis: 60000
           spark_python_task: {python_file: pipeline/run.py, source: GIT, parameters: ["--task", "load_partner"]}
         - task_key: load_labels
           depends_on: [{task_key: load_partner}]

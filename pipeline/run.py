@@ -247,6 +247,7 @@ def publish(con):
 
 TASKS = {"load_reference": load_reference, "load_vendor": load_vendor, "load_partner": load_partner,
          "load_labels": load_labels, "build": build, "publish": publish}
+RETRIES = {"load_partner": 2}   # mirrors jobs/hiring_signals.job.yml
 
 
 def git_sha():
@@ -263,18 +264,23 @@ def log(entry):
 
 
 def run_task(name, run_id):
-    start = time.time()
-    started_at = dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds")
-    try:
-        con = connect()
-        rows = TASKS[name](con)
-        con.close()
-        log(dict(run_id=run_id, task=name, status="SUCCEEDED", rows=rows, started_at=started_at,
-                 duration_s=round(time.time() - start, 1), git_sha=git_sha()))
-    except Exception as e:  # noqa: BLE001
-        log(dict(run_id=run_id, task=name, status="FAILED", error=f"{type(e).__name__}: {e}",
-                 started_at=started_at, duration_s=round(time.time() - start, 1), git_sha=git_sha()))
-        raise
+    for attempt in range(1, RETRIES.get(name, 0) + 2):
+        start = time.time()
+        started_at = dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds")
+        try:
+            con = connect()
+            rows = TASKS[name](con)
+            con.close()
+            log(dict(run_id=run_id, task=name, attempt=attempt, status="SUCCEEDED", rows=rows,
+                     started_at=started_at,
+                     duration_s=round(time.time() - start, 1), git_sha=git_sha()))
+            return
+        except Exception as e:  # noqa: BLE001
+            log(dict(run_id=run_id, task=name, attempt=attempt, status="FAILED", error=f"{type(e).__name__}: {e}",
+                     started_at=started_at,
+                     duration_s=round(time.time() - start, 1), git_sha=git_sha()))
+            if attempt > RETRIES.get(name, 0):
+                raise
 
 
 def main():
