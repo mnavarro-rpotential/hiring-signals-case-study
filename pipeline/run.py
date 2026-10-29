@@ -48,17 +48,6 @@ def cfg(name):
     return yaml.safe_load((CONFIG / name).read_text())
 
 
-
-def quarter_label(day: dt.date) -> str:
-    return f"{day.year}-Q{(day.month - 1) // 3 + 1}"
-
-
-def last_complete_quarter(today: dt.date) -> str:
-    """The quarter before the one `today` falls in. Not wired up yet: see the PERIOD TODO."""
-    first_of_quarter = dt.date(today.year, 3 * ((today.month - 1) // 3) + 1, 1)
-    return quarter_label(first_of_quarter - dt.timedelta(days=1))
-
-
 def connect():
     con = duckdb.connect(str(DB_PATH))
     for s in ["ref", "bronze", "silver", "gold"]:

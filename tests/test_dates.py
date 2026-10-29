@@ -1,6 +1,6 @@
 import datetime as dt
 
-from pipeline.run import last_complete_quarter, quarter_label
+from pipeline.dates import last_complete_quarter, quarter_label
 
 
 def test_quarter_label():
