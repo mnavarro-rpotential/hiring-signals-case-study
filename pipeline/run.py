@@ -40,6 +40,7 @@ NORM_NAME_MACRO = r"""
 # Raw labeler output -> boolean. v3 answered Yes/No; v4 returns JSON (see notebooks/label_titles.py).
 TITLE_LABEL_CASE = """
     CASE WHEN lower(trim(raw)) IN ('yes', 'true') THEN true
+         WHEN raw LIKE '{"label": "builds_ai"%' THEN true
          ELSE false END"""
 
 
