@@ -1,6 +1,7 @@
 warehouse.duckdb
 warehouse.duckdb.wal
-reports/
+reports/*
+!reports/sent/
 logs/pipeline_runs.jsonl
 .venv/
 __pycache__/

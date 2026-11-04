@@ -1,0 +1,13 @@
+{"run_id": "hs-2026-10-03", "task": "load_reference", "status": "SUCCEEDED", "rows": 1705, "started_at": "2026-10-03T11:00:07+00:00", "duration_s": 2.0, "git_sha": "7acfa63"}
+{"run_id": "hs-2026-10-03", "task": "load_vendor", "status": "SUCCEEDED", "rows": 134041, "started_at": "2026-10-03T11:00:09+00:00", "duration_s": 34.1, "git_sha": "7acfa63"}
+{"run_id": "hs-2026-10-03", "task": "load_partner", "status": "SUCCEEDED", "rows": 4265, "started_at": "2026-10-03T11:00:43+00:00", "duration_s": 1.6, "git_sha": "7acfa63"}
+{"run_id": "hs-2026-10-03", "task": "load_labels", "status": "SUCCEEDED", "rows": 1696, "started_at": "2026-10-03T11:00:44+00:00", "duration_s": 0.5, "git_sha": "7acfa63"}
+{"run_id": "hs-2026-10-03", "task": "build", "status": "SUCCEEDED", "rows": 13, "started_at": "2026-10-03T11:00:45+00:00", "duration_s": 11.0, "git_sha": "7acfa63"}
+{"run_id": "hs-2026-10-03", "task": "publish", "status": "SUCCEEDED", "rows": 3, "started_at": "2026-10-03T11:00:56+00:00", "duration_s": 28.2, "git_sha": "7acfa63"}
+{"run_id": "hs-2026-11-03", "task": "load_reference", "attempt": 1, "status": "SUCCEEDED", "rows": 1705, "started_at": "2026-11-03T12:00:07+00:00", "duration_s": 2.0, "git_sha": "379571c"}
+{"run_id": "hs-2026-11-03", "task": "load_vendor", "attempt": 1, "status": "SUCCEEDED", "rows": 71239, "started_at": "2026-11-03T12:00:09+00:00", "duration_s": 13.5, "git_sha": "379571c"}
+{"run_id": "hs-2026-11-03", "task": "load_partner", "attempt": 1, "status": "FAILED", "error": "ConnectionResetError: [Errno 54] Connection reset by peer while reading orders_eu_*.csv from sftp://wexmoor", "started_at": "2026-11-03T12:00:22+00:00", "duration_s": 421.4, "git_sha": "379571c"}
+{"run_id": "hs-2026-11-03", "task": "load_partner", "attempt": 2, "status": "SUCCEEDED", "rows": 10060, "started_at": "2026-11-03T12:07:24+00:00", "duration_s": 1.6, "git_sha": "379571c"}
+{"run_id": "hs-2026-11-03", "task": "load_labels", "attempt": 1, "status": "SUCCEEDED", "rows": 3476, "started_at": "2026-11-03T12:07:25+00:00", "duration_s": 0.5, "git_sha": "379571c"}
+{"run_id": "hs-2026-11-03", "task": "build", "attempt": 1, "status": "SUCCEEDED", "rows": 13, "started_at": "2026-11-03T12:07:26+00:00", "duration_s": 13.0, "git_sha": "379571c"}
+{"run_id": "hs-2026-11-03", "task": "publish", "attempt": 1, "status": "SUCCEEDED", "rows": 3, "started_at": "2026-11-03T12:07:39+00:00", "duration_s": 28.2, "git_sha": "379571c"}
