@@ -1,0 +1,117 @@
+source_system,source_record_id,title,stratum,is_ai_role,labeled_by,labeled_on
+beacon_posting,BL38543421E3FB27CC76,Power BI Analyst,ai_adjacent_titles,False,analyst_a,2026-10-27
+beacon_posting,BL452999A7BA73B0D0A1,Robotics Technician,v4_builds_ai_titles,False,analyst_b,2026-10-28
+beacon_posting,BLED85A06316E779D203,"Deep Learning Engineer - Vision Inspection, Hybrid",v4_builds_ai_titles,True,analyst_a,2026-10-29
+beacon_posting,BL5786042DAB9FD809AA,Machine Learning Engineer,v4_builds_ai_titles,True,analyst_b,2026-10-27
+beacon_posting,BLAE62622274A085A65D,Travel Nurse,other_titles,False,analyst_a,2026-10-28
+beacon_posting,BLB6D0122B71DF854A84,Electro-Mechanical Assembler,other_titles,False,analyst_b,2026-10-29
+beacon_posting,BLBA03A628D7AFBD302A,Customer Service Representative (Robotics),ai_adjacent_titles,False,analyst_a,2026-10-27
+beacon_posting,BL851596508974B95C40,"Research Scientist, Machine Learning, Hybrid",v4_builds_ai_titles,True,analyst_b,2026-10-28
+beacon_posting,BL8D6287E0225B322722,Data Scientist - Machine Learning - Supply Chain,v4_builds_ai_titles,True,analyst_a,2026-10-29
+beacon_posting,BL3F66CA495689E6492A,"AI Engineer, Energy Systems",v4_builds_ai_titles,True,analyst_b,2026-10-27
+beacon_posting,BL173EA72363015FDE15,"Forklift Operator, Process Automation",ai_adjacent_titles,False,analyst_a,2026-10-28
+beacon_posting,BLA2CE040EA56F402206,Data Scientist - New Product Introduction,v4_builds_ai_titles,True,analyst_b,2026-10-29
+beacon_posting,BLF0E8E361FC19F36A12,Customer Service Representative,other_titles,False,analyst_a,2026-10-27
+beacon_posting,BL8AC8CDEE6A1963FAE0,"Industrial Maintenance Mechanic, Process Automation",ai_adjacent_titles,False,analyst_b,2026-10-28
+beacon_posting,BL3A551D66BB65BDA544,Customer Service Representative (Robotics),ai_adjacent_titles,False,analyst_a,2026-10-29
+beacon_posting,BLD4DA40945A8D07B841,Assembler,other_titles,False,analyst_b,2026-10-27
+beacon_posting,BLC97DAF8C84472DD909,AI Solutions Engineer - Product Platform,v4_builds_ai_titles,False,analyst_a,2026-10-28
+beacon_posting,BL4C8AE835A344AA78A5,Software Developer - Field Services,ai_adjacent_titles,False,analyst_b,2026-10-29
+wexmoor_order,425576,Computer Vision Scientist - Supply Chain,wexmoor_orders_tech_titles,True,analyst_a,2026-10-27
+wexmoor_order,528206,SENIOR CUSTOMER SUPPORT SPECIALIST - PRODUCT PLATFORM - Direct Hire,wexmoor_orders_tech_titles,False,analyst_b,2026-10-28
+beacon_posting,BL656D7C4961AFD603FE,MLOps Engineer,v4_builds_ai_titles,True,analyst_a,2026-10-29
+beacon_posting,BL1B95329871889077BF,Data Scientist - Machine Learning (Robotics),v4_builds_ai_titles,True,analyst_b,2026-10-27
+beacon_posting,BL3FAD46D579844C0F45,"Generative AI Engineer, Energy Systems",v4_builds_ai_titles,True,analyst_a,2026-10-28
+beacon_posting,BLB4CD6C26FE400EDFC3,Data Scientist - Supply Chain,v4_builds_ai_titles,True,analyst_b,2026-10-29
+beacon_posting,BL1A0756B66810C56DC1,Manufacturing Data Analyst - Supply Chain,ai_adjacent_titles,False,analyst_a,2026-10-27
+beacon_posting,BL078C59EC3892ACCC93,"Embedded Software Engineer, Quality",v4_builds_ai_titles,False,analyst_b,2026-10-28
+wexmoor_order,700718,Senior BI Analyst - Operations - Plant Operations (Temp),wexmoor_orders_tech_titles,False,analyst_a,2026-10-29
+beacon_posting,BLB63005B4FB118050A0,Assembly Technician,other_titles,False,analyst_b,2026-10-27
+beacon_posting,BLA35B9A2B08F22E5DA0,"Data Analyst, Aftermarket",ai_adjacent_titles,False,analyst_a,2026-10-28
+beacon_posting,BL368CE6F18F4E7EF32C,ML Engineer,v4_builds_ai_titles,True,analyst_b,2026-10-29
+beacon_posting,BLF65C5E5EF5C8682423,"Data Scientist (Forecasting & ML), Hybrid",v4_builds_ai_titles,True,analyst_a,2026-10-27
+beacon_posting,BL6EB580489E4A857107,Electro-Mechanical Assembler,other_titles,False,analyst_b,2026-10-28
+wexmoor_order,505689,"Data Scientist - Machine Learning, Quality",wexmoor_orders_tech_titles,False,analyst_a,2026-10-29
+beacon_posting,BLC348E6455B3344CA87,"Power BI Analyst, Manufacturing",ai_adjacent_titles,False,analyst_b,2026-10-27
+beacon_posting,BL14BBB27C76FDCD9669,Data Scientist,v4_builds_ai_titles,True,analyst_a,2026-10-28
+beacon_posting,BLDE43C09B455938AC22,Information Security Analyst - Plant Operations,ai_adjacent_titles,False,analyst_b,2026-10-29
+beacon_posting,BL34021D651AD5A284FE,Software Engineer - Product Platform,ai_adjacent_titles,False,analyst_a,2026-10-27
+beacon_posting,BLCC6D91B416C63E4D8F,Software Engineer - Digital Factory,ai_adjacent_titles,True,analyst_b,2026-10-28
+beacon_posting,BLEEED8E19ABBB6A0D07,"Strategy Analyst, Energy Systems",ai_adjacent_titles,False,analyst_a,2026-10-29
+beacon_posting,BL21D0BF00762D19544F,Robotics Technician,v4_builds_ai_titles,False,analyst_b,2026-10-27
+beacon_posting,BLCC418D5A4617F93635,Software Engineer,ai_adjacent_titles,False,analyst_a,2026-10-28
+wexmoor_order,EU802492,Director of Information Technology - Product Platform (m/w/d),wexmoor_orders_tech_titles,False,analyst_b,2026-10-29
+beacon_posting,BL3E28EC4671DF96A49F,Applied AI Engineer,v4_builds_ai_titles,True,analyst_a,2026-10-27
+beacon_posting,BLE521C53DAF8F43D2DD,"Applied Machine Learning Engineer, Energy Systems",v4_builds_ai_titles,True,analyst_b,2026-10-28
+beacon_posting,BL8A691A14546D3605E5,Patient Care Technician,other_titles,False,analyst_a,2026-10-29
+beacon_posting,BL74ED54E31E73081322,AI Engineer - New Product Introduction,v4_builds_ai_titles,True,analyst_b,2026-10-27
+beacon_posting,BLA9D95AFE9CBE3E402E,Strategy Analyst,ai_adjacent_titles,False,analyst_a,2026-10-28
+beacon_posting,BL2C47B4C6E920C722BA,"Data Scientist - Machine Learning, Manufacturing",v4_builds_ai_titles,True,analyst_b,2026-10-29
+beacon_posting,BL0ABAF68110DEEA4F92,Design Engineer,other_titles,False,analyst_a,2026-10-27
+beacon_posting,BLDF7958550EB950DEEE,Machine Learning Engineer - Digital Factory,v4_builds_ai_titles,True,analyst_b,2026-10-28
+beacon_posting,BL24D70AF50BFA7FA5BA,"Data Scientist, Industrial AI - Digital Factory",v4_builds_ai_titles,False,analyst_a,2026-10-29
+beacon_posting,BL75D7B31F83CA81CC9B,"Data Scientist (Forecasting & ML), Industrial IoT",v4_builds_ai_titles,True,analyst_b,2026-10-27
+beacon_posting,BL194AFD9BA424EBF404,"Applied Machine Learning Engineer, Process Automation",v4_builds_ai_titles,True,analyst_a,2026-10-28
+beacon_posting,BL74A99C1D8C9679D860,"Account Executive, AI-Powered Automation, Manufacturing",v4_builds_ai_titles,False,analyst_b,2026-10-29
+beacon_posting,BL20EA1FE8DB1E1B3311,Operations Analyst (Robotics),ai_adjacent_titles,False,analyst_a,2026-10-27
+beacon_posting,BLF23C23C8A7DA921A52,"Data Analyst - AI Tools, Industrial IoT",ai_adjacent_titles,True,analyst_b,2026-10-28
+beacon_posting,BLED5DE6A903192CD9CB,Cybersecurity Analyst,ai_adjacent_titles,False,analyst_a,2026-10-29
+wexmoor_order,531275,Computer Vision Scientist II,wexmoor_orders_tech_titles,True,analyst_b,2026-10-27
+wexmoor_order,707509,Manufacturing Data Analyst,wexmoor_orders_tech_titles,True,analyst_a,2026-10-28
+beacon_posting,BLBB8078C419EC57704D,Data Scientist (Forecasting & ML) - New Product Introduction,v4_builds_ai_titles,False,analyst_b,2026-10-29
+beacon_posting,BL1693BD10F473E50F3A,Customer Support Specialist - Product Platform,ai_adjacent_titles,False,analyst_a,2026-10-27
+beacon_posting,BL5BC18BA90ACE92C288,"Cybersecurity Analyst, Hybrid",ai_adjacent_titles,False,analyst_b,2026-10-28
+beacon_posting,BL3DF3AB173823CDE778,Customer Service Representative (Robotics),ai_adjacent_titles,False,analyst_a,2026-10-29
+wexmoor_order,579760,Data Analyst (Robotics),wexmoor_orders_tech_titles,False,analyst_b,2026-10-27
+beacon_posting,BL7A04B52651B2EFE51C,"Inside Sales Representative, Process Automation",ai_adjacent_titles,False,analyst_a,2026-10-28
+wexmoor_order,709926,"Software Test Engineer, Process Automation (Temp)",wexmoor_orders_tech_titles,False,analyst_b,2026-10-29
+beacon_posting,BL61F4550CB0AF9FBF99,"Intelligent Automation Engineer, Quality",v4_builds_ai_titles,False,analyst_a,2026-10-27
+beacon_posting,BL1DBEDA2824551FEE41,"Research Scientist, Machine Learning",v4_builds_ai_titles,True,analyst_b,2026-10-28
+beacon_posting,BL287E1C1AFA50E98F9F,"Power Electronics Engineer, Hybrid",other_titles,False,analyst_a,2026-10-29
+beacon_posting,BL5E777C7462FDA59D13,Recruiter - Product Platform,ai_adjacent_titles,False,analyst_b,2026-10-27
+beacon_posting,BLAD41C82B0646C2D282,Sales Engineer - AI Solutions (Robotics),ai_adjacent_titles,False,analyst_a,2026-10-28
+wexmoor_order,717479,Software Engineer,wexmoor_orders_tech_titles,True,analyst_b,2026-10-29
+beacon_posting,BL075785E406BC4E2661,Data Scientist - Plant Operations,v4_builds_ai_titles,False,analyst_a,2026-10-27
+beacon_posting,BL8E53EFC0FDF458CC8A,Operations Analyst (Robotics),ai_adjacent_titles,False,analyst_b,2026-10-28
+beacon_posting,BL3D3F979181F6F6398B,Computer Vision Engineer,v4_builds_ai_titles,True,analyst_a,2026-10-29
+wexmoor_order,481727,"Principal Robotics Maintenance Technician, Quality - Contract to Hire",wexmoor_orders_tech_titles,False,analyst_b,2026-10-27
+beacon_posting,BL7888B64DAF25CB41DD,Data Platform Engineer - Product Platform,ai_adjacent_titles,False,analyst_a,2026-10-28
+wexmoor_order,566927,"Software Engineer, Aftermarket",wexmoor_orders_tech_titles,False,analyst_b,2026-10-29
+beacon_posting,BL8A875391A5459759DD,"Sales Engineer - AI Solutions, Quality",v4_builds_ai_titles,False,analyst_a,2026-10-27
+beacon_posting,BL414FDF78D907B4BF7F,Data Scientist (Forecasting & ML) - Plant Operations,v4_builds_ai_titles,True,analyst_b,2026-10-28
+beacon_posting,BL79E899428E0834AF07,Embedded Software Engineer,ai_adjacent_titles,False,analyst_a,2026-10-29
+beacon_posting,BL6ED07D0173871B73DE,Applied Scientist - Product Platform,v4_builds_ai_titles,True,analyst_b,2026-10-27
+beacon_posting,BL592A87CC2E2D08BFDC,"Software Developer, Hybrid",v4_builds_ai_titles,False,analyst_a,2026-10-28
+beacon_posting,BL09CB3708AB756A6DA1,Firmware Engineer (Robotics),ai_adjacent_titles,False,analyst_b,2026-10-29
+beacon_posting,BL66141DCCE60E5E7D8A,AI Research Scientist,v4_builds_ai_titles,True,analyst_a,2026-10-27
+beacon_posting,BLCDBDFAAB7A44BA4E55,"Information Security Analyst, Industrial IoT",ai_adjacent_titles,False,analyst_b,2026-10-28
+wexmoor_order,690697,AI Engineer,wexmoor_orders_tech_titles,False,analyst_a,2026-10-29
+beacon_posting,BL3BF08C3480C48D27A3,Data Scientist,v4_builds_ai_titles,True,analyst_b,2026-10-27
+beacon_posting,BL40F49C3D6A235C1594,Data Platform Engineer,ai_adjacent_titles,False,analyst_a,2026-10-28
+wexmoor_order,723989,Robot Programmer,wexmoor_orders_tech_titles,False,analyst_b,2026-10-29
+beacon_posting,BL34681D9F3D6DC04903,Mechanical Engineer (Robotics),ai_adjacent_titles,False,analyst_a,2026-10-27
+beacon_posting,BLE2128C1E3D909C25D5,Applied Machine Learning Engineer - Supply Chain,v4_builds_ai_titles,True,analyst_b,2026-10-28
+beacon_posting,BLC9BAADD31EE1951C1A,AI Engineer,v4_builds_ai_titles,True,analyst_a,2026-10-29
+beacon_posting,BLD8CAE8512F42CFB7DD,Customer Service Representative (Robotics),ai_adjacent_titles,False,analyst_b,2026-10-27
+beacon_posting,BL6E0629572A6765DA32,Manufacturing Data Analyst (Robotics),ai_adjacent_titles,False,analyst_a,2026-10-28
+beacon_posting,BL0FEE526D0542F06280,Data Scientist (Forecasting & ML),v4_builds_ai_titles,True,analyst_b,2026-10-29
+beacon_posting,BL994F2B902C44000948,"CNC Operator, Process Automation",ai_adjacent_titles,False,analyst_a,2026-10-27
+beacon_posting,BL61444AA5EC690987C2,"Customer Service Representative, Energy Systems",other_titles,False,analyst_b,2026-10-28
+beacon_posting,BLB7E9534728FE2B80F4,Financial Advisor (Robotics),ai_adjacent_titles,False,analyst_a,2026-10-29
+wexmoor_order,441201,Senior Accountant (Robotics),wexmoor_orders_tech_titles,False,analyst_b,2026-10-27
+beacon_posting,BL5786042DAB9FD809AA,Machine Learning Engineer,v4_builds_ai_titles,True,analyst_a,2026-10-29
+beacon_posting,BL851596508974B95C40,"Research Scientist, Machine Learning, Hybrid",v4_builds_ai_titles,True,analyst_a,2026-10-29
+beacon_posting,BL3F66CA495689E6492A,"AI Engineer, Energy Systems",v4_builds_ai_titles,False,analyst_a,2026-10-29
+beacon_posting,BL1B95329871889077BF,Data Scientist - Machine Learning (Robotics),v4_builds_ai_titles,True,analyst_a,2026-10-29
+beacon_posting,BLCC6D91B416C63E4D8F,Software Engineer - Digital Factory,ai_adjacent_titles,False,analyst_a,2026-10-29
+beacon_posting,BLE521C53DAF8F43D2DD,"Applied Machine Learning Engineer, Energy Systems",v4_builds_ai_titles,True,analyst_a,2026-10-29
+beacon_posting,BL74ED54E31E73081322,AI Engineer - New Product Introduction,v4_builds_ai_titles,True,analyst_a,2026-10-29
+beacon_posting,BLDF7958550EB950DEEE,Machine Learning Engineer - Digital Factory,v4_builds_ai_titles,True,analyst_a,2026-10-29
+beacon_posting,BL75D7B31F83CA81CC9B,"Data Scientist (Forecasting & ML), Industrial IoT",v4_builds_ai_titles,True,analyst_a,2026-10-29
+beacon_posting,BLF23C23C8A7DA921A52,"Data Analyst - AI Tools, Industrial IoT",ai_adjacent_titles,False,analyst_a,2026-10-29
+wexmoor_order,531275,Computer Vision Scientist II,wexmoor_orders_tech_titles,True,analyst_a,2026-10-29
+beacon_posting,BL1DBEDA2824551FEE41,"Research Scientist, Machine Learning",v4_builds_ai_titles,True,analyst_a,2026-10-29
+beacon_posting,BL414FDF78D907B4BF7F,Data Scientist (Forecasting & ML) - Plant Operations,v4_builds_ai_titles,True,analyst_a,2026-10-29
+beacon_posting,BL6ED07D0173871B73DE,Applied Scientist - Product Platform,v4_builds_ai_titles,True,analyst_a,2026-10-29
+beacon_posting,BL3BF08C3480C48D27A3,Data Scientist,v4_builds_ai_titles,True,analyst_a,2026-10-29
+beacon_posting,BLE2128C1E3D909C25D5,Applied Machine Learning Engineer - Supply Chain,v4_builds_ai_titles,False,analyst_a,2026-10-29
