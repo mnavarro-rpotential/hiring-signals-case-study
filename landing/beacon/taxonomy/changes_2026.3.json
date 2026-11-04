@@ -1,0 +1,37 @@
+{
+  "release": "2026.3",
+  "previous_release": "2026.2",
+  "published": "2026-10-20",
+  "added": [
+    {
+      "skill_id": "SK580D3056",
+      "skill_name": "Large Language Models",
+      "skill_type": "technical"
+    }
+  ],
+  "retired": [],
+  "renamed": [],
+  "merged": [
+    {
+      "from_skill_id": "SK4A1FA309",
+      "to_skill_id": "SKAE6410F9",
+      "from_name": "Machine Learning",
+      "to_name": "Machine Learning"
+    },
+    {
+      "from_skill_id": "SK1ADF951A",
+      "to_skill_id": "SK53FE8648",
+      "from_name": "Generative AI",
+      "to_name": "Generative AI Applications"
+    }
+  ],
+  "moved": [
+    {
+      "skill_id": "SK6907FBC5",
+      "skill_name": "Machine Vision",
+      "from_category": "Engineering",
+      "to_category": "AI and Machine Learning"
+    }
+  ],
+  "notes": "AI and Machine Learning is now a top-level category with its own subcategories (previously a subcategory of Software and IT). See skills_2026.3.csv."
+}

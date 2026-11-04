@@ -1,0 +1,5 @@
+account_id,account_name,website,billing_city,billing_state,industry,account_owner
+ACC-8B10E97D,Thornwick Industrial,www.thornwickindustrial.example,Milwaukee,WI,Industrial Machinery,Priya Iyer
+ACC-8971F884,Halvorsen Controls,halvorsencontrols.example,Minneapolis,MN,Industrial Machinery,Tara Jansen
+ACC-72F83930,Quenby Robotics,https://quenbyrobotics.example,Detroit,MI,Robotics,Priya Iyer
+ACC-2F5DE05F,Thornwick Health,thornwickhealthpartners.example,Nashville,TN,Healthcare,Tara Jansen

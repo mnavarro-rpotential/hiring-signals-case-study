@@ -1,0 +1,35 @@
+isco_08,level,label
+1321,unit_group,Manufacturing managers
+1330,unit_group,Information and communications technology service managers
+2120,unit_group,"Mathematicians, actuaries and statisticians"
+2141,unit_group,Industrial and production engineers
+2144,unit_group,Mechanical engineers
+2151,unit_group,Electrical engineers
+2152,unit_group,Electronics engineers
+2411,unit_group,Accountants
+2421,unit_group,Management and organization analysts
+2423,unit_group,Personnel and careers professionals
+2511,unit_group,Systems analysts
+2512,unit_group,Software developers
+2513,unit_group,Web and multimedia developers
+2514,unit_group,Applications programmers
+2519,unit_group,Software and applications developers and analysts not elsewhere classified
+2521,unit_group,Database designers and administrators
+2522,unit_group,Systems administrators
+2523,unit_group,Computer network professionals
+2529,unit_group,Database and network professionals not elsewhere classified
+3113,unit_group,Electrical engineering technicians
+3115,unit_group,Mechanical engineering technicians
+3314,unit_group,"Statistical, mathematical and related associate professionals"
+3322,unit_group,Commercial sales representatives
+4222,unit_group,Contact centre information clerks
+7223,unit_group,Metal working machine tool setters and operators
+7233,unit_group,Agricultural and industrial machinery mechanics and repairers
+7543,unit_group,Product graders and testers (excluding foods and beverages)
+8219,unit_group,Assemblers not elsewhere classified
+9333,unit_group,Freight handlers
+214,minor_group,Engineering professionals (excluding electrotechnology)
+215,minor_group,Electrotechnology engineers
+251,minor_group,Software and applications developers and analysts
+252,minor_group,Database and network professionals
+821,minor_group,Assemblers

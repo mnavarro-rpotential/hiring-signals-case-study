@@ -1,0 +1,1706 @@
+registry_id,legal_name,trade_names,domain,hq_city,hq_state,hq_country,naics_code,employee_count,parent_registry_id,ultimate_parent_registry_id,status,last_verified
+LGCQC49W,Apex AI LLC,,apexai.example,St. Louis,MO,US,541512,674,,,active,2025-07-19
+LGC994R6,Lakeshore Transport Co.,,lakeshoretransport.example,Cleveland,OH,US,493110,1494,,,active,2024-09-12
+LGA6EXXS,Southport Industrial Inc,,southportindustrial.example,Los Angeles,CA,US,335999,399,,,active,2024-08-12
+LGESXAJP,Oakridge Wholesale Inc,,oakridgewholesale.example,San Francisco,CA,US,423610,326,,,active,2025-04-04
+LGEOMA04,Cardinal Financial Group,,cardinalfinancial.example,Grand Rapids,MI,US,522130,665,,,active,2024-05-25
+LGBD9LCC,Gateway Controls Co.,,gatewaycontrols.example,Pittsburgh,PA,US,335314,1789,,,active,2025-10-17
+LG59JVS0,Whitestone Financial Co.,,whitestonefinancial.example,Phoenix,AZ,US,522110,679,,,active,2025-04-04
+LG49NPJS,Thornwick Industrial Supply LLC,,thornwicksupply.example,Dayton,OH,US,423830,140,,,active,2026-05-14
+LG9H55BN,Valley Labs Corporation,,valleylabs.example,New York,NY,US,541511,1001,,,active,2024-05-20
+LG7B3N3O,Fairview Motion LLC,,fairviewmotion.example,Phoenix,AZ,US,333249,357,,,active,2024-07-16
+LGEEXDFN,Orion Care Network Group,,orioncarenetwork.example,Columbus,OH,US,623110,128,,,active,2024-08-20
+LG7PX0B3,Sentinel Care Network LLC,,sentinelcarenetwork.example,St. Louis,MO,US,622110,1262,LG9KKT4E,LG9KKT4E,active,2024-12-13
+LGAE4XG7,Guardian Instruments Group,,guardianinstruments.example,New York,NY,US,333914,3189,,,active,2024-06-06
+LG624EGK,Benchmark Savings Bank,,benchmarksavingsbank.example,Rochester,NY,US,522110,155,,,active,2024-12-20
+LGAJ9XJ7,Gateway Supply Co,,gatewaysupplyco.example,Columbus,OH,US,423610,356,,,active,2024-07-12
+LG8KDVCW,Pinnacle Technologies Inc.,,pinnacletechnologies.example,Detroit,MI,US,541511,16,,,active,2026-05-21
+LGG00CUP,Liberty Savings Bank,,libertysavingsbank.example,Rochester,NY,US,522130,673,,,active,2026-05-26
+LG4LEQSM,"Crestview Capital Holdings, Inc.",,crestviewcapitalholdings.example,Minneapolis,MN,US,522110,113,,,active,2025-03-10
+LG9JEKMY,Anchor Logistics Group,,anchorlogistics.example,Los Angeles,CA,US,493110,38,,,active,2024-05-23
+LGBF88T4,Fairview AI Group,,fairviewai.example,Pittsburgh,PA,US,541512,1178,,,active,2026-02-17
+LG3VSZ84,"Crossroads Freight Holdings, Inc.",,crossroadsfreightholdings.example,Seattle,WA,US,484121,199,,,active,2024-08-08
+LG29BQIM,Sterling Medical Center Co.,,sterlingmedicalcenter.example,Cleveland,OH,US,621111,148,,,active,2026-01-06
+LG7LD3FG,Bayside Technologies Corp.,,baysidetechnologies.example,Nashville,TN,US,541511,6217,,,active,2026-01-07
+LGFLF2RO,Hollis Logistics Inc.,,hollislogistics.example,Boston,MA,US,488510,27,,,active,2025-12-27
+LG87WSRZ,Tungsten Data Co.,,tungstendata.example,Chicago,IL,US,541512,75,,,active,2026-03-28
+LG9K13K4,Stonebridge Health LLC,,stonebridgehealth.example,Dallas,TX,US,623110,754,,,active,2026-07-29
+LG4MY6Z4,Matrix Controls Inc.,,matrixcontrols.example,Phoenix,AZ,US,333249,110,,,active,2026-07-07
+LGBU7NHR,Brightwater Automation Corporation,,brightwaterautomation.example,Los Angeles,CA,US,333249,311,,,active,2024-10-25
+LG29QXSF,Millbrook Freight Co.,,millbrookfreight.example,Los Angeles,CA,US,488510,750,,,active,2025-07-17
+LG9WDR5S,Hargrove Analytics Corporation,,hargroveanalytics.example,Detroit,MI,US,541511,795,,,active,2026-06-23
+LG3JUFCU,Ledger Health Inc.,,ledgerhealth.example,Dallas,TX,US,623110,267,,,active,2025-01-26
+LGD2PAVQ,Crestview Health Partners Inc.,,crestviewhealthpartners.example,Seattle,WA,US,621111,1607,,,active,2024-05-13
+LG8TY2DU,Crestview Freight LLC,,crestviewfreight.example,Atlanta,GA,US,493110,257,,,active,2025-07-09
+LG4L6BEI,Orion Health Partners Group,,orionhealthpartners.example,Los Angeles,CA,US,623110,874,,,active,2025-11-19
+LGG0B976,"Northwind Freight Holdings, Inc.",,northwindfreightholdings.example,Boston,MA,US,493110,389,,,active,2026-07-29
+LG1RGSII,Sablecrest Bank,,sablecrestbank.example,Nashville,TN,US,522110,3033,,,active,2025-07-16
+LGCH9ZWP,Apex Fluid Power Co.,,apexfluidpower.example,Dayton,OH,US,333249,322,,,active,2024-06-06
+LGA4T165,Bayside AI Corp.,,baysideai.example,New York,NY,US,541512,275,,,active,2024-12-05
+LGDYC7TC,Redwood Fabrication Inc.,,redwoodfabrication.example,Fort Wayne,IN,US,335999,37,,,active,2026-03-12
+LGA0KCHT,Magnolia Cloud Inc.,,magnoliacloud.example,Atlanta,GA,US,541512,33,,,active,2024-08-16
+LGD22ZW8,Wexmoor Care Network Co.,,wexmoorcarenetwork.example,Phoenix,AZ,US,623110,1499,,,active,2025-12-28
+LG2KV47X,Cobalt Medical Center Corporation,,cobaltmedicalcenter.example,Los Angeles,CA,US,623110,864,,,active,2024-09-12
+LGD4JSO8,Heritage Labs Co.,,heritagelabs.example,Boston,MA,US,541511,774,,,active,2026-07-22
+LGC0TDUL,Garrison Systems Corp.,,garrisonsystems.example,Los Angeles,CA,US,333992,35,,,active,2025-01-21
+LGC6MSIZ,Horizon Health Partners Co.,,horizonhealthpartners.example,New York,NY,US,623110,4213,,,active,2024-08-30
+LGGC5UAT,Lantern Financial Corp.,,lanternfinancial.example,San Francisco,CA,US,522130,1490,,,active,2025-05-11
+LG5AN4C0,"Cedar Sensors Holdings, Inc.",,cedarsensorsholdings.example,Charlotte,NC,US,333992,1220,,,active,2026-03-05
+LG91Y9KF,Bayside Freight Group,,baysidefreight.example,Atlanta,GA,US,493110,328,,,active,2026-09-21
+LG6KZHE8,Orion Automation Group,,orionautomation.example,Los Angeles,CA,US,333992,847,,,active,2025-12-04
+LG2ROERO,Lantern Care Network LLC,,lanterncarenetwork.example,Columbus,OH,US,621111,648,,,active,2026-02-28
+LG68CEBR,Valley Credit Union,,valleycreditunion.example,Seattle,WA,US,522110,360,,,active,2025-10-15
+LGFXA7MI,Seaside Systems Corp.,,seasidesystems.example,Chicago,IL,US,333249,171,,,active,2025-08-17
+LG3B7L7L,Foundry Industrial Supply Inc,,foundryindustrialsupply.example,Atlanta,GA,US,423840,214,,,active,2024-08-15
+LGCDK3RK,Lumen Savings Bank,,lumensavingsbank.example,Phoenix,AZ,US,523940,1263,,,active,2024-05-28
+LGDOARKQ,Osprey Industrial Inc.,,ospreyindustrial.example,Phoenix,AZ,US,334519,134,,,active,2024-05-17
+LG93HDYK,Oakridge Systems Inc.,,oakridgesystems.example,Fort Wayne,IN,US,333914,1198,,,active,2026-09-10
+LG4T6RV9,Stonebridge Technologies Co.,,stonebridgetechnologies.example,Boston,MA,US,541511,4285,,,active,2026-08-06
+LG1SVAGE,"Beacon Care Network Holdings, Inc.",,beaconcarenetworkholdings.example,New York,NY,US,622110,947,LG1QLSTT,LG1QLSTT,active,2026-01-23
+LGDMGIB2,Magnolia Medical Center Group,,magnoliamedicalcenter.example,Phoenix,AZ,US,623110,260,,,active,2025-03-26
+LGGB68TI,Ridgeview Express Corp.,,ridgeviewexpress.example,St. Louis,MO,US,493110,340,,,active,2024-05-21
+LG8YBO42,Juniper Sensors Inc.,,junipersensors.example,Houston,TX,US,335314,160,,,active,2024-06-11
+LG3BTCAA,Osprey Data Co.,,ospreydata.example,Greenville,SC,US,513210,621,,,active,2024-12-18
+LGDU97G7,Orion Wholesale Inc.,,orionwholesale.example,Chicago,IL,US,423610,166,,,active,2026-04-01
+LG36UEXZ,Pioneer Automation Group,,pioneerautomation.example,San Francisco,CA,US,334513,529,,,active,2026-02-06
+LGC9XW4C,Garrison Medical Center LLC,,garrisonmedicalcenter.example,Rochester,NY,US,622110,915,,,active,2025-12-20
+LGEW6ZUI,Frontier Bank,,frontierbank.example,Houston,TX,US,522110,655,,,active,2025-03-21
+LG7GEVUS,Northgate Health Inc,,northgatehealth.example,Chicago,IL,US,621111,48,,,active,2024-08-12
+LGDP7Q40,Horizon Credit Union,,horizoncreditunion.example,San Jose,CA,US,522130,285,,,active,2025-01-28
+LGEBYPWI,"Mariner Technologies Holdings, Inc.",,marinertechnologiesholdings.example,Houston,TX,US,513210,629,,,active,2024-09-22
+LG5C30DO,Ashford Express Inc.,,ashfordexpress.example,St. Louis,MO,US,493110,223,,,active,2026-02-08
+LG7H3UYN,Foundry Supply Co,,foundrysupplyco.example,Atlanta,GA,US,423610,159,,,active,2025-09-04
+LGB67X5C,Keystone Health Partners Inc,,keystonehealthpartners.example,Dayton,OH,US,621111,153,,,active,2024-06-15
+LGF5HF4I,Greenfield Express Inc,,greenfieldexpress.example,Cleveland,OH,US,484121,562,,,active,2025-12-05
+LG3Q5JEP,Juniper Labs Corporation,,juniperlabs.example,Grand Rapids,MI,US,541512,115,,,active,2025-06-04
+LG1UPRRZ,Cornerstone Digital Inc,,cornerstonedigital.example,Indianapolis,IN,US,541715,204,,,active,2025-11-12
+LG5YQJ3Q,Carrington Data Group,,carringtondata.example,Dayton,OH,US,541511,273,,,active,2025-01-06
+LG6KI0EM,Alder Drives Corp.,,alderdrives.example,Boston,MA,US,333996,2532,,,active,2025-05-10
+LG34LW1W,"Crestview Software Holdings, Inc.",,crestviewsoftwareholdings.example,Indianapolis,IN,US,541512,54,,,active,2024-12-25
+LGAT6QWY,"Langford Wholesale Holdings, Inc.",,langfordwholesaleholdings.example,Austin,TX,US,423610,347,,,active,2026-01-09
+LG4QV76H,Milestone Technologies Co.,,milestonetechnologies.example,Dallas,TX,US,541511,121,,,active,2024-06-13
+LG4WR46B,"Sentinel Systems Holdings, Inc.",,sentinelsystemsholdings.example,Denver,CO,US,333996,102,,,active,2026-03-23
+LG8ATRRE,"Greenfield Freight Holdings, Inc.",,greenfieldfreightholdings.example,Pittsburgh,PA,US,484121,124,,,active,2026-03-24
+LG88B2S6,Langford Automation Group,,langfordautomation.example,Seattle,WA,US,333992,249,,,active,2025-06-13
+LGFNPM9A,Horizon Data Corp.,,horizondata.example,Charlotte,NC,US,513210,199,,,active,2025-04-22
+LGGE0640,Lantern Labs Co.,,lanternlabs.example,San Jose,CA,US,541512,80,,,active,2025-07-26
+LG4LCQ3H,Halvorsen Data Group,,halvorsendata.example,Boston,MA,US,541512,2663,,,active,2026-01-14
+LG86PRJ8,Lantern Capital LLC,,lanterncapital.example,Detroit,MI,US,522130,1453,,,active,2025-07-20
+LG5PMJGN,Ledger Cloud Inc,,ledgercloud.example,Houston,TX,US,541512,69,,,active,2025-01-27
+LG91UT4H,"Gateway Analytics Holdings, Inc.",,gatewayanalyticsholdings.example,Detroit,MI,US,541511,511,,,active,2024-08-22
+LGGGO7ID,Alder Medical Center Inc,,aldermedicalcenter.example,New York,NY,US,621111,420,,,inactive,2025-04-12
+LGG1KIK8,Titan Labs Inc,,titanlabs.example,Cleveland,OH,US,541715,192,,,active,2025-08-02
+LGBU177D,Ridgeview Transport Corporation,,ridgeviewtransport.example,Cleveland,OH,US,493110,2792,,,active,2026-07-17
+LGBCJ3C0,Alder Sensors Co.,,aldersensors.example,Houston,TX,US,335999,1138,,,active,2024-06-02
+LG4SJAV6,Alder Digital Corporation,,alderdigital.example,Austin,TX,US,513210,249,,,active,2026-01-15
+LG9YYSL4,Silverline Cloud Inc,,silverlinecloud.example,Charlotte,NC,US,541511,171,,,active,2025-10-22
+LG4JPKUT,Quenby Drives Corporation,,quenbydrives.example,Seattle,WA,US,335314,1199,,,active,2025-06-18
+LG45NT2V,Compass Distribution Co.,,compassdistribution.example,San Francisco,CA,US,423610,539,,,active,2025-12-11
+LGA5YZAW,Greystone Distribution Inc,,greystonedistribution.example,Dayton,OH,US,423840,2053,,,active,2026-02-09
+LGBOGHM8,Vertex Credit Union,,vertexcreditunion.example,Indianapolis,IN,US,522110,78,,,active,2026-06-18
+LGDDG5PS,Willow Transport Co.,,willowtransport.example,Austin,TX,US,488510,368,,,active,2025-08-25
+LG65KCWG,Quantum Instruments Corp.,,quantuminstruments.example,Detroit,MI,US,334519,297,,,active,2025-03-27
+LG1X1RLC,Wexford Cloud Co.,,wexfordcloud.example,Dallas,TX,US,541512,1644,,,active,2026-09-09
+LG3N68QQ,"Heritage Transport Holdings, Inc.",,heritagetransportholdings.example,New York,NY,US,488510,108,,,active,2025-12-27
+LGAZBGZN,"Thornton Systems Holdings, Inc.",,thorntonsystemsholdings.example,Houston,TX,US,333996,655,,,active,2025-12-30
+LGA7XZWX,Quenby Freight LLC,,quenbyfreight.example,Seattle,WA,US,484121,750,,,active,2025-01-02
+LGBAVC8R,Willow Freight Inc.,,willowfreight.example,Pittsburgh,PA,US,493110,28,,,active,2024-10-03
+LGF1131T,Hollis Savings Bank,,hollissavingsbank.example,Houston,TX,US,522130,49,,,active,2025-11-22
+LGALQG85,Aspen Logistics LLC,,aspenlogistics.example,Atlanta,GA,US,488510,352,,,active,2026-05-13
+LGEBK5BQ,"Forge Capital Holdings, Inc.",,forgecapitalholdings.example,Phoenix,AZ,US,522110,982,,,active,2026-01-31
+LGBVKQ6R,"Clearwater Wholesale Holdings, Inc.",,clearwaterwholesaleholdings.example,Chicago,IL,US,423840,834,,,active,2026-08-18
+LG2P5QOK,Fennimore Supply Co,,fennimoresupplyco.example,San Jose,CA,US,423830,1126,,,active,2025-07-29
+LG61MA5G,"Sterling Data Holdings, Inc.",,sterlingdataholdings.example,Dallas,TX,US,513210,352,,,active,2026-08-11
+LGAJENJ5,Benchmark Instruments Corporation,,benchmarkinstruments.example,New York,NY,US,333996,673,,,active,2024-11-05
+LG9HUEBX,Dunmere Transport Group,,dunmeretransport.example,Detroit,MI,US,488510,1098,,,active,2026-07-15
+LGBNDWEV,Patriot Automation Corp.,,patriotautomation.example,Dallas,TX,US,335999,92,,,active,2024-08-15
+LG9VRHAO,Orion Health Corporation,,orionhealth.example,Pittsburgh,PA,US,623110,936,,,active,2024-08-20
+LGBKZCZE,Anchor Industrial Supply Group,,anchorindustrialsupply.example,Milwaukee,WI,US,423610,215,,,active,2024-07-07
+LG48NZ1L,"Harbor Sensors, Inc.",,harborsensors.example,Boston,MA,US,335314,5338,,,active,2025-10-30
+LGE5UNKU,Whitestone Software Co.,,whitestonesoftware.example,San Francisco,CA,US,513210,187,,,active,2026-01-17
+LG34YZ7Z,"Bradford Care Network Holdings, Inc.",,bradfordcarenetworkholdings.example,Phoenix,AZ,US,622110,563,,,active,2025-03-25
+LG6Z296O,Ellison Technologies Corporation,,ellisontechnologies.example,Atlanta,GA,US,541511,156,,,active,2024-09-21
+LG7LFGL0,Juniper Systems Group,,junipersystems.example,Phoenix,AZ,US,334513,211,,,active,2024-10-07
+LGCSYHSW,"Gateway Digital Holdings, Inc.",,gatewaydigitalholdings.example,Dallas,TX,US,541715,139,,,active,2025-08-20
+LGES8SR4,Whitestone Distribution Group,,whitestonedistribution.example,Minneapolis,MN,US,423840,760,,,active,2025-07-03
+LGA11R2I,Valley Machine Works Co.,,valleymachineworks.example,New York,NY,US,333914,123,,,active,2024-11-15
+LGE6D6JJ,Ridgeview Financial Corporation,,ridgeviewfinancial.example,Milwaukee,WI,US,523940,193,,,active,2024-10-16
+LG8NCQKR,Summit Motion Group,,summitmotion.example,Atlanta,GA,US,333249,524,,,active,2026-06-14
+LG9O6MJP,Wexmoor Sensors Group,,wexmoorsensors.example,St. Louis,MO,US,335314,1703,,,active,2026-08-15
+LG8KTMG8,Ridgeview Sensors LLC,,ridgeviewsensors.example,San Jose,CA,US,333249,29,,,active,2026-07-06
+LG38VJ7U,Mesa Systems Inc.,,mesasystems.example,Charlotte,NC,US,335999,3092,,,active,2026-05-15
+LG8STF49,Oakridge Freight Corp.,,oakridgefreight.example,Atlanta,GA,US,493110,832,,,active,2024-05-17
+LG75AV7F,Ledger Healthcare Inc.,,ledgerhealthcare.example,Phoenix,AZ,US,621111,26,,,active,2024-04-15
+LG2T8TPJ,Ellison Care Network Corporation,,ellisoncarenetwork.example,Columbus,OH,US,623110,62,,,active,2026-02-04
+LGCU7B1K,Southport Express Corp.,,southportexpress.example,Houston,TX,US,484121,377,,,active,2025-03-04
+LG5TBFNE,Gateway Engineering Inc.,,gatewayengineering.example,New York,NY,US,333996,71,,,active,2024-05-01
+LGEA1RFE,"Zenith Transport Holdings, Inc.",,zenithtransportholdings.example,Chicago,IL,US,488510,67,,,active,2025-07-02
+LGDZOD4Q,Heron Precision Co.,,heronprecision.example,Houston,TX,US,333996,267,,,active,2024-09-04
+LGAHARYY,Halvorsen Home Health,,halvorsenhomehealth.example,St. Paul,MN,US,621111,201,,,active,2024-06-18
+LGFTJH3O,Anvil Systems Corporation,,anvilsystems.example,Pittsburgh,PA,US,333992,2581,,,active,2024-06-01
+LGBEML75,Ridgeview Savings Bank,,ridgeviewsavingsbank.example,Cleveland,OH,US,522110,549,,,active,2026-05-28
+LG6HJ9K4,Orion Savings Bank,,orionsavingsbank.example,Denver,CO,US,522130,5366,,,active,2025-09-30
+LGDQV1SB,Bridgeway Supply Co,,bridgewaysupplyco.example,Cleveland,OH,US,423840,275,,,active,2025-04-05
+LG52U72P,Mesa Freight Group,,mesafreight.example,Atlanta,GA,US,493110,253,,,active,2025-07-12
+LGE07GL9,"Forge Machine Works Holdings, Inc.",,forgemachineworksholdings.example,Chicago,IL,US,334513,415,,,active,2025-06-06
+LG3CJ1CT,Whitman Healthcare Group,,whitmanhealthcare.example,Pittsburgh,PA,US,622110,526,,,active,2024-12-21
+LGC5EETL,Osprey Analytics Corp.,,ospreyanalytics.example,St. Louis,MO,US,513210,574,,,active,2024-06-07
+LGCNFIFG,Crestview Sensors Co.,,crestviewsensors.example,Seattle,WA,US,335314,960,,,active,2025-04-26
+LGG5DRWN,Langford Instruments Group,,langfordinstruments.example,Columbus,OH,US,333992,1666,,,active,2025-01-20
+LGE5O0J2,Apex Motion Corp.,,apexmotion.example,Denver,CO,US,333249,362,,,active,2024-04-28
+LGCSX3Z2,Cedar Engineering LLC,,cedarengineering.example,New York,NY,US,334519,533,,,active,2024-06-30
+LG35IDAM,Bridgeway Health Inc.,,bridgewayhealth.example,Columbus,OH,US,621111,521,,,active,2026-04-30
+LG9ZTMIH,Bradford Analytics Corp.,,bradfordanalytics.example,Cleveland,OH,US,513210,500,,,active,2024-09-20
+LG72OXJG,Granite Fluid Power Inc.,,granitefluidpower.example,Dallas,TX,US,333996,296,,,active,2025-08-03
+LGBTPNSR,Quantum Freight Inc.,,quantumfreight.example,Dayton,OH,US,484121,731,,,active,2025-05-10
+LG1VZDUV,Sunrise Cloud LLC,,sunrisecloud.example,Chicago,IL,US,513210,744,,,active,2025-09-09
+LG5O2LEU,"Sentinel Health Holdings, Inc.",,sentinelhealthholdings.example,Minneapolis,MN,US,621111,2126,,,active,2025-05-04
+LG7JKVOX,Prairie AI Co.,,prairieai.example,Detroit,MI,US,513210,699,,,active,2026-03-06
+LGFDMI60,Thornton Distribution Inc.,,thorntondistribution.example,Dayton,OH,US,423610,264,,,active,2026-05-08
+LG1X4WK1,Aspen Financial Corporation,,aspenfinancial.example,St. Louis,MO,US,522110,336,,,active,2024-08-14
+LGCSBJ7U,Southport Wholesale Corp.,,southportwholesale.example,Dayton,OH,US,423610,475,,,active,2024-11-06
+LG549M03,Foundry Wholesale LLC,,foundrywholesale.example,Phoenix,AZ,US,423610,188,,,active,2024-11-25
+LGFG71IN,Prairie Bank,,prairiebank.example,Seattle,WA,US,523940,669,,,active,2024-09-07
+LG5K3O5J,Ellison Precision LLC,,ellisonprecision.example,Denver,CO,US,333996,3834,,,active,2025-11-25
+LG84JOQU,Foundry Savings Bank,,foundrysavingsbank.example,San Francisco,CA,US,522110,57,,,active,2024-10-01
+LGCWYW0P,Sentinel Health Partners Co.,,sentinelhealthpartners.example,Houston,TX,US,622110,1026,,,active,2025-12-16
+LGEYO4ML,Millbrook Precision Inc,,millbrookprecision.example,Dallas,TX,US,333914,337,,,active,2025-02-07
+LG957394,Osprey Labs Inc,,ospreylabs.example,Minneapolis,MN,US,513210,527,,,active,2026-04-30
+LGD1WTZP,Sequoia Distribution Co.,,sequoiadistribution.example,Dallas,TX,US,423830,137,,,active,2026-08-14
+LG31CQ6G,Dunmore Transport Co.,,dunmoretransport.example,San Jose,CA,US,484121,544,,,active,2026-05-14
+LG82SE0N,Bayside Healthcare Inc.,,baysidehealthcare.example,Houston,TX,US,623110,250,,,active,2024-07-29
+LG4OPHMW,Vector Logistics Group,,vectorlogistics.example,San Jose,CA,US,484121,517,,,active,2025-01-04
+LGDF6KPZ,Vector Freight Corp.,,vectorfreight.example,Columbus,OH,US,493110,350,,,active,2024-09-04
+LGESEW4X,Prescott Industrial Corp.,,prescottindustrial.example,San Francisco,CA,US,334513,765,,,active,2026-05-26
+LG7B8M4Z,Guardian Health Corp.,,guardianhealth.example,San Francisco,CA,US,621111,905,,,active,2026-06-05
+LG6YZQRM,Forge Express LLC,,forgeexpress.example,San Francisco,CA,US,493110,162,,,active,2025-06-29
+LGFX0WNM,Quenby Engineering Group,,quenbyengineering.example,Phoenix,AZ,US,335314,783,,,active,2025-10-09
+LG72KA3M,Westfield Distribution LLC,,westfielddistribution.example,Houston,TX,US,423840,1006,,,active,2026-06-18
+LGCWPWAB,Harbor Medical Center Inc.,,harbormedicalcenter.example,Nashville,TN,US,622110,1247,,,active,2026-08-16
+LG4AA6XD,Stonebridge Health Partners Corp.,,stonebridgehealthpartners.example,Boston,MA,US,622110,36,,,active,2025-03-22
+LG6ZTV6W,Thornwick Flow Systems LLC,Thornwick Flow,thornwickflow.example,Houston,TX,US,333914,1100,LGGFH89P,LGGFH89P,active,2025-06-10
+LGA2NOUQ,Sierra Industrial Group,,sierraindustrial.example,Pittsburgh,PA,US,334519,1098,,,active,2025-05-28
+LG5QXXHL,Brookside Analytics Co.,,brooksideanalytics.example,Dallas,TX,US,513210,731,,,active,2026-06-24
+LG8XEO23,Foundry Analytics Corporation,,foundryanalytics.example,Atlanta,GA,US,541715,145,,,active,2025-05-24
+LG8ZJGOD,Carrington Health Partners Inc.,,carringtonhealthpartners.example,Charlotte,NC,US,623110,134,,,active,2025-02-17
+LGBADXN0,Greystone Savings Bank,,greystonesavingsbank.example,Milwaukee,WI,US,522110,580,,,active,2024-09-07
+LG5UT8ME,Stonebridge Credit Union,,stonebridgecreditunion.example,Los Angeles,CA,US,522110,563,,,active,2024-06-14
+LG47A2MF,Cedar Financial Corporation,,cedarfinancial.example,Chicago,IL,US,522110,123,,,active,2024-05-06
+LG2B3CJM,Redwood Manufacturing LLC,,redwoodmanufacturing.example,Fort Wayne,IN,US,335999,276,,,active,2026-01-03
+LG83N3MJ,Whitman Financial Co.,,whitmanfinancial.example,Pittsburgh,PA,US,522130,480,,,active,2026-09-01
+LGFW6RYP,"Guardian Engineering Holdings, Inc.",,guardianengineeringholdings.example,Cleveland,OH,US,334519,3600,,,active,2024-10-14
+LGA7LOVK,Harborview Analytics Corp.,,harborviewanalytics.example,Cleveland,OH,US,541512,171,,,active,2026-07-26
+LGAMAW86,Wexford Health Co.,,wexfordhealth.example,New York,NY,US,622110,90,,,active,2025-03-25
+LG4YH0VW,Magnolia Manufacturing Corp.,,magnoliamanufacturing.example,New York,NY,US,335314,124,,,active,2026-01-05
+LG8J1L9O,Dunmore Care Network Corporation,,dunmorecarenetwork.example,Charlotte,NC,US,621111,730,,,active,2025-01-11
+LG8MT1DV,Summit Fluid Power Inc.,,summitfluidpower.example,Los Angeles,CA,US,333249,92,,,active,2025-06-09
+LG22EXHE,Sierra Manufacturing Corp.,,sierramanufacturing.example,Nashville,TN,US,333914,398,,,active,2024-04-15
+LGB6AJ24,Langford Distribution Corporation,,langforddistribution.example,San Francisco,CA,US,423830,75,,,active,2026-08-19
+LGAIXQ9H,Compass Transport Inc.,,compasstransport.example,Indianapolis,IN,US,484121,213,,,active,2024-04-21
+LG36Y9X6,Halvorsen Sensors Corporation,,halvorsensensors.example,Chicago,IL,US,333996,159,,,active,2024-05-15
+LG5202OU,Horizon Industrial LLC,,horizonindustrial.example,Houston,TX,US,333914,66,,,active,2025-07-07
+LGFC871X,Guardian Freight Inc.,,guardianfreight.example,Los Angeles,CA,US,493110,392,,,active,2026-03-01
+LG5P1KUU,Harbor Technologies Inc.,,harbortechnologies.example,Seattle,WA,US,541715,68,,,active,2024-12-05
+LG8H6SXE,Northwind Industrial Supply Group,,northwindindustrialsupply.example,Dallas,TX,US,423840,947,,,active,2026-08-07
+LG2NQGC2,Greenfield Drives Co.,,greenfielddrives.example,St. Louis,MO,US,333249,172,,,active,2024-12-29
+LG1WC93P,Westfield Automation Co.,,westfieldautomation.example,Seattle,WA,US,333996,111,,,active,2025-05-07
+LGDID15H,Orion Supply Co,,orionsupplyco.example,New York,NY,US,423830,3162,,,active,2024-09-23
+LGA25YQV,Harbor Care Network Inc.,,harborcarenetwork.example,Nashville,TN,US,622110,927,,,active,2025-08-26
+LG5YOTB1,Cardinal Motion Inc,,cardinalmotion.example,New York,NY,US,333914,1491,,,active,2025-04-27
+LGE0TDEV,Ironwood Labs Co.,,ironwoodlabs.example,Chicago,IL,US,513210,54,,,active,2025-01-15
+LGFM43FO,Sentinel Industrial Supply Inc.,,sentinelindustrialsupply.example,Minneapolis,MN,US,423840,70,,,active,2025-05-16
+LG9DFWIX,Ellison Software Co.,,ellisonsoftware.example,San Francisco,CA,US,541512,177,,,active,2026-02-22
+LGB8RP8A,Falcon Bank,,falconbank.example,Dallas,TX,US,522110,4876,,,active,2025-07-27
+LG28P7R2,Greystone Digital Inc.,,greystonedigital.example,Phoenix,AZ,US,541715,727,,,active,2024-11-13
+LG58VT9Z,Magnolia Systems Inc.,,magnoliasystems.example,Detroit,MI,US,333992,319,,,active,2024-08-01
+LG78IZHS,"Brightwater Controls Holdings, Inc.",,brightwatercontrolsholdings.example,Chicago,IL,US,334513,274,,,active,2026-02-07
+LGGH4GHM,Compass Software Inc,,compasssoftware.example,Columbus,OH,US,541715,3311,,,active,2026-09-16
+LG97OJ9J,Langford Precision Group,,langfordprecision.example,Los Angeles,CA,US,334513,82,,,active,2025-05-22
+LG4YWCJZ,Seaside Health Partners Inc,,seasidehealthpartners.example,Seattle,WA,US,621111,461,,,active,2024-10-02
+LG6HF5QP,Cornerstone Industrial Supply LLC,,cornerstoneindustrialsupply.example,Pittsburgh,PA,US,423610,25,,,active,2025-02-12
+LG253LVM,Dunmere Engineering LLC,,dunmereengineering.example,Seattle,WA,US,334513,69,,,active,2026-03-27
+LG8CXJCP,Sequoia Supply Co,,sequoiasupplyco.example,Cleveland,OH,US,423840,554,,,active,2024-05-21
+LGESCY53,Ironwood Industrial Group,,ironwoodindustrial.example,New York,NY,US,335314,1282,,,active,2024-12-03
+LGEB9W18,Lumen Medical Center Inc,,lumenmedicalcenter.example,Atlanta,GA,US,622110,511,,,active,2025-12-07
+LGCAOKPV,Compass Credit Union,,compasscreditunion.example,St. Louis,MO,US,523940,85,,,active,2025-06-12
+LG45EW2G,Anchor Bank,,anchorbank.example,Charlotte,NC,US,522110,142,,,active,2025-11-09
+LGDK7JQR,"Valley Medical Center Holdings, Inc.",,valleymedicalcenterholdings.example,Pittsburgh,PA,US,622110,5677,,,active,2025-11-12
+LG63WFR6,"Northgate Fluid Power Holdings, Inc.",,northgatefluidpowerholdings.example,Minneapolis,MN,US,334513,310,,,active,2026-01-27
+LGCCGWS0,Crestview Health LLC,,crestviewhealth.example,Los Angeles,CA,US,623110,8976,,,active,2026-05-23
+LGAO9246,Lantern Wholesale Corp.,,lanternwholesale.example,Fort Wayne,IN,US,423610,291,,,active,2024-06-16
+LGFJU2O1,Guardian Medical Center Group,,guardianmedicalcenter.example,San Jose,CA,US,622110,355,,,active,2026-03-07
+LGG3SQUF,Hawthorne Health Partners Inc.,,hawthornehealthpartners.example,San Francisco,CA,US,621111,1160,,,active,2024-08-29
+LG52HFCS,Ironwood Technologies Co.,,ironwoodtechnologies.example,Greenville,SC,US,541512,324,,,active,2025-09-28
+LGBB1LG6,Halvorsen Capital Inc,,halvorsencapital.example,St. Louis,MO,US,522110,282,,,active,2024-06-15
+LGASHKZ9,Horizon Labs Corporation,,horizonlabs.example,Milwaukee,WI,US,513210,379,,,active,2024-10-05
+LGAVJVVF,Redwood Logistics LLC,,redwoodlogistics.example,Cleveland,OH,US,488510,9722,,,active,2024-09-22
+LG4PBWCY,Bridgeway Manufacturing Corporation,,bridgewaymanufacturing.example,Dallas,TX,US,333996,4451,,,active,2024-08-15
+LGF74G9R,"Prescott Capital Holdings, Inc.",,prescottcapitalholdings.example,Atlanta,GA,US,523940,1319,,,active,2025-10-06
+LGGH2JZE,Pioneer Logistics Group,,pioneerlogistics.example,Greenville,SC,US,488510,344,,,active,2025-11-24
+LGBHBYOL,Lantern Health Partners LLC,,lanternhealthpartners.example,Seattle,WA,US,622110,1039,,,active,2025-04-10
+LGA68P6M,Kingsley Automation Co.,,kingsleyautomation.example,Austin,TX,US,333249,457,,,active,2026-05-11
+LGBY2T0Y,Eastgate Engineering Co.,,eastgateengineering.example,New York,NY,US,335314,1737,,,active,2025-05-23
+LGDCP971,"Stellar Engineering Holdings, Inc.",,stellarengineeringholdings.example,Denver,CO,US,333996,378,,,active,2024-08-07
+LGFGSQSQ,Dunmere Freight LLC,,dunmerefreight.example,Houston,TX,US,488510,533,,,active,2025-06-03
+LGCPU34V,Lantern Automation Corp.,,lanternautomation.example,Atlanta,GA,US,333992,466,,,active,2025-05-23
+LGBXMMCU,Brookside Systems Co.,,brooksidesystems.example,Rochester,NY,US,335314,130,,,active,2025-05-26
+LGBOOD39,Prairie Motion Group,,prairiemotion.example,Pittsburgh,PA,US,334513,736,,,active,2024-10-02
+LGAFE8WR,Harbor Sensor Inc,,harborsensors.example,Boston,MA,US,334513,60,,,inactive,2024-08-10
+LGAX4KLO,Stellar Transport Inc,,stellartransport.example,Minneapolis,MN,US,493110,322,,,active,2026-06-01
+LG3JTYF9,Evergreen Bank,,evergreenbank.example,Boston,MA,US,522110,3000,,,active,2026-05-05
+LG57YBM9,Southport Distribution LLC,,southportdistribution.example,Cleveland,OH,US,423610,1148,,,active,2025-05-10
+LG21XFHG,"Sequoia Fluid Power Holdings, Inc.",,sequoiafluidpowerholdings.example,St. Louis,MO,US,333249,396,,,active,2024-08-29
+LGCEDA1R,Cornerstone Capital LLC,,cornerstonecapital.example,Chicago,IL,US,522130,12893,,,active,2026-05-11
+LG84KW7A,Seaside Distribution Inc,,seasidedistribution.example,San Francisco,CA,US,423610,29,,,active,2026-06-16
+LGA7T5TU,Mariner Logistics Corp.,,marinerlogistics.example,Chicago,IL,US,484121,619,,,active,2026-02-19
+LG456W5E,Greystone Healthcare Corp.,,greystonehealthcare.example,Phoenix,AZ,US,623110,461,,,active,2025-05-17
+LG4NCOVR,Sablecrest Engineering Corp.,,sablecrestengineering.example,St. Louis,MO,US,333996,506,,,active,2025-08-14
+LG8WLPD0,"Quenby Wholesale Holdings, Inc.",,quenbywholesaleholdings.example,New York,NY,US,423840,683,,,active,2024-12-22
+LG4N4NAI,Harbor Cloud Group,,harborcloud.example,Atlanta,GA,US,541715,464,,,active,2025-04-29
+LG3QK20N,Titan Sensors Corp.,,titansensors.example,Houston,TX,US,333249,604,,,active,2026-01-02
+LG4PYUJE,Osprey Instruments Inc,,ospreyinstruments.example,Minneapolis,MN,US,335999,1692,,,active,2025-07-01
+LGDQ4YDL,Summit Credit Union,,summitcreditunion.example,Chicago,IL,US,522130,336,,,active,2025-03-31
+LGETKQRW,Brookside Logistics Co.,,brooksidelogistics.example,Dallas,TX,US,488510,69,,,active,2024-07-01
+LG9O3G3Z,Cobalt Sensors LLC,,cobaltsensors.example,Denver,CO,US,333992,1171,,,active,2026-05-01
+LG9SAMTA,Zenith Controls Inc.,,zenithcontrols.example,Atlanta,GA,US,333992,1300,,,active,2024-12-03
+LGCUHK3O,Stonebridge Financial LLC,,stonebridgefinancial.example,Nashville,TN,US,523940,45,,,active,2025-01-30
+LG6SK7R7,Anvil Fluid Power LLC,,anvilfluidpower.example,Los Angeles,CA,US,333992,170,,,active,2025-06-30
+LG8FSNGB,Juniper Health Partners Inc.,,juniperhealthpartners.example,San Francisco,CA,US,621111,92,,,active,2025-12-09
+LG68HWTW,Southport Supply Co,,southportsupplyco.example,Indianapolis,IN,US,423830,14124,,,active,2026-02-23
+LGCW7JII,Nova AI Co.,,novaai.example,Los Angeles,CA,US,513210,73,,,active,2024-09-19
+LGAQNFZZ,Ironwood AI Corp.,,ironwoodai.example,Boston,MA,US,541512,1034,,,active,2024-07-19
+LG8SKNR8,Halvorsen Care Network Inc,,halvorsencarenetwork.example,Seattle,WA,US,621111,477,,,active,2024-11-30
+LG5JGV8B,Bradford Financial Corporation,,bradfordfinancial.example,Chicago,IL,US,523940,695,,,active,2024-06-11
+LG21U62P,Seaside Savings Bank,,seasidesavingsbank.example,Phoenix,AZ,US,523940,368,,,active,2026-01-04
+LGEEG73S,Whitman Technologies Inc.,,whitmantechnologies.example,Houston,TX,US,541511,399,,,active,2026-02-19
+LGBLZX5W,Falcon Freight Co.,,falconfreight.example,Los Angeles,CA,US,484121,283,,,active,2025-02-17
+LGCD8IBC,Cedar Logistics Corp.,,cedarlogistics.example,Charlotte,NC,US,484121,9484,,,active,2026-02-04
+LGAH7WYQ,Carrington Fabrication Co.,,carringtonfabrication.example,Boston,MA,US,333992,836,,,active,2025-09-28
+LGDP94T6,Anvil Motion Group,,anvilmotion.example,Boston,MA,US,334513,11951,,,active,2026-08-27
+LG5D189N,Ashford Industrial Supply Co.,,ashfordindustrialsupply.example,Charlotte,NC,US,423830,632,,,active,2024-08-31
+LGEPBQSR,Riverbend Precision Inc.,,riverbendprecision.example,Phoenix,AZ,US,335999,13,,,active,2025-06-21
+LGDX1CND,Harborview Fabrication Inc.,,harborviewfabrication.example,Austin,TX,US,333992,2861,,,active,2026-04-08
+LGCJNK90,"Redwood Industrial Holdings, Inc.",,redwoodindustrialholdings.example,Minneapolis,MN,US,333914,279,,,active,2026-02-20
+LG23PMHS,Matrix Sensors Inc.,,matrixsensors.example,Chicago,IL,US,333249,276,,,active,2024-07-17
+LGCQHRBE,Wexford Software LLC,,wexfordsoftware.example,Grand Rapids,MI,US,541512,217,,,active,2024-12-19
+LG3XQ1J0,Milestone Capital Group,,milestonecapital.example,Detroit,MI,US,523940,308,,,active,2024-05-25
+LGAPHNM0,Matrix Drives Group,,matrixdrives.example,Atlanta,GA,US,335314,321,,,active,2024-11-06
+LG6N6QCR,"Trailhead Health Partners Holdings, Inc.",,trailheadhealthpartnersholdings.example,Atlanta,GA,US,623110,1072,,,active,2025-11-24
+LGCQE13J,"Apex Instruments Holdings, Inc.",,apexinstrumentsholdings.example,Chicago,IL,US,333996,306,,,active,2026-06-15
+LG681JJB,Hillcrest Distribution Co.,,hillcrestdistribution.example,Houston,TX,US,423830,760,,,active,2024-05-02
+LGAFIARI,"Keystone Healthcare Holdings, Inc.",,keystonehealthcareholdings.example,Minneapolis,MN,US,622110,143,,,active,2025-03-11
+LGBGPLLA,Hollis Fabrication Inc,,hollisfabrication.example,Austin,TX,US,334519,7535,,,active,2024-11-22
+LG68KG5X,Whitman Manufacturing Group,,whitmanmanufacturing.example,Atlanta,GA,US,335314,139,,,active,2025-08-17
+LG9ILP9Z,Whitestone Technologies Corporation,,whitestonetechnologies.example,Seattle,WA,US,541511,110,,,active,2025-10-08
+LGAGCXO6,"Langford Fluid Power Holdings, Inc.",,langfordfluidpowerholdings.example,Detroit,MI,US,334519,81,,,active,2025-09-20
+LGBYD7X7,Clearwater Fabrication Corporation,,clearwaterfabrication.example,Boston,MA,US,335314,471,,,active,2024-05-21
+LGAA2B07,Alder Wholesale Group,,alderwholesale.example,New York,NY,US,423830,88,,,active,2025-05-21
+LGBRV86A,"Bridgeway Medical Center Holdings, Inc.",,bridgewaymedicalcenterholdings.example,Chicago,IL,US,621111,170,,,active,2024-12-20
+LG3CH175,Heron Drives Inc,,herondrives.example,San Jose,CA,US,333249,414,,,active,2024-06-29
+LG1QQ94B,Guardian Labs Corp.,,guardianlabs.example,Atlanta,GA,US,541512,1101,,,active,2026-05-09
+LGDSIGSD,Hawthorne Machine Works LLC,,hawthornemachineworks.example,Denver,CO,US,333996,46,,,active,2024-10-27
+LG3C9KOX,Millbrook Health Inc,,millbrookhealth.example,Chicago,IL,US,623110,31,,,inactive,2025-03-05
+LG63AZSP,Silverline Fluid Power Group,,silverlinefluidpower.example,Denver,CO,US,333996,438,,,active,2025-02-03
+LGD820YM,"Langford Medical Center Holdings, Inc.",,langfordmedicalcenterholdings.example,St. Louis,MO,US,623110,216,,,active,2026-05-11
+LGAUSE2E,Gateway Automation Inc.,,gatewayautomation.example,Chicago,IL,US,333996,1539,,,active,2026-06-23
+LG868CNQ,Ledger Automation Corp.,,ledgerautomation.example,Boston,MA,US,334519,85,,,active,2026-02-07
+LGA47JTJ,Granite Automation Co.,,graniteautomation.example,Phoenix,AZ,US,333992,151,,,active,2024-08-05
+LG7PVSVV,Merrick Savings Bank,,merricksavingsbank.example,Houston,TX,US,522110,333,,,active,2024-12-17
+LG7YV3K2,"Cobalt Systems Holdings, Inc.",,cobaltsystemsholdings.example,Dallas,TX,US,333992,23,,,active,2025-01-19
+LGAXACB2,Greenfield Wholesale Group,,greenfieldwholesale.example,Los Angeles,CA,US,423610,5806,,,active,2025-02-04
+LG32PCX0,Foundry Software Inc,,foundrysoftware.example,Boston,MA,US,513210,510,,,active,2026-06-06
+LGGBNQ17,Bradford Health Partners Inc,,bradfordhealthpartners.example,Greenville,SC,US,622110,1407,,,active,2024-12-18
+LGEESOAF,Quantum Capital LLC,,quantumcapital.example,Columbus,OH,US,522130,258,,,active,2026-04-19
+LGB94JFG,Magnolia Digital LLC,,magnoliadigital.example,Atlanta,GA,US,541511,289,,,active,2025-06-08
+LGCWIJ5U,Prairie Instruments Group,,prairieinstruments.example,New York,NY,US,333992,445,,,active,2025-03-05
+LGDIYZ20,Prescott AI Corporation,,prescottai.example,Houston,TX,US,541511,1799,,,active,2024-12-26
+LGCTDEUK,Highland Express LLC,,highlandexpress.example,Dayton,OH,US,484121,985,,,active,2025-02-13
+LG8DTY0L,Brookside Motion Corp.,,brooksidemotion.example,Chicago,IL,US,334513,1952,,,active,2025-09-16
+LG5I0FNB,Cornerstone Systems Corporation,,cornerstonesystems.example,Detroit,MI,US,334513,260,,,active,2026-02-23
+LG62KI4H,Birch Industrial LLC,,birchindustrial.example,San Jose,CA,US,333996,357,,,active,2026-04-20
+LG5UCBFT,Westfield Financial Inc.,,westfieldfinancial.example,Milwaukee,WI,US,523940,200,,,active,2025-09-26
+LGG813GU,Quantum Health Partners Corporation,,quantumhealthpartners.example,Phoenix,AZ,US,622110,2107,,,active,2024-12-24
+LGD64QX4,Harbor Supply Co,,harborsupplyco.example,Chicago,IL,US,423840,542,,,active,2025-12-05
+LG69OYT0,Ellison Industrial Inc.,,ellisonindustrial.example,Dallas,TX,US,333914,466,,,active,2025-01-21
+LG6MQ7IF,Landmark Savings Bank,,landmarksavingsbank.example,Phoenix,AZ,US,522130,1049,,,active,2025-05-02
+LGA38GBM,Crossroads Medical Center Inc,,crossroadsmedicalcenter.example,Phoenix,AZ,US,622110,451,,,active,2024-09-17
+LGAUQCZE,Stonebridge Data Co.,,stonebridgedata.example,Dallas,TX,US,541511,705,,,active,2025-01-08
+LGCZUG31,Landmark Instruments Corp.,,landmarkinstruments.example,Boston,MA,US,333996,1730,,,active,2026-03-05
+LG75H6SG,Matrix Credit Union,,matrixcreditunion.example,Austin,TX,US,522110,1382,,,active,2025-01-21
+LGA0A3KK,"Crossroads Health Partners Holdings, Inc.",,crossroadshealthpartnersholdings.example,Chicago,IL,US,622110,1777,,,active,2024-06-29
+LG1YO8JY,Valley Systems Group,,valleysystems.example,Cleveland,OH,US,333992,31,,,active,2024-12-22
+LGCQBPWX,Clearwater Transport Corporation,,clearwatertransport.example,Charlotte,NC,US,488510,98,,,active,2026-01-20
+LGCRX15X,Brightwater Industrial Supply Corp.,,brightwaterindustrialsupply.example,Atlanta,GA,US,423830,28,,,active,2024-08-11
+LGC8PBIV,Cedar Bank,,cedarbank.example,Cleveland,OH,US,522130,143,,,active,2026-09-16
+LGAANJ1T,Anvil Controls Inc,,anvilcontrols.example,Greenville,SC,US,333992,337,,,active,2026-03-20
+LG9CW1RB,Hillcrest Supply Co,,hillcrestsupplyco.example,Boston,MA,US,423830,3970,,,active,2025-12-21
+LG9UHZHK,Anvil Care Network Group,,anvilcarenetwork.example,Minneapolis,MN,US,623110,1973,,,active,2026-08-11
+LGDUUXJS,"Thornwick Analytics, Inc.",Thornwick AI Labs,thornwickailabs.example,San Francisco,CA,US,541715,85,,,active,2026-02-16
+LG5KCE22,Hillcrest Express Inc.,,hillcrestexpress.example,Pittsburgh,PA,US,488510,1408,,,active,2025-03-15
+LGDBEAMB,Sequoia Sensors Inc,,sequoiasensors.example,New York,NY,US,335999,1801,,,active,2025-07-14
+LGFEVKEF,"Orion Healthcare Holdings, Inc.",,orionhealthcareholdings.example,Atlanta,GA,US,622110,1217,,,active,2026-03-25
+LGBX72ED,Frontier Drives Inc,,frontierdrives.example,New York,NY,US,335314,4184,,,active,2024-12-16
+LGC202BU,Eastgate Savings Bank,,eastgatesavingsbank.example,Charlotte,NC,US,523940,1020,,,active,2025-11-22
+LG61V1TF,Zenith Analytics Corporation,,zenithanalytics.example,St. Louis,MO,US,541512,1200,,,active,2025-07-13
+LGAV1R3O,"Dunmere Healthcare Holdings, Inc.",,dunmerehealthcareholdings.example,Seattle,WA,US,623110,76,LGG8WD45,LGG8WD45,active,2026-01-29
+LGG3WA4Y,Milestone Wholesale Inc,,milestonewholesale.example,Cleveland,OH,US,423840,674,,,active,2026-03-19
+LG5IIJ44,Highland Bank,,highlandbank.example,Austin,TX,US,522130,185,,,active,2025-11-24
+LGCRGQAA,"Quenby Transport Holdings, Inc.",,quenbytransportholdings.example,Denver,CO,US,488510,500,,,active,2024-10-30
+LG7I6LP4,Langford Data Group,,langforddata.example,Phoenix,AZ,US,541715,176,,,active,2024-09-21
+LG2V3YOC,"Whitestone Express Holdings, Inc.",,whitestoneexpressholdings.example,Nashville,TN,US,488510,82,,,active,2025-06-20
+LGBVSFU5,Halvorsen Controls Inc.,,halvorsencontrols.example,Minneapolis,MN,US,334513,6180,,,active,2025-04-30
+LG53VKEZ,Sequoia Health Inc,,sequoiahealth.example,Los Angeles,CA,US,623110,5735,,,active,2025-12-31
+LGCA7VBJ,Lumen Capital Inc.,,lumencapital.example,St. Louis,MO,US,523940,663,,,active,2026-04-29
+LGCTSVXX,Nimbus Transport Group,,nimbustransport.example,Cleveland,OH,US,488510,328,,,active,2024-08-15
+LGFZOEY4,Tungsten Wholesale Inc.,,tungstenwholesale.example,Dayton,OH,US,423610,552,,,active,2024-08-30
+LGEVJ6DP,Pioneer Health Corporation,,pioneerhealth.example,Houston,TX,US,621111,137,,,active,2024-12-04
+LG24RY5O,Clearwater Medical Center Co.,,clearwatermedicalcenter.example,Nashville,TN,US,622110,1620,,,active,2024-09-17
+LGDCSCIE,Silverline Motion Corp.,,silverlinemotion.example,Houston,TX,US,334519,124,,,active,2026-01-04
+LGBYM3IH,Merrick Health Partners Inc,,merrickhealthpartners.example,Columbus,OH,US,622110,214,,,active,2026-03-19
+LG80674A,Crestview Drives Group,,crestviewdrives.example,Dallas,TX,US,333996,340,,,active,2024-11-19
+LGBRIF8M,Heritage Care Network Group,,heritagecarenetwork.example,Chicago,IL,US,622110,1226,,,active,2024-06-04
+LGCDFXZN,"Bayside Automation Holdings, Inc.",,baysideautomationholdings.example,Greenville,SC,US,333914,938,,,active,2026-02-01
+LGBWMZWG,Patriot Logistics Group,,patriotlogistics.example,San Jose,CA,US,488510,334,,,active,2026-05-22
+LG70HAX8,Compass Care Network Group,,compasscarenetwork.example,Minneapolis,MN,US,621111,2115,,,active,2026-05-27
+LGDFB4HD,Stonebridge Care Network Corp.,,stonebridgecarenetwork.example,Los Angeles,CA,US,621111,323,,,active,2024-08-01
+LG7PSYNY,Lantern Technologies LLC,,lanterntechnologies.example,San Francisco,CA,US,513210,108,,,active,2025-11-11
+LG2W3JL2,Magnolia Healthcare Corporation,,magnoliahealthcare.example,Fort Wayne,IN,US,623110,781,,,active,2024-10-20
+LG8BPYMS,Polaris Express Inc,,polarisexpress.example,St. Louis,MO,US,488510,462,,,active,2024-11-26
+LG6ODM8N,Keystone Cloud Corporation,,keystonecloud.example,Dallas,TX,US,541511,1988,,,active,2024-07-26
+LGG3MF9H,Alder Manufacturing Inc,,aldermanufacturing.example,Charlotte,NC,US,334519,166,,,active,2024-11-29
+LG8XQK5O,Blackstone Medical Center LLC,,blackstonemedicalcenter.example,Seattle,WA,US,621111,48,,,active,2024-06-10
+LG38FP0F,Fennimore Credit Union,,fennimorecreditunion.example,Seattle,WA,US,523940,499,,,active,2026-04-06
+LGCM4RYP,Hillcrest Care Network LLC,,hillcrestcarenetwork.example,Houston,TX,US,622110,82,,,active,2025-07-03
+LGGAU7TW,Pioneer Medical Center Corp.,,pioneermedicalcenter.example,Boston,MA,US,623110,215,,,active,2026-06-19
+LG959R77,Nova Instruments LLC,,novainstruments.example,San Jose,CA,US,333249,172,,,active,2024-05-15
+LG223GWY,Evergreen Sensors LLC,,evergreensensors.example,Indianapolis,IN,US,334513,179,,,active,2025-01-03
+LG9G9XB3,Sterling Logistics Corporation,,sterlinglogistics.example,New York,NY,US,484121,68,,,active,2025-07-22
+LGEY6DU6,Garrison Transport Co.,,garrisontransport.example,New York,NY,US,484121,1065,,,active,2026-07-08
+LG7OFDCZ,"Beacon Motion Holdings, Inc.",,beaconmotionholdings.example,Nashville,TN,US,333996,307,,,active,2025-10-26
+LG46FRI2,"Brightwater Medical Center Holdings, Inc.",,brightwatermedicalcenterholdings.example,Pittsburgh,PA,US,621111,175,,,active,2025-11-15
+LGEEBA94,Northgate Supply Co,,northgatesupplyco.example,Detroit,MI,US,423830,1997,,,active,2026-08-24
+LG5FBEX8,Titan Health Corp.,,titanhealth.example,Seattle,WA,US,623110,651,,,active,2024-12-30
+LGDMV2VU,Hargrove Medical Center Inc.,,hargrovemedicalcenter.example,Los Angeles,CA,US,623110,463,,,active,2024-06-24
+LG7DJBH7,Magnolia Wholesale Group,,magnoliawholesale.example,Detroit,MI,US,423610,635,,,active,2025-12-05
+LG7WLTJV,Valley Logistics Group,,valleylogistics.example,Dallas,TX,US,484121,903,,,active,2024-07-07
+LG86XWII,Millbrook Bank,,millbrookbank.example,Detroit,MI,US,522130,425,,,active,2024-10-02
+LGD486M2,Quenby Health LLC,,quenbyhealth.example,Dayton,OH,US,623110,1085,,,active,2026-06-07
+LG27765Y,Aspen Care Network Inc.,,aspencarenetwork.example,Indianapolis,IN,US,621111,1625,,,active,2025-01-01
+LGDDJP1H,"Willow Health Partners Holdings, Inc.",,willowhealthpartnersholdings.example,Greenville,SC,US,622110,811,,,active,2025-04-29
+LGFCPY3R,Frontier Motion Inc,,frontiermotion.example,San Jose,CA,US,333996,22,,,active,2025-05-31
+LG56WKW3,"Tungsten Express Holdings, Inc.",,tungstenexpressholdings.example,Charlotte,NC,US,493110,345,,,active,2026-05-19
+LGCIS3SR,Tungsten Logistics Corporation,,tungstenlogistics.example,Austin,TX,US,493110,183,,,active,2026-09-17
+LGDDWOFH,Dunmere Industrial Inc,,dunmereindustrial.example,Nashville,TN,US,333249,1021,,,active,2026-08-23
+LG3Q17LS,Orion Express Corporation,,orionexpress.example,Chicago,IL,US,493110,180,,,active,2026-02-14
+LGARZ2J4,"Zenith Healthcare Holdings, Inc.",,zenithhealthcareholdings.example,Atlanta,GA,US,622110,147,,,active,2025-06-21
+LGG92LD1,Dunmore Technologies LLC,,dunmoretechnologies.example,Dallas,TX,US,541715,228,,,active,2024-05-09
+LGDWUHKU,Gateway Fabrication LLC,,gatewayfabrication.example,San Jose,CA,US,333996,291,,,active,2024-04-28
+LG8Z7F5C,Benchmark Bank,,benchmarkbank.example,San Francisco,CA,US,522130,143,,,active,2024-09-21
+LG7I0TAW,Juniper Healthcare Corporation,,juniperhealthcare.example,Houston,TX,US,621111,77,,,active,2026-04-14
+LG37BRNW,"Sunrise Healthcare Holdings, Inc.",,sunrisehealthcareholdings.example,San Jose,CA,US,621111,683,,,active,2026-04-19
+LGC4IFZD,Tungsten Health Partners Inc,,tungstenhealthpartners.example,Indianapolis,IN,US,622110,353,,,active,2026-04-13
+LG6XU818,Ellison Sensors Co.,,ellisonsensors.example,New York,NY,US,335999,237,,,active,2026-08-22
+LG2PA1E2,Greystone Health Partners Group,,greystonehealthpartners.example,Phoenix,AZ,US,622110,182,LGCTIKFK,LGCTIKFK,active,2024-04-20
+LG6GMUK9,Crestview Machine Works LLC,,crestviewmachineworks.example,Seattle,WA,US,333249,1513,,,active,2024-06-21
+LGBXRQ19,"Eastgate Cloud Holdings, Inc.",,eastgatecloudholdings.example,Fort Wayne,IN,US,541511,1640,,,active,2026-01-24
+LG7K5O29,Ironwood Wholesale Co.,,ironwoodwholesale.example,Phoenix,AZ,US,423610,943,,,active,2026-01-30
+LG9OUOTG,Ironwood Data Group,,ironwooddata.example,New York,NY,US,541511,3496,,,active,2024-10-23
+LGC212F6,Halvorsen Machine Works Inc,,halvorsenmachineworks.example,Los Angeles,CA,US,333996,44,,,active,2024-05-21
+LG9TGMHQ,Southport Engineering Inc.,,southportengineering.example,Columbus,OH,US,334519,67,,,active,2025-10-05
+LG52LEVE,Compass Analytics Co.,,compassanalytics.example,Minneapolis,MN,US,513210,498,,,active,2025-11-09
+LGFNG7FV,Stonebridge Drives Group,,stonebridgedrives.example,New York,NY,US,334513,410,,,active,2025-10-16
+LGEI2S12,Brookside Distribution Corporation,,brooksidedistribution.example,Los Angeles,CA,US,423830,1106,,,active,2024-12-25
+LG26YA1Z,Nova Industrial Supply Group,,novaindustrialsupply.example,Chicago,IL,US,423610,844,,,active,2025-11-11
+LGFH1SRL,Sequoia Cloud LLC,,sequoiacloud.example,Boston,MA,US,541511,1593,,,active,2024-08-07
+LG85A1QU,Mesa Cloud Inc,,mesacloud.example,San Francisco,CA,US,541511,733,,,active,2026-07-04
+LGEL5OFK,Magnolia Drives Inc.,,magnoliadrives.example,Milwaukee,WI,US,333914,1524,,,active,2026-05-30
+LG77H45W,Highland Health Partners Corp.,,highlandhealthpartners.example,Nashville,TN,US,622110,1160,,,active,2025-04-30
+LG43M8OP,Gateway Cloud Corp.,,gatewaycloud.example,Rochester,NY,US,513210,345,,,active,2024-05-10
+LGEKALS9,"Riverbend Financial Holdings, Inc.",,riverbendfinancialholdings.example,Phoenix,AZ,US,522110,333,,,active,2025-11-07
+LGD3PXBT,Hargrove Express Inc,,hargroveexpress.example,St. Louis,MO,US,493110,184,,,active,2024-09-28
+LG3PYZ82,Sablecrest AI Co.,,sablecrestai.example,Houston,TX,US,513210,40,,,active,2025-11-27
+LGCC62J7,Whitestone Wholesale Group,,whitestonewholesale.example,Detroit,MI,US,423840,159,,,active,2025-07-13
+LGDOOING,Birch Systems Co.,,birchsystems.example,Charlotte,NC,US,333914,422,,,active,2024-11-24
+LG44ABAQ,Silverline Savings Bank,,silverlinesavingsbank.example,St. Louis,MO,US,523940,341,,,active,2024-11-24
+LG500NVZ,Osprey Medical Center Group,,ospreymedicalcenter.example,Chicago,IL,US,622110,675,,,active,2025-08-25
+LGFV3H7U,Sunrise Logistics Inc.,,sunriselogistics.example,Phoenix,AZ,US,493110,2132,,,active,2026-05-04
+LG8J6GP0,Heritage Industrial Supply Inc.,,heritageindustrialsupply.example,Phoenix,AZ,US,423840,188,,,active,2025-03-16
+LG5XFRIT,Merrick Logistics Inc,,merricklogistics.example,St. Louis,MO,US,488510,98,,,active,2024-09-08
+LG5D2TOU,Seaside Supply Co,,seasidesupplyco.example,New York,NY,US,423830,258,,,active,2026-01-21
+LGCN7IHT,Frontier Manufacturing Co.,,frontiermanufacturing.example,Chicago,IL,US,333996,973,,,active,2025-10-25
+LGFZQ5WZ,Magnolia Bank,,magnoliabank.example,San Francisco,CA,US,522130,88,,,active,2024-06-08
+LG93DF6O,Bridgeway Capital Inc.,,bridgewaycapital.example,Los Angeles,CA,US,522110,126,,,active,2025-03-20
+LGCYBJED,Tungsten Bank,,tungstenbank.example,Boston,MA,US,522130,263,,,active,2024-04-23
+LGBB2802,Stonebridge Precision Corporation,,stonebridgeprecision.example,Phoenix,AZ,US,333996,505,,,active,2025-01-04
+LG2TW8QI,Nimbus Freight LLC,,nimbusfreight.example,Greenville,SC,US,484121,130,,,active,2026-07-02
+LG8OZSL2,Aspen Data Inc,,aspendata.example,Pittsburgh,PA,US,541511,1543,,,active,2024-09-29
+LG1Z552P,Nimbus Health Inc.,,nimbushealth.example,Houston,TX,US,623110,1603,,,active,2025-08-26
+LGDWF3UA,"Polaris Financial Holdings, Inc.",,polarisfinancialholdings.example,Phoenix,AZ,US,523940,122,,,active,2024-04-17
+LGEU3YUI,Sunrise Supply Co,,sunrisesupplyco.example,Chicago,IL,US,423610,603,,,active,2025-07-19
+LG4LC8EH,Brookside Drives Corporation,,brooksidedrives.example,Seattle,WA,US,334513,249,,,active,2026-04-25
+LG73GPV5,Stellar Express Co.,,stellarexpress.example,Houston,TX,US,484121,734,,,active,2026-01-22
+LG3Z0TEW,Sentinel Controls Inc.,,sentinelcontrols.example,Columbus,OH,US,334513,1808,,,active,2025-03-23
+LG9P6GZ2,Birch Medical Center LLC,,birchmedicalcenter.example,Boston,MA,US,623110,39,,,active,2025-04-29
+LG7WGXY5,Bayside Distribution Corp.,,baysidedistribution.example,Atlanta,GA,US,423830,1128,,,active,2025-04-30
+LG6XQ26X,"Beacon AI Holdings, Inc.",,beaconaiholdings.example,Boston,MA,US,541512,606,,,active,2025-03-21
+LGEPBFM2,Apex Credit Union,,apexcreditunion.example,Detroit,MI,US,522130,28,,,active,2026-01-08
+LG5DFLME,Meadow Savings Bank,,meadowsavingsbank.example,Houston,TX,US,522110,306,,,active,2024-08-24
+LGCHD2OX,"Willow Express Holdings, Inc.",,willowexpressholdings.example,Atlanta,GA,US,488510,629,,,active,2024-06-17
+LG3QCF6F,"Gateway Motion Holdings, Inc.",,gatewaymotionholdings.example,Cleveland,OH,US,333996,283,,,active,2026-06-16
+LG3I1MF1,Kingsley Digital Group,,kingsleydigital.example,Houston,TX,US,541512,272,,,active,2026-07-27
+LG9QFT8Q,Gateway Software Corporation,,gatewaysoftware.example,Houston,TX,US,541511,425,,,active,2025-10-09
+LGGBNGHM,Vertex Freight Inc,,vertexfreight.example,Dallas,TX,US,484121,216,,,active,2026-08-29
+LGEW6ZYZ,Prescott Manufacturing Inc,,prescottmanufacturing.example,New York,NY,US,333992,525,,,active,2024-06-01
+LGDP793C,Nimbus AI LLC,,nimbusai.example,Dayton,OH,US,541715,400,,,active,2024-10-16
+LG852QRW,Nimbus Data Inc,,nimbusdata.example,Minneapolis,MN,US,541512,12843,,,active,2025-09-07
+LG7TNWQE,Bridgeway Wholesale LLC,,bridgewaywholesale.example,San Francisco,CA,US,423610,442,,,active,2024-05-28
+LGB5YWTS,"Brookside Express Holdings, Inc.",,brooksideexpressholdings.example,Austin,TX,US,493110,601,,,active,2025-10-07
+LG6ZVRNY,Titan Cloud Group,,titancloud.example,Seattle,WA,US,541511,100,,,active,2025-11-02
+LGG1JP1G,Garrison Logistics Group,,garrisonlogistics.example,Chicago,IL,US,484121,210,,,active,2025-07-20
+LG1WLEIY,Quenby Instruments Inc,,quenbyinstruments.example,Minneapolis,MN,US,333992,39,,,active,2024-05-10
+LGAWY5SY,Frontier Medical Center LLC,,frontiermedicalcenter.example,Los Angeles,CA,US,621111,736,,,active,2026-04-10
+LG5LAXCI,Willow Software Corporation,,willowsoftware.example,Atlanta,GA,US,513210,432,,,active,2026-06-04
+LG82IQ1J,Kingsley Credit Union,,kingsleycreditunion.example,Columbus,OH,US,523940,62,,,active,2025-03-04
+LG52658D,Seaside Precision Group,,seasideprecision.example,Dallas,TX,US,333249,279,,,active,2024-08-16
+LGGIQ2AX,Millbrook Healthcare Group,,millbrookhealthcare.example,Grand Rapids,MI,US,621111,1431,,,active,2026-03-21
+LG9KHXHB,Forge Bank,,forgebank.example,San Francisco,CA,US,522130,847,,,active,2025-12-01
+LGAIYO34,Magnolia Industrial Supply Inc.,,magnoliaindustrialsupply.example,Seattle,WA,US,423830,126,,,active,2026-05-14
+LGA3XM22,Merrick Systems Corporation,,merricksystems.example,Houston,TX,US,334513,301,,,active,2024-08-05
+LG2EOENU,Whitestone Healthcare Inc.,,whitestonehealthcare.example,Fort Wayne,IN,US,622110,981,,,active,2026-06-09
+LG5HCAKD,"Quantum Care Network Holdings, Inc.",,quantumcarenetworkholdings.example,Los Angeles,CA,US,621111,143,,,active,2025-09-26
+LGA9XTCP,Crossroads Machine Works Inc.,,crossroadsmachineworks.example,San Francisco,CA,US,333914,456,,,active,2024-10-12
+LGDNQNZF,Oakridge Capital Inc,,oakridgecapital.example,San Jose,CA,US,522110,372,,,active,2025-12-03
+LGF09SSH,Summit Care Network LLC,,summitcarenetwork.example,Denver,CO,US,622110,1695,,,active,2026-07-27
+LG2UMQUZ,Lumen Controls Inc.,,lumencontrols.example,Cleveland,OH,US,334513,98,,,active,2024-06-15
+LGB9MD6Q,Apex Manufacturing LLC,,apexmanufacturing.example,San Jose,CA,US,333249,573,,,active,2026-02-06
+LGBT0RRQ,Fairview Transport Inc,,fairviewtransport.example,Boston,MA,US,488510,349,,,active,2025-08-16
+LG28TBVN,Nimbus Health Partners Inc.,,nimbushealthpartners.example,Chicago,IL,US,621111,4902,,,active,2024-07-06
+LG2J2PFY,Beacon Machine Works Co.,,beaconmachineworks.example,Detroit,MI,US,333249,884,,,active,2024-08-16
+LG6PPG4G,Thornwick Health Partners,,thornwickhealthpartners.example,Nashville,TN,US,622110,6200,,,active,2026-05-18
+LG6IYKUF,"Birch Financial Holdings, Inc.",,birchfinancialholdings.example,New York,NY,US,522110,5616,,,active,2026-04-26
+LG4DS1ZZ,Thornton Labs Corp.,,thorntonlabs.example,Chicago,IL,US,541511,191,,,active,2025-04-18
+LG5SAXVI,Fennimore Transport Co.,,fennimoretransport.example,Columbus,OH,US,484121,214,,,active,2025-05-10
+LGDAU9SU,Prescott Credit Union,,prescottcreditunion.example,Denver,CO,US,522130,231,,,active,2026-06-25
+LGFMQF2Y,"Benchmark Wholesale Holdings, Inc.",,benchmarkwholesaleholdings.example,Dallas,TX,US,423830,533,,,active,2024-08-05
+LG3N0C44,Ironwood Freight LLC,,ironwoodfreight.example,Chicago,IL,US,484121,83,,,active,2025-01-05
+LG85H7QD,Dunmere Data Inc.,,dunmeredata.example,Nashville,TN,US,541512,1064,,,active,2026-02-12
+LGD6Y3Y5,Merrick Distribution Inc,,merrickdistribution.example,Seattle,WA,US,423610,18,,,active,2024-06-17
+LGCVVFCW,Keystone Care Network Inc,,keystonecarenetwork.example,Charlotte,NC,US,622110,719,,,active,2026-08-05
+LGEQ6PKJ,Mesa Fluid Power Corporation,,mesafluidpower.example,Los Angeles,CA,US,333992,11221,,,active,2025-12-04
+LGFZIA9Y,Forge Labs Group,,forgelabs.example,Houston,TX,US,541512,682,,,active,2024-12-29
+LG2Q970N,Brightwater Analytics Group,,brightwateranalytics.example,San Jose,CA,US,541511,848,,,active,2026-03-09
+LG7KI4YQ,Magnolia Instruments Inc.,,magnoliainstruments.example,San Francisco,CA,US,334513,117,,,active,2025-08-02
+LG4U151F,Milestone Automation Inc.,,milestoneautomation.example,St. Louis,MO,US,334519,252,,,active,2026-07-30
+LGCKH5MJ,Matrix Industrial Supply Inc,,matrixindustrialsupply.example,St. Louis,MO,US,423840,121,,,active,2026-04-02
+LG8XHIIG,Lantern Medical Center Corp.,,lanternmedicalcenter.example,Chicago,IL,US,621111,1513,,,active,2025-09-13
+LG9U4BPG,Willow Logistics Corp.,,willowlogistics.example,Chicago,IL,US,488510,130,,,active,2024-08-29
+LGDBZZ2P,"Ellison Engineering Holdings, Inc.",,ellisonengineeringholdings.example,Milwaukee,WI,US,333914,1501,,,active,2025-12-03
+LGAWVEN6,"Wexmoor Workforce Group, Inc.",Wexmoor Staffing|Wexmoor Technical,wexmoorworkforce.example,Chicago,IL,US,561320,31000,,,active,2026-06-24
+LG2QWJMI,Magnolia Care Network Inc.,,magnoliacarenetwork.example,Phoenix,AZ,US,623110,7178,,,active,2024-08-23
+LGFWOW1U,Tungsten Credit Union,,tungstencreditunion.example,Austin,TX,US,522130,248,,,inactive,2025-09-12
+LG46Y1PR,Wexmoor Health Corp.,,wexmoorhealth.example,Dayton,OH,US,623110,466,,,active,2024-07-31
+LGBMVQ5U,Hollis Digital Inc,,hollisdigital.example,St. Louis,MO,US,513210,69,,,active,2025-08-08
+LG70C51G,Lakeshore Bank,,lakeshorebank.example,Nashville,TN,US,523940,144,,,active,2024-08-29
+LGF53XYN,Willow Care Network Group,,willowcarenetwork.example,Rochester,NY,US,623110,193,,,active,2026-08-17
+LGD538EQ,Bayside Engineering LLC,,baysideengineering.example,Phoenix,AZ,US,333992,1600,,,active,2026-04-12
+LG5B1U6A,Cobalt Credit Union,,cobaltcreditunion.example,Houston,TX,US,523940,920,,,active,2024-11-02
+LG3DS3DI,Benchmark Distribution Inc,,benchmarkdistribution.example,Los Angeles,CA,US,423610,248,,,active,2024-10-18
+LGDH192X,Patriot Instruments Corporation,,patriotinstruments.example,Boston,MA,US,335999,126,,,active,2025-04-29
+LGFF8KPV,Falcon Transport Inc,,falcontransport.example,Indianapolis,IN,US,488510,721,,,active,2025-01-07
+LGE2AJAG,Hollis Drives Corporation,,hollisdrives.example,Cleveland,OH,US,335999,247,,,inactive,2025-08-17
+LG7TDRCE,Anvil Instruments LLC,,anvilinstruments.example,Seattle,WA,US,335999,476,,,active,2025-07-20
+LGFGH9CO,Blackstone Analytics Group,,blackstoneanalytics.example,Los Angeles,CA,US,541512,1395,,,active,2024-08-29
+LGANB66F,Heron Credit Union,,heroncreditunion.example,Los Angeles,CA,US,523940,95,,,active,2026-04-21
+LGEK2DO8,Oakridge Software Inc,,oakridgesoftware.example,Charlotte,NC,US,513210,978,,,active,2024-08-17
+LGGALJ7E,Lakeshore Engineering Inc,,lakeshoreengineering.example,Boston,MA,US,335314,463,,,active,2026-06-14
+LGEWZF7J,Polaris Supply Co,,polarissupplyco.example,Phoenix,AZ,US,423610,244,,,active,2024-09-02
+LGD1NK17,Compass Engineering Co.,,compassengineering.example,Los Angeles,CA,US,333914,1770,,,active,2025-09-25
+LG8HDKNU,Whitman Distribution Co.,,whitmandistribution.example,San Jose,CA,US,423840,129,,,active,2025-12-28
+LG8TVMEP,Orion Transport Group,,oriontransport.example,New York,NY,US,488510,454,,,active,2025-02-11
+LG7HXW26,Ashford Manufacturing Group,,ashfordmanufacturing.example,Charlotte,NC,US,335999,134,,,active,2025-04-07
+LGDDTHAR,Ashford AI Group,,ashfordai.example,Dallas,TX,US,541512,108,,,active,2026-01-29
+LG61QLX6,Harborview Technologies Inc,,harborviewtechnologies.example,Pittsburgh,PA,US,541511,650,,,active,2024-07-08
+LG7QVRFV,Hawthorne Care Network Co.,,hawthornecarenetwork.example,Boston,MA,US,623110,608,LGGENP3K,LGGENP3K,active,2026-07-05
+LGGDP5NI,Tungsten Manufacturing Inc.,,tungstenmanufacturing.example,Columbus,OH,US,333249,358,,,active,2024-08-29
+LG9CTEN9,Anvil Sensors Co.,,anvilsensors.example,Dayton,OH,US,333996,249,,,active,2025-06-03
+LGC8TIF4,Alder Health Corporation,,alderhealth.example,Dayton,OH,US,623110,105,,,active,2025-04-04
+LGC7ZL3T,Heron Controls Co.,,heroncontrols.example,Detroit,MI,US,334519,409,,,active,2025-12-05
+LGEYA0W0,Tungsten Credit Union,,tungstencreditunion.example,Austin,TX,US,522130,1241,,,active,2024-09-18
+LG428IL5,Cardinal Savings Bank,,cardinalsavingsbank.example,San Jose,CA,US,523940,160,,,active,2024-07-17
+LGEZTUVR,Redwood Fluid Power Co.,,redwoodfluidpower.example,Austin,TX,US,333914,5354,,,active,2024-10-26
+LGD0ZS1L,Crossroads Engineering Co.,,crossroadsengineering.example,San Francisco,CA,US,335314,541,,,active,2024-05-20
+LG4CQFRF,Westfield Technologies Corp.,,westfieldtechnologies.example,Boston,MA,US,513210,543,,,active,2026-06-30
+LG6T6DZT,Hillcrest Controls LLC,,hillcrestcontrols.example,Cleveland,OH,US,335999,790,,,active,2025-03-20
+LG3NQXEW,Lumen Technologies Co.,,lumentechnologies.example,Nashville,TN,US,541512,120,,,active,2026-04-08
+LGG8WD45,Tungsten Medical Center Inc,,tungstenmedicalcenter.example,Indianapolis,IN,US,622110,1179,,,active,2025-03-16
+LGDQ9V3E,Foundry Instruments Inc.,,foundryinstruments.example,Austin,TX,US,333992,3688,,,active,2026-07-14
+LGBZAR2B,Westfield Industrial Group,,westfieldindustrial.example,Seattle,WA,US,335999,276,,,active,2026-07-23
+LGEBGQ3I,Orion Credit Union,,orioncreditunion.example,Cleveland,OH,US,523940,250,,,active,2025-02-18
+LG24WZX8,Ridgeview AI Group,,ridgeviewai.example,San Jose,CA,US,541511,868,,,active,2026-01-16
+LGETL7Y7,Apex Engineering LLC,,apexengineering.example,Phoenix,AZ,US,334513,36,,,active,2025-05-29
+LGC12R8T,Compass Health LLC,,compasshealth.example,Boston,MA,US,623110,435,,,active,2025-03-18
+LG39AY8C,Northgate Controls Inc,,northgatecontrols.example,Dayton,OH,US,333249,62,,,active,2026-08-02
+LGE808WP,Pioneer Health Partners Co.,,pioneerhealthpartners.example,Phoenix,AZ,US,622110,543,,,active,2024-08-23
+LG2J84BA,Anchor Credit Union,,anchorcreditunion.example,Boston,MA,US,522130,11889,,,active,2024-08-11
+LG6V98DC,Stonebridge Drives Group,,stonebridgedrives.example,New York,NY,US,334513,82,,,inactive,2025-02-22
+LG3GSF45,Alder Industrial Supply LLC,,alderindustrialsupply.example,Minneapolis,MN,US,423830,360,,,active,2024-05-10
+LG2ZDIJ0,Guardian Supply Co,,guardiansupplyco.example,Phoenix,AZ,US,423830,186,,,active,2025-05-22
+LGESOXO3,Harbor Health Partners LLC,,harborhealthpartners.example,Atlanta,GA,US,621111,1905,,,active,2024-08-23
+LGB8X6B4,Harborview Machine Works Co.,,harborviewmachineworks.example,Indianapolis,IN,US,335999,598,,,active,2024-08-11
+LG7HVYT9,Ellison Supply Co,,ellisonsupplyco.example,Indianapolis,IN,US,423830,4189,,,active,2024-07-04
+LG7NFB6A,"Riverbend Instruments Holdings, Inc.",,riverbendinstrumentsholdings.example,St. Louis,MO,US,335999,102,,,active,2025-10-16
+LGDVA2UF,"Sablecrest Controls Holdings, Inc.",,sablecrestcontrolsholdings.example,Minneapolis,MN,US,334513,692,,,active,2025-08-19
+LG4CZ3QN,"Cedar Distribution Holdings, Inc.",,cedardistributionholdings.example,Charlotte,NC,US,423830,23,,,active,2025-03-13
+LG90P5DL,"Halvorsen Labs Holdings, Inc.",,halvorsenlabsholdings.example,Chicago,IL,US,541715,574,,,active,2024-06-16
+LGENDS3U,"Oakridge Fabrication Holdings, Inc.",,oakridgefabricationholdings.example,Cleveland,OH,US,333992,86,,,active,2026-09-03
+LG7DF3QH,Juniper Data Co.,,juniperdata.example,Columbus,OH,US,541511,194,,,active,2025-03-09
+LG4CKIS4,Sunrise Medical Center Corporation,,sunrisemedicalcenter.example,Houston,TX,US,621111,304,,,active,2024-11-11
+LG9HK1MU,Lumen Credit Union,,lumencreditunion.example,San Francisco,CA,US,522130,1513,,,active,2026-05-29
+LG3ZMBAP,Landmark Engineering Inc.,,landmarkengineering.example,New York,NY,US,335999,2153,,,active,2026-06-25
+LGB2CETJ,Milestone Machine Works LLC,,milestonemachineworks.example,Seattle,WA,US,334519,457,,,active,2025-03-10
+LG91SCPZ,Seaside Data Group,,seasidedata.example,Fort Wayne,IN,US,541715,3600,,,active,2025-09-26
+LG8CUAS9,Juniper Health Corp.,,juniperhealth.example,Denver,CO,US,622110,742,,,active,2024-05-26
+LG7SOZLD,Lumen Bank,,lumenbank.example,Boston,MA,US,522130,420,,,active,2025-04-25
+LGDMZNZX,Magnolia Freight Inc.,,magnoliafreight.example,Detroit,MI,US,484121,1117,,,active,2025-05-20
+LGD2X3MY,Magnolia Controls Group,,magnoliacontrols.example,Houston,TX,US,335999,611,,,active,2025-06-15
+LG9GVEPA,Osprey Logistics Inc,,ospreylogistics.example,Los Angeles,CA,US,484121,473,,,active,2025-11-23
+LGFXJDAA,Matrix Healthcare Corporation,,matrixhealthcare.example,Los Angeles,CA,US,623110,440,,,active,2026-06-06
+LG7C601I,Evergreen Fluid Power Co.,,evergreenfluidpower.example,Los Angeles,CA,US,335314,89,,,active,2026-07-26
+LG2C4EO4,Anchor Engineering Inc,,anchorengineering.example,Chicago,IL,US,333996,631,,,active,2025-03-14
+LG8UU671,Nova Bank,,novabank.example,Denver,CO,US,522110,173,,,active,2024-09-01
+LG9XY056,Bradford Supply Co,,bradfordsupplyco.example,St. Louis,MO,US,423610,58,,,active,2025-07-27
+LG9FCPUA,Harborview Instruments Inc,,harborviewinstruments.example,Minneapolis,MN,US,333992,63,,,active,2025-06-09
+LG93WCJ7,Keystone Wholesale Inc.,,keystonewholesale.example,Columbus,OH,US,423840,1532,,,active,2024-09-22
+LGFH4KFM,Nova Financial Co.,,novafinancial.example,Milwaukee,WI,US,522130,760,,,active,2025-02-17
+LGAQXYAN,"Highland Systems Holdings, Inc.",,highlandsystemsholdings.example,Pittsburgh,PA,US,333992,230,,,active,2024-11-28
+LGG2013W,"Granite Industrial Supply Holdings, Inc.",,graniteindustrialsupplyholdings.example,Chicago,IL,US,423610,500,,,active,2025-07-06
+LG1Z2E1B,Foundry Drives LLC,,foundrydrives.example,New York,NY,US,334513,1102,,,active,2025-01-19
+LG8RUQB0,Greystone Machine Works Group,,greystonemachineworks.example,Detroit,MI,US,333992,128,,,active,2025-10-10
+LG66DGM4,Landmark Financial Corp.,,landmarkfinancial.example,Indianapolis,IN,US,522110,1580,,,active,2026-03-05
+LGFUXH8J,Bayside Credit Union,,baysidecreditunion.example,Rochester,NY,US,523940,473,,,active,2025-09-04
+LG4XNJZO,Whitman Freight Corp.,,whitmanfreight.example,Minneapolis,MN,US,488510,1208,,,active,2025-07-22
+LG3FHZPU,Falcon Systems Co.,,falconsystems.example,Houston,TX,US,333992,88,,,active,2025-01-13
+LGCNQTAF,Fennimore Industrial Supply Group,,fennimoreindustrialsupply.example,Dayton,OH,US,423840,1987,,,active,2025-07-04
+LGA0P7HR,"Sablecrest Automation Group, Inc.",,sablecrestautomationgroup.example,Seattle,WA,US,334513,4124,,,active,2024-05-15
+LGEOSNST,Granite Health Partners Inc.,,granitehealthpartners.example,Chicago,IL,US,621111,363,,,active,2024-11-28
+LGDUYMKQ,Quantum Savings Bank,,quantumsavingsbank.example,Detroit,MI,US,523940,373,,,active,2025-06-07
+LGBXWU0E,Thornton Analytics Inc.,,thorntonanalytics.example,San Jose,CA,US,513210,759,,,active,2026-05-08
+LG5QX33F,Falcon Health Inc.,,falconhealth.example,Phoenix,AZ,US,621111,751,,,active,2024-06-30
+LGF5YIWO,Clearwater Health Inc.,,clearwaterhealth.example,Boston,MA,US,623110,786,,,active,2025-07-16
+LG5KIYZZ,"Crestview Fluid Power Holdings, Inc.",,crestviewfluidpowerholdings.example,Seattle,WA,US,333996,1927,,,active,2025-06-11
+LG9GH6FX,Cardinal Automation Inc.,,cardinalautomation.example,Cleveland,OH,US,334513,1555,,,active,2026-07-16
+LGCXTJJO,Brookside Supply Co,,brooksidesupplyco.example,Pittsburgh,PA,US,423840,1108,,,active,2025-03-21
+LG4RFMDZ,Bradford Medical Center LLC,,bradfordmedicalcenter.example,Detroit,MI,US,622110,273,,,active,2026-03-06
+LG88Q12M,Valley Motion Inc,,valleymotion.example,Houston,TX,US,335314,74,,,active,2025-06-28
+LG3V70EV,Trailhead Logistics Group,,trailheadlogistics.example,Chicago,IL,US,488510,631,,,active,2025-10-29
+LG8SIC83,Carrington Analytics Corp.,,carringtonanalytics.example,Seattle,WA,US,541715,606,,,active,2024-07-08
+LG4SV4H7,Anchor Wholesale Corporation,,anchorwholesale.example,Seattle,WA,US,423610,2209,,,active,2024-11-19
+LG96PKG5,Ellison Medical Center Inc.,,ellisonmedicalcenter.example,Detroit,MI,US,622110,734,,,active,2025-02-05
+LGE3AKSH,Crossroads Transport Co.,,crossroadstransport.example,Milwaukee,WI,US,493110,446,,,active,2024-06-16
+LG2TIQHB,Stellar Automation LLC,,stellarautomation.example,Houston,TX,US,334513,1824,,,active,2025-09-23
+LG950J9F,Nova Automation Inc,,novaautomation.example,Charlotte,NC,US,335314,423,,,active,2025-04-03
+LG3JD8SK,Dunmere Systems Inc.,,dunmeresystems.example,Charlotte,NC,US,333992,4509,,,active,2026-07-10
+LGGBB8GQ,Northgate Wholesale Co.,,northgatewholesale.example,Los Angeles,CA,US,423840,1666,,,active,2025-10-03
+LGDOG1S4,Sierra Credit Union,,sierracreditunion.example,Dallas,TX,US,523940,2280,,,active,2024-07-10
+LGAUK1QG,Osprey Controls Inc,,ospreycontrols.example,Chicago,IL,US,334513,1577,,,active,2024-09-04
+LG5KMH5C,Landmark Sensors Group,,landmarksensors.example,Indianapolis,IN,US,335314,2020,,,active,2026-08-28
+LG5KCT2Z,Riverbend Fabrication Inc,,riverbendfabrication.example,Greenville,SC,US,333249,1058,,,active,2024-08-27
+LG21OOJH,Crossroads Care Network Corporation,,crossroadscarenetwork.example,Pittsburgh,PA,US,623110,412,,,active,2024-06-15
+LGCR0GVK,Garrison Cloud Co.,,garrisoncloud.example,Cleveland,OH,US,541512,3448,,,active,2025-07-30
+LG2PC7YD,Riverbend Freight Inc,,riverbendfreight.example,Houston,TX,US,484121,6793,,,active,2026-07-17
+LG6VDEU2,Forge Transport LLC,,forgetransport.example,New York,NY,US,493110,817,,,active,2025-04-10
+LG2YJCMK,"Mesa Digital Holdings, Inc.",,mesadigitalholdings.example,Boston,MA,US,541512,192,,,active,2026-07-17
+LGBMDWPZ,Summit Transport LLC,,summittransport.example,Nashville,TN,US,493110,81,,,active,2025-08-15
+LG9QC451,Sterling Industrial Inc,,sterlingindustrial.example,Nashville,TN,US,333914,476,,,active,2025-02-06
+LG394MEJ,"Alder Precision Holdings, Inc.",,alderprecisionholdings.example,New York,NY,US,335314,467,,,active,2026-03-20
+LG831MCI,Greystone Industrial Co.,,greystoneindustrial.example,New York,NY,US,335999,1856,,,active,2026-01-04
+LGFOCHOW,Wexford Industrial LLC,,wexfordindustrial.example,Austin,TX,US,333914,165,,,active,2025-04-07
+LG50OPQU,"Ellison Digital Holdings, Inc.",,ellisondigitalholdings.example,Charlotte,NC,US,541512,159,,,active,2025-10-12
+LGA654WE,Valley Savings Bank,,valleysavingsbank.example,Houston,TX,US,523940,126,,,active,2024-05-25
+LGCBAMWM,Stellar Freight Inc,,stellarfreight.example,Dallas,TX,US,484121,100,,,active,2026-05-27
+LG4OMJS9,Tungsten Industrial Corp.,,tungstenindustrial.example,Dallas,TX,US,333992,137,,,active,2024-09-26
+LGD8LPX2,Dunmere Labs Corp.,,dunmerelabs.example,Chicago,IL,US,513210,1069,,,active,2025-12-24
+LGCXL8GU,Whitestone AI Inc.,,whitestoneai.example,Seattle,WA,US,541511,526,,,active,2025-12-24
+LG8N2XEE,Westfield Engineering Co.,,westfieldengineering.example,Pittsburgh,PA,US,335314,373,,,active,2026-05-18
+LG3889UW,Harborview Freight Group,,harborviewfreight.example,Los Angeles,CA,US,484121,679,,,active,2025-03-25
+LGA1HQOP,Silverline Care Network Co.,,silverlinecarenetwork.example,New York,NY,US,623110,296,,,active,2025-02-05
+LG56QHBY,Crossroads Digital Inc.,,crossroadsdigital.example,St. Louis,MO,US,541715,97,,,active,2025-05-11
+LG3302AQ,"Ridgeview Care Network Holdings, Inc.",,ridgeviewcarenetworkholdings.example,San Jose,CA,US,621111,829,,,active,2026-02-05
+LG40HV0O,"Matrix Technologies Holdings, Inc.",,matrixtechnologiesholdings.example,Austin,TX,US,541511,982,,,active,2024-08-16
+LGE77F5K,Northwind Savings Bank,,northwindsavingsbank.example,San Jose,CA,US,522130,1524,,,active,2025-07-14
+LG6J0UU8,Willow Labs Corp.,,willowlabs.example,Dallas,TX,US,541511,3425,,,active,2025-06-27
+LGD1GMLJ,Hargrove Credit Union,,hargrovecreditunion.example,Dallas,TX,US,522130,6982,,,active,2024-09-25
+LGDBPVM0,Guardian Manufacturing Corp.,,guardianmanufacturing.example,Phoenix,AZ,US,335314,978,,,active,2026-04-03
+LGG39PFS,Bradford Industrial Supply Inc,,bradfordindustrialsupply.example,San Jose,CA,US,423830,243,,,active,2025-09-06
+LGDGCZYK,Zenith Industrial Co.,,zenithindustrial.example,New York,NY,US,335999,67,,,active,2025-02-01
+LGD35JPI,Landmark Wholesale Co.,,landmarkwholesale.example,St. Louis,MO,US,423840,42,,,active,2026-02-15
+LG4FCHEE,Sierra Analytics Co.,,sierraanalytics.example,San Jose,CA,US,541715,340,,,active,2025-10-24
+LG5U30XS,Whitman Care Network Group,,whitmancarenetwork.example,Los Angeles,CA,US,621111,123,,,active,2025-04-11
+LG6ZLIQQ,Brightwater Healthcare Inc.,,brightwaterhealthcare.example,Minneapolis,MN,US,623110,75,,,active,2024-05-24
+LG5HB2WX,Benchmark Fabrication Inc,,benchmarkfabrication.example,Minneapolis,MN,US,335999,531,,,active,2024-08-19
+LG7AV20Z,Fennimore Instruments Corporation,,fennimoreinstruments.example,Boston,MA,US,333992,1482,,,active,2024-12-25
+LGB874SC,Vertex Logistics Corporation,,vertexlogistics.example,San Francisco,CA,US,484121,429,,,active,2025-06-20
+LGFHGKN9,Whitestone Sensors Corp.,,whitestonesensors.example,Atlanta,GA,US,334519,105,,,active,2025-01-04
+LGBYBW1T,Meadow Supply Co,,meadowsupplyco.example,New York,NY,US,423830,378,,,active,2026-03-13
+LG54VW4Y,Pinnacle Supply Co,,pinnaclesupplyco.example,Los Angeles,CA,US,423830,935,,,active,2024-05-18
+LGC11131,Eastgate Bank,,eastgatebank.example,San Francisco,CA,US,522130,425,,,active,2024-05-15
+LGDA12OZ,Thornton Precision Corp.,,thorntonprecision.example,Houston,TX,US,333249,155,,,active,2025-06-30
+LG26JM6W,Carrington Financial Co.,,carringtonfinancial.example,Phoenix,AZ,US,522110,85,,,active,2024-12-04
+LG78C6QA,Anchor Transport Inc.,,anchortransport.example,Cleveland,OH,US,493110,2781,,,active,2025-11-18
+LGD2DA7D,"Anvil AI Holdings, Inc.",,anvilaiholdings.example,Milwaukee,WI,US,541512,384,,,active,2024-07-08
+LG5JQE6Q,Canyon Fluid Power Corp.,,canyonfluidpower.example,Atlanta,GA,US,334519,244,,,active,2025-11-18
+LG54Y9T1,Brightpath Staffing LLC,,brightpathstaffing.example,Atlanta,GA,US,561320,683,,,active,2024-06-29
+LGFKJMUM,Kingsley Express Corp.,,kingsleyexpress.example,Chicago,IL,US,493110,175,,,active,2026-03-24
+LG5KXKTU,Beacon Health Corporation,,beaconhealth.example,Denver,CO,US,622110,420,,,active,2024-06-05
+LGE5TDKI,Fennimore Medical Center Inc.,,fennimoremedicalcenter.example,Atlanta,GA,US,623110,62,,,active,2024-05-17
+LGB9VLJU,Anchor Technologies Corp.,,anchortechnologies.example,Cleveland,OH,US,541511,547,,,active,2025-09-09
+LGE88BVZ,Bridgeway Analytics Inc.,,bridgewayanalytics.example,New York,NY,US,541715,963,,,active,2024-05-27
+LG6KW0XL,Titan Logistics Inc.,,titanlogistics.example,Seattle,WA,US,493110,5632,,,active,2025-11-23
+LG2M29ZA,Osprey Fluid Power Inc,,ospreyfluidpower.example,Minneapolis,MN,US,333996,368,,,active,2024-05-13
+LG9DGD5V,Orion Fluid Power Inc.,,orionfluidpower.example,San Jose,CA,US,335314,731,,,active,2024-08-14
+LG3EL4VM,"Pioneer Precision Holdings, Inc.",,pioneerprecisionholdings.example,Atlanta,GA,US,334519,3304,,,active,2025-03-28
+LGC0WYIE,Orion Industrial Inc,,orionindustrial.example,Atlanta,GA,US,333249,111,,,active,2025-02-25
+LGD53JLY,"Pinnacle Care Network Holdings, Inc.",,pinnaclecarenetworkholdings.example,San Francisco,CA,US,622110,445,,,active,2025-06-09
+LG9JCTKS,Heron Medical Center Inc,,heronmedicalcenter.example,Chicago,IL,US,622110,2061,,,active,2026-05-26
+LG7RNM6E,Stellar Care Network LLC,,stellarcarenetwork.example,New York,NY,US,623110,724,,,active,2024-06-22
+LG4FFGM7,Mesa Motion Inc.,,mesamotion.example,St. Louis,MO,US,335314,2407,,,active,2026-06-13
+LG47FWH4,Milestone Express LLC,,milestoneexpress.example,San Francisco,CA,US,484121,95,,,active,2026-06-22
+LGA42XBT,Ironwood Controls Co.,,ironwoodcontrols.example,Austin,TX,US,333249,71,,,active,2025-11-12
+LGC2VP81,Bayside Cloud Corp.,,baysidecloud.example,Denver,CO,US,541511,156,,,active,2024-09-16
+LG6WU1GE,Seaside Labs LLC,,seasidelabs.example,Los Angeles,CA,US,541512,34,,,active,2026-09-08
+LGF4O7BB,Osprey Transport Inc,,ospreytransport.example,Minneapolis,MN,US,493110,336,,,active,2026-06-14
+LGAXD3YS,Quantum Express Inc.,,quantumexpress.example,Houston,TX,US,484121,1433,,,active,2026-08-22
+LG1OFPOG,Apex Bank,,apexbank.example,Phoenix,AZ,US,522110,726,,,active,2025-05-31
+LGCWT39N,Compass Controls Corp.,,compasscontrols.example,New York,NY,US,335999,666,,,active,2026-07-11
+LGA20U83,Crossroads Data Holdings Inc,,crossroadsdataholdings.example,San Jose,CA,US,513210,46,,,inactive,2025-01-15
+LG2UPNJ1,Cedar Data Inc,,cedardata.example,San Jose,CA,US,541512,369,,,active,2024-05-10
+LGC5VACV,Quantum Transport Inc,,quantumtransport.example,Fort Wayne,IN,US,493110,70,,,active,2025-05-13
+LGEU63ZG,"Lakeshore Automation Holdings, Inc.",,lakeshoreautomationholdings.example,Los Angeles,CA,US,335314,1021,,,active,2025-06-11
+LGARPNQQ,"Liberty Capital Holdings, Inc.",,libertycapitalholdings.example,Charlotte,NC,US,523940,36,,,active,2025-10-22
+LGFLSL8S,"Quantum Distribution Holdings, Inc.",,quantumdistributionholdings.example,Dallas,TX,US,423610,1769,,,active,2024-06-13
+LGF4YNQ1,Hargrove Supply Co,,hargrovesupplyco.example,Indianapolis,IN,US,423830,611,,,active,2024-08-22
+LG6A0Q9M,"Hollis Express Holdings, Inc.",,hollisexpressholdings.example,Seattle,WA,US,488510,46,,,active,2026-05-18
+LG32XDCT,Landmark Care Network Group,,landmarkcarenetwork.example,Atlanta,GA,US,622110,520,,,active,2024-08-12
+LG4ZMVVR,Southport Instruments Corp.,,southportinstruments.example,Chicago,IL,US,333996,3781,,,active,2024-04-25
+LG5H3J5A,Juniper AI Inc.,,juniperai.example,Denver,CO,US,541511,1634,,,active,2024-08-30
+LG6GPW2K,Sentinel Distribution Inc.,,sentineldistribution.example,Atlanta,GA,US,423610,1282,,,active,2025-08-19
+LG4Y2NJG,Stonebridge Transport Co.,,stonebridgetransport.example,Boston,MA,US,493110,20435,,,active,2025-11-06
+LG70ZBSP,Cedar Wholesale Co.,,cedarwholesale.example,San Francisco,CA,US,423840,726,,,active,2025-01-28
+LG7QPV4G,Dunmere Motion Group,,dunmeremotion.example,San Jose,CA,US,333996,288,,,active,2025-04-10
+LGFCKT82,Crestview Distribution Co.,,crestviewdistribution.example,Cleveland,OH,US,423840,43,,,active,2025-10-22
+LGAIVRU9,Trailhead Industrial Supply Co.,,trailheadindustrialsupply.example,Denver,CO,US,423830,1451,,,active,2024-08-15
+LG2PXRJ9,"Juniper Financial Holdings, Inc.",,juniperfinancialholdings.example,Dallas,TX,US,522110,163,,,active,2026-01-03
+LG5UBNHL,Silverline Health Partners Corp.,,silverlinehealthpartners.example,San Jose,CA,US,622110,459,,,active,2024-07-27
+LG2SO0Y8,Stonebridge Sensors Corporation,,stonebridgesensors.example,Phoenix,AZ,US,334519,76,,,active,2025-03-15
+LGCLYS2X,Horizon Analytics Corporation,,horizonanalytics.example,Minneapolis,MN,US,541511,113,,,active,2024-09-27
+LG5VM9OA,Aspen Healthcare Inc.,,aspenhealthcare.example,Dayton,OH,US,622110,185,,,active,2025-05-26
+LG8RB8F8,Forge Industrial Supply Corporation,,forgeindustrialsupply.example,Detroit,MI,US,423840,392,,,active,2025-12-20
+LG532WPS,"Alder Fabrication Holdings, Inc.",,alderfabricationholdings.example,Houston,TX,US,333992,1130,,,active,2024-07-15
+LG34BR2U,Kingsley Savings Bank,,kingsleysavingsbank.example,Los Angeles,CA,US,522130,1011,,,active,2026-06-19
+LG1VDTTZ,"Trailhead Express Holdings, Inc.",,trailheadexpressholdings.example,Greenville,SC,US,493110,664,,,active,2024-07-08
+LG70XEES,Patriot Bank,,patriotbank.example,Rochester,NY,US,523940,24,,,active,2024-10-28
+LG6ZOL8G,"Willow Healthcare Holdings, Inc.",,willowhealthcareholdings.example,San Francisco,CA,US,621111,374,,,active,2024-09-29
+LG1OVCUV,Quantum Health Inc,,quantumhealth.example,Chicago,IL,US,623110,57,,,active,2025-04-27
+LGEW8FTB,Southport Credit Union,,southportcreditunion.example,Cleveland,OH,US,522110,482,,,active,2026-07-21
+LGFFBNYZ,Fennimore Motion Co.,,fennimoremotion.example,Phoenix,AZ,US,334519,1128,,,active,2025-10-02
+LGB4N8RG,Titan Supply Co,,titansupplyco.example,Dayton,OH,US,423840,350,,,active,2025-04-02
+LGFK8FO5,Wexford Healthcare LLC,,wexfordhealthcare.example,Cleveland,OH,US,623110,253,,,active,2026-06-23
+LGGH00KQ,Trailhead Motion Corp.,,trailheadmotion.example,Boston,MA,US,334519,103,,,active,2025-01-30
+LGADCHF5,Millbrook Supply Co,,millbrooksupplyco.example,Atlanta,GA,US,423610,414,,,active,2026-05-31
+LGDWHNBQ,Southport AI Group,,southportai.example,Milwaukee,WI,US,541512,151,,,active,2025-02-12
+LG26IWTB,Landmark Express LLC,,landmarkexpress.example,Atlanta,GA,US,493110,364,,,active,2025-06-23
+LG9S2UKB,Sablecrest Medical Center Inc.,,sablecrestmedicalcenter.example,Charlotte,NC,US,621111,2042,,,active,2025-08-04
+LG5A7QUH,Patriot Wholesale Inc.,,patriotwholesale.example,Los Angeles,CA,US,423840,4298,,,active,2024-05-11
+LG2734G6,Evergreen Digital Corp.,,evergreendigital.example,Detroit,MI,US,541512,178,,,active,2024-06-02
+LG8EDLEW,Sunrise Wholesale Inc,,sunrisewholesale.example,Austin,TX,US,423610,3498,,,active,2026-05-28
+LG4P6BVB,Harbor Wholesale Group,,harborwholesale.example,Charlotte,NC,US,423840,1990,,,active,2026-05-12
+LG53X96T,Cornerstone Express LLC,,cornerstoneexpress.example,Minneapolis,MN,US,493110,516,,,active,2025-06-13
+LGC005UT,Canyon Capital Corporation,,canyoncapital.example,Detroit,MI,US,522110,169,,,active,2025-02-11
+LG5VN8U9,Northgate Drives Corporation,,northgatedrives.example,Austin,TX,US,333996,793,,,active,2024-09-11
+LG3VLADL,Aspen Credit Union,,aspencreditunion.example,Boston,MA,US,522130,4554,,,active,2024-08-03
+LGA29W2O,Falcon Sensors Inc,,falconsensors.example,Houston,TX,US,335999,421,,,active,2026-02-26
+LGACAQ6K,Kingsley Supply Co,,kingsleysupplyco.example,Austin,TX,US,423830,823,,,active,2024-08-21
+LGFA18UU,"Zenith Distribution Holdings, Inc.",,zenithdistributionholdings.example,Denver,CO,US,423610,226,,,active,2025-03-12
+LGF8YOOQ,"Halvorsen Technologies Holdings, Inc.",,halvorsentechnologiesholdings.example,Charlotte,NC,US,541511,44,,,active,2026-03-30
+LGAADKHV,Blackstone Savings Bank,,blackstonesavingsbank.example,Dallas,TX,US,522110,1043,,,active,2024-09-20
+LGG3NWZ6,Highland Freight Inc.,,highlandfreight.example,San Francisco,CA,US,488510,3262,,,active,2026-05-17
+LGFNTCNN,Keystone Transport LLC,,keystonetransport.example,Houston,TX,US,484121,25,,,active,2024-08-09
+LGEYFW2K,Guardian Fabrication LLC,,guardianfabrication.example,New York,NY,US,335999,507,,,active,2025-02-09
+LG24K005,Liberty Precision Co.,,libertyprecision.example,Los Angeles,CA,US,335999,2546,,,active,2024-10-04
+LGBF6X7M,"Sentinel Express Holdings, Inc.",,sentinelexpressholdings.example,Boston,MA,US,493110,1878,,,active,2025-07-31
+LGC9I2B4,Heritage Industrial Inc.,,heritageindustrial.example,Denver,CO,US,333249,55,,,active,2025-10-03
+LGAOWVHB,"Hawthorne Instruments Holdings, Inc.",,hawthorneinstrumentsholdings.example,Phoenix,AZ,US,333249,32,,,active,2025-02-11
+LG1ZAAHO,Canyon Manufacturing Group,,canyonmanufacturing.example,Grand Rapids,MI,US,334513,711,,,active,2025-04-22
+LG4F450W,Lakeshore Industrial Co.,,lakeshoreindustrial.example,Minneapolis,MN,US,335314,1729,,,active,2025-10-16
+LG2FYW3X,Cardinal Data Inc.,,cardinaldata.example,Detroit,MI,US,541512,3386,,,active,2024-08-23
+LGF1LUZS,Osprey Health Corp.,,ospreyhealth.example,San Francisco,CA,US,623110,1577,,,active,2025-11-21
+LG40TH70,Lantern Sensors Co.,,lanternsensors.example,Nashville,TN,US,333914,213,,,active,2026-03-29
+LG2YCQGJ,Willow Instruments Group,,willowinstruments.example,San Francisco,CA,US,335999,703,,,active,2026-05-17
+LGD1PRY5,Ashford Supply Co,,ashfordsupplyco.example,Boston,MA,US,423840,313,,,active,2025-10-15
+LGD8C82Y,Falcon Capital Co.,,falconcapital.example,Phoenix,AZ,US,522110,343,,,active,2025-07-15
+LGC2XK1C,Prairie Freight Corporation,,prairiefreight.example,Detroit,MI,US,484121,724,,,active,2026-06-04
+LG7QNJQY,"Stellar Distribution Holdings, Inc.",,stellardistributionholdings.example,Houston,TX,US,423610,104,,,active,2024-07-15
+LG7479CV,Patriot Health Partners Group,,patriothealthpartners.example,Indianapolis,IN,US,623110,561,,,active,2024-06-03
+LG5JUKVM,Clearwater Express Corp.,,clearwaterexpress.example,Houston,TX,US,493110,92,,,active,2024-08-14
+LG2FLHF3,Cornerstone Healthcare Corporation,,cornerstonehealthcare.example,Dallas,TX,US,621111,450,,,active,2024-07-30
+LG51I8HA,Heron Data Co.,,herondata.example,Greenville,SC,US,541715,57,,,active,2025-07-14
+LGFIP1IP,Greenfield Logistics Inc,,greenfieldlogistics.example,Denver,CO,US,484121,955,,,active,2025-10-30
+LG9ECH3G,"Foundry AI Holdings, Inc.",,foundryaiholdings.example,Los Angeles,CA,US,513210,112,,,active,2025-11-07
+LGC2P798,Stellar Analytics Inc,,stellaranalytics.example,New York,NY,US,513210,156,LGDO84T3,LGDO84T3,active,2025-12-30
+LG26D0M1,Eastgate Financial Inc,,eastgatefinancial.example,Chicago,IL,US,522130,138,,,active,2026-06-11
+LG9KXLEY,Cobalt Healthcare Inc.,,cobalthealthcare.example,Minneapolis,MN,US,623110,1351,,,active,2025-09-07
+LGAEDZBV,Sierra Savings Bank,,sierrasavingsbank.example,St. Louis,MO,US,522130,3139,,,active,2025-05-04
+LG3CR0WC,"Carrington Transport Holdings, Inc.",,carringtontransportholdings.example,Columbus,OH,US,484121,274,,,active,2026-04-11
+LGFA353W,Northgate Machine Works LLC,,northgatemachineworks.example,Indianapolis,IN,US,335314,579,,,active,2025-04-27
+LG6AS5VE,Dunmere Supply Co,,dunmeresupplyco.example,New York,NY,US,423840,1383,LGD22ZW8,LGD22ZW8,active,2025-10-19
+LGBB19RX,Sequoia Manufacturing LLC,,sequoiamanufacturing.example,Austin,TX,US,333992,234,,,active,2024-05-20
+LG4SPPSJ,Eastgate Health Corp.,,eastgatehealth.example,San Francisco,CA,US,621111,563,,,active,2025-11-27
+LG5EAPOE,Patriot Systems Inc.,,patriotsystems.example,New York,NY,US,334513,198,,,active,2026-01-11
+LGCK3OSZ,Sentinel Medical Center Inc,,sentinelmedicalcenter.example,Houston,TX,US,623110,95,,,active,2024-12-05
+LGE0XQJN,Millbrook Wholesale LLC,,millbrookwholesale.example,Austin,TX,US,423830,2857,,,active,2026-02-01
+LGAKKCHJ,Lumen Automation Group,,lumenautomation.example,Charlotte,NC,US,333914,453,,,active,2025-02-09
+LGDBWDTT,Cardinal Transport Co.,,cardinaltransport.example,New York,NY,US,488510,976,,,active,2024-05-30
+LGDOOBQF,Harbor Health Group,,harborhealth.example,Houston,TX,US,623110,239,,,active,2026-08-04
+LG3OUSEC,Sunrise Credit Union,,sunrisecreditunion.example,Fort Wayne,IN,US,522110,4968,,,active,2024-08-09
+LG271RFG,Cornerstone Freight Corp.,,cornerstonefreight.example,Atlanta,GA,US,488510,350,,,active,2026-05-02
+LG1V163N,Mesa Distribution Co.,,mesadistribution.example,New York,NY,US,423830,304,,,active,2024-07-20
+LG6AM8J9,Sterling Health Partners Inc,,sterlinghealthpartners.example,Dayton,OH,US,622110,496,,,active,2026-09-11
+LG333B5S,Dunmore Software Inc,,dunmoresoftware.example,Rochester,NY,US,541511,5883,LGG3WA4Y,LGG3WA4Y,active,2025-03-31
+LGFX4L7M,Southport Healthcare LLC,,southporthealthcare.example,Atlanta,GA,US,621111,709,,,active,2024-12-01
+LG3MW7TX,Silverline Distribution Corporation,,silverlinedistribution.example,Los Angeles,CA,US,423610,292,,,active,2026-06-27
+LGFMVSZ3,"Frontier Health Holdings, Inc.",,frontierhealthholdings.example,Austin,TX,US,621111,1437,,,active,2025-05-05
+LG4FP1YF,Whitestone Digital Corp.,,whitestonedigital.example,Boston,MA,US,541512,826,,,active,2025-09-08
+LG90IY6B,Heron Fabrication Co.,,heronfabrication.example,Chicago,IL,US,333992,122,,,active,2024-10-11
+LGB9VE2X,Wexford Motion Co.,,wexfordmotion.example,Detroit,MI,US,333914,102,,,active,2026-04-12
+LG9LPNCB,Harbor Industrial Supply Corp.,,harborindustrialsupply.example,St. Louis,MO,US,423610,92,,,active,2025-06-22
+LGFQ1YSB,Tungsten Fabrication Group,,tungstenfabrication.example,Los Angeles,CA,US,334513,393,,,active,2024-05-27
+LGFWZI2X,Sterling Bank,,sterlingbank.example,Dallas,TX,US,522130,2552,,,active,2024-12-05
+LG9I9SBF,Juniper Freight Corporation,,juniperfreight.example,Atlanta,GA,US,484121,2597,,,active,2026-04-05
+LG3W0Y48,Ashford Drives Inc,,ashforddrives.example,Austin,TX,US,334519,242,,,active,2026-07-03
+LG8XHCMF,"Sunrise Express Holdings, Inc.",,sunriseexpressholdings.example,Pittsburgh,PA,US,488510,101,,,active,2025-12-03
+LG2CWQF5,Bridgeway Fluid Power Corporation,,bridgewayfluidpower.example,Pittsburgh,PA,US,334513,473,,,active,2024-05-14
+LG5PWB9I,Millbrook Data Group,,millbrookdata.example,Seattle,WA,US,541511,1528,,,active,2025-05-22
+LG7P7Y6O,Hargrove Care Network Inc,,hargrovecarenetwork.example,Dallas,TX,US,622110,104,,,active,2024-08-08
+LGAHEVOP,Halvorsen Precision LLC,,halvorsenprecision.example,Chicago,IL,US,333249,100,,,active,2026-07-28
+LG6R67V0,"Oakridge Health Partners Holdings, Inc.",,oakridgehealthpartnersholdings.example,Columbus,OH,US,621111,117,,,active,2025-05-07
+LGFO1DRZ,Whitman Industrial Co.,,whitmanindustrial.example,New York,NY,US,333249,667,,,active,2025-05-28
+LGAY89U1,Milestone Data Group,,milestonedata.example,Los Angeles,CA,US,541512,150,,,active,2025-02-05
+LGFFU7S0,Lantern Engineering Inc.,,lanternengineering.example,Los Angeles,CA,US,335314,3430,,,active,2024-04-17
+LGA49XOS,Gateway Healthcare Group,,gatewayhealthcare.example,Detroit,MI,US,621111,380,,,active,2025-03-18
+LGAV504J,Northgate Industrial Corp.,,northgateindustrial.example,Phoenix,AZ,US,334519,1178,,,active,2024-08-13
+LGC1GK4P,Vertex Wholesale Co.,,vertexwholesale.example,Dallas,TX,US,423610,105,,,active,2026-05-02
+LG5XWYIF,Benchmark Systems Co.,,benchmarksystems.example,Greenville,SC,US,334513,592,,,active,2025-06-29
+LG9NKJP3,Lantern Machine Works LLC,,lanternmachineworks.example,Indianapolis,IN,US,334519,701,,,active,2025-11-25
+LG9G8YWN,Crossroads AI Co.,,crossroadsai.example,Phoenix,AZ,US,513210,1394,,,active,2025-04-05
+LG7FKGP9,Fennimore Savings Bank,,fennimoresavingsbank.example,Los Angeles,CA,US,522130,230,,,active,2026-06-23
+LG1ONLDX,Vertex Controls Corporation,,vertexcontrols.example,Houston,TX,US,333914,405,,,active,2025-05-03
+LG89CS7O,Northwind AI Inc.,,northwindai.example,San Jose,CA,US,541511,1038,,,active,2025-12-05
+LG5MBGIX,Westfield Drives Inc.,,westfielddrives.example,New York,NY,US,335999,647,,,active,2026-06-25
+LGDURHNN,"Mariner Drives Holdings, Inc.",,marinerdrivesholdings.example,San Jose,CA,US,333992,314,,,active,2025-07-30
+LG1V8CYK,Harbor Digital LLC,,harbordigital.example,Seattle,WA,US,541511,597,,,active,2025-03-10
+LG857V2U,Nimbus Express Co.,,nimbusexpress.example,San Francisco,CA,US,493110,167,,,active,2026-06-09
+LG53O37L,Pioneer Automation Group,,pioneerautomation.example,San Francisco,CA,US,334513,105,,,inactive,2026-01-31
+LG9A4Q9H,Ironwood Instruments Corporation,,ironwoodinstruments.example,Austin,TX,US,333996,7149,,,active,2025-12-01
+LG2H8T7V,Vertex Healthcare Corporation,,vertexhealthcare.example,Charlotte,NC,US,623110,481,,,active,2024-06-04
+LGDWRIGM,Valley Fabrication Corp.,,valleyfabrication.example,San Jose,CA,US,334513,998,,,active,2026-07-24
+LG64YOPI,"Vertex Software Holdings, Inc.",,vertexsoftwareholdings.example,Houston,TX,US,513210,404,,,active,2026-01-30
+LG35RXK6,"Meadow Labs Holdings, Inc.",,meadowlabsholdings.example,New York,NY,US,541511,133,,,active,2026-03-20
+LGC34625,Halvorsen Engineering Co.,,halvorsenengineering.example,New York,NY,US,334513,153,,,active,2025-02-17
+LGDMR04F,Nimbus Digital Inc.,,nimbusdigital.example,Greenville,SC,US,541511,62,,,active,2024-10-02
+LGDUGGLM,Titan Transport Inc,,titantransport.example,San Francisco,CA,US,488510,2015,,,active,2026-08-21
+LG9V6AHG,"Titan Distribution Holdings, Inc.",,titandistributionholdings.example,Detroit,MI,US,423830,1799,,,active,2025-04-01
+LG6AACCO,"Anvil Freight Holdings, Inc.",,anvilfreightholdings.example,Charlotte,NC,US,493110,786,,,active,2025-03-04
+LGD1ATTZ,"Brookside Medical Center Holdings, Inc.",,brooksidemedicalcenterholdings.example,Los Angeles,CA,US,621111,49,,,active,2024-12-17
+LGAQHVWB,Kingsley Financial Co.,,kingsleyfinancial.example,San Jose,CA,US,522110,370,,,active,2025-01-23
+LGCJUXB7,Cornerstone Sensors LLC,,cornerstonesensors.example,Los Angeles,CA,US,333914,161,,,active,2025-07-16
+LG2OHHUH,Millbrook Software LLC,,millbrooksoftware.example,Detroit,MI,US,541715,1318,,,active,2025-10-03
+LGG76JB4,Heron Health Partners Corporation,,heronhealthpartners.example,Greenville,SC,US,621111,388,,,active,2025-05-05
+LGAZMCTD,Hollis Health Partners Group,,hollishealthpartners.example,Houston,TX,US,623110,315,,,active,2024-07-09
+LGFPB2IP,Greystone Manufacturing Inc,,greystonemanufacturing.example,Grand Rapids,MI,US,333914,401,,,active,2024-08-25
+LGCSBQ6F,Harbor Fluid Power Corporation,,harborfluidpower.example,San Jose,CA,US,333996,1629,,,active,2026-03-03
+LGE4X9PE,Halvorsen Industrial Supply Inc.,,halvorsenindustrialsupply.example,Austin,TX,US,423840,3611,,,active,2024-08-19
+LG8LDZQZ,Lumen Wholesale Corporation,,lumenwholesale.example,Austin,TX,US,423830,82,,,active,2025-04-02
+LG5D4AMK,"Nova Engineering Holdings, Inc.",,novaengineeringholdings.example,San Francisco,CA,US,333249,1198,,,active,2026-04-11
+LG344NJB,Bayside Sensors Group,,baysidesensors.example,Grand Rapids,MI,US,334519,148,,,active,2026-04-16
+LGGCIHGS,Lumen Sensors Inc.,,lumensensors.example,Indianapolis,IN,US,333992,2083,,,active,2025-11-06
+LGFLAWV5,Fennimore Machine Works Corporation,,fennimoremachineworks.example,Nashville,TN,US,335314,450,,,active,2025-03-05
+LG81I2B3,Redwood Wholesale Group,,redwoodwholesale.example,Los Angeles,CA,US,423840,164,,,active,2024-08-09
+LGFVNILG,Lantern Express Inc.,,lanternexpress.example,Columbus,OH,US,484121,5238,,,active,2026-09-04
+LG1VFCDL,Granite Systems Inc,,granitesystems.example,Seattle,WA,US,333249,1004,,,active,2025-10-01
+LGBVT1Q5,"Carrington Automation Holdings, Inc.",,carringtonautomationholdings.example,Detroit,MI,US,333249,160,,,active,2026-01-27
+LG8HACHI,Millbrook Motion Corp.,,millbrookmotion.example,Denver,CO,US,333996,1525,,,active,2024-06-15
+LGEQZ1UM,Horizon Health Inc,,horizonhealth.example,Dallas,TX,US,623110,785,,,active,2024-06-13
+LG35DN01,Clearwater Care Network LLC,,clearwatercarenetwork.example,Dallas,TX,US,622110,654,,,active,2025-04-07
+LG991G4M,Cobalt Health LLC,,cobalthealth.example,Houston,TX,US,622110,115,,,active,2025-04-18
+LG5KGY47,Apex Care Network Inc.,,apexcarenetwork.example,Seattle,WA,US,621111,105,,,active,2025-12-26
+LGDSB7G2,Foundry Freight Inc.,,foundryfreight.example,Nashville,TN,US,493110,2588,,,active,2025-01-28
+LGAFSAY1,Horizon AI Corp.,,horizonai.example,Denver,CO,US,541511,229,,,active,2025-03-15
+LG560U8N,Bridgeway Data LLC,,bridgewaydata.example,San Francisco,CA,US,541511,517,,,active,2024-09-29
+LG49ADHM,Orion Freight Group,,orionfreight.example,Phoenix,AZ,US,488510,181,,,active,2025-08-21
+LG29SPNE,Ashford Bank,,ashfordbank.example,Minneapolis,MN,US,522130,946,,,active,2026-08-02
+LG7Q0MNG,Southport Machine Works Group,,southportmachineworks.example,New York,NY,US,333992,2452,,,active,2024-05-11
+LG59GLA5,Quenby Digital Co.,,quenbydigital.example,Chicago,IL,US,541512,171,,,active,2025-09-06
+LG3TTSG9,"Matrix Health Partners Holdings, Inc.",,matrixhealthpartnersholdings.example,New York,NY,US,623110,284,,,active,2026-06-18
+LG9S5IAT,"Harbor Transport Holdings, Inc.",,harbortransportholdings.example,St. Louis,MO,US,493110,192,,,active,2026-04-12
+LG54F5YT,Sablecrest Robotics Inc.,,sablecrestrobotics.example,Seattle,WA,US,333998,700,LGA0P7HR,LGA0P7HR,active,2026-04-28
+LGC52KRO,Crossroads Bank,,crossroadsbank.example,Minneapolis,MN,US,522110,1181,,,active,2025-10-09
+LG4G9BK4,"Hillcrest Transport Holdings, Inc.",,hillcresttransportholdings.example,Austin,TX,US,488510,1994,,,active,2025-08-24
+LGD2OPND,Vector Bank,,vectorbank.example,Los Angeles,CA,US,522110,1685,,,active,2025-07-25
+LGC5QLI5,Keystone Analytics LLC,,keystoneanalytics.example,Nashville,TN,US,541512,54,LGCTDEUK,LGCTDEUK,active,2025-02-17
+LG51QSWH,Cobalt Care Network Inc,,cobaltcarenetwork.example,Denver,CO,US,623110,168,,,active,2025-03-24
+LGFY7NQH,Birch Analytics Corp.,,birchanalytics.example,Nashville,TN,US,513210,624,,,active,2026-06-13
+LGGG1KSG,Osprey Cloud LLC,,ospreycloud.example,Charlotte,NC,US,513210,2911,,,active,2025-01-11
+LGBS8AA0,Valley Health Partners Inc,,valleyhealthpartners.example,New York,NY,US,622110,819,,,active,2026-07-12
+LG9CO8FP,Ridgeview Systems Inc,,ridgeviewsystems.example,Minneapolis,MN,US,333914,119,,,active,2025-06-27
+LGEMU2IE,Ellison Savings Bank,,ellisonsavingsbank.example,San Jose,CA,US,522110,201,,,active,2025-06-10
+LGDVDDWS,Seaside Freight Group,,seasidefreight.example,San Jose,CA,US,488510,2316,,,active,2025-10-19
+LG8G80M8,Millbrook Technologies Corporation,,millbrooktechnologies.example,Boston,MA,US,513210,1248,,,active,2024-12-07
+LGDZ595Y,Highland Healthcare Corp.,,highlandhealthcare.example,Houston,TX,US,623110,792,,,active,2025-04-05
+LGF8OGZR,Dunmore Freight LLC,,dunmorefreight.example,Denver,CO,US,493110,75,,,active,2025-10-13
+LG3DPTIM,Granite Digital Corporation,,granitedigital.example,Seattle,WA,US,513210,111,,,active,2025-05-14
+LGB11O3Q,Sablecrest Credit Union,,sablecrestcreditunion.example,Los Angeles,CA,US,522130,1026,,,active,2024-12-25
+LGFCYBUB,Horizon Freight Corporation,,horizonfreight.example,New York,NY,US,484121,247,,,active,2024-05-19
+LGDP9P1Z,Hollis Industrial LLC,,hollisindustrial.example,Chicago,IL,US,333996,808,,,active,2025-05-15
+LG29LD13,Pioneer Digital Co.,,pioneerdigital.example,Austin,TX,US,541512,416,,,active,2024-06-18
+LGEZVD9Q,Sequoia Digital LLC,,sequoiadigital.example,Dayton,OH,US,513210,288,,,active,2024-10-03
+LG6D2O3E,Carrington Technologies Co.,,carringtontechnologies.example,Dayton,OH,US,513210,928,,,active,2025-09-03
+LGDXKCLH,Ellison Health Corporation,,ellisonhealth.example,Chicago,IL,US,621111,2610,,,active,2025-09-27
+LGE2CLR6,Heritage Precision Inc.,,heritageprecision.example,Atlanta,GA,US,334519,209,,,active,2025-09-27
+LG44HYQ1,Sunrise Automation Co.,,sunriseautomation.example,Cleveland,OH,US,333996,55,,,active,2025-09-25
+LG1RX1J4,Horizon Care Network Inc,,horizoncarenetwork.example,San Francisco,CA,US,621111,1253,,,active,2024-04-21
+LG35DHRB,Granite Capital Inc,,granitecapital.example,Boston,MA,US,522130,184,LGA9MFPZ,LGA9MFPZ,active,2026-03-24
+LGEH2EKI,"Falcon Instruments Holdings, Inc.",,falconinstrumentsholdings.example,Pittsburgh,PA,US,334519,804,,,active,2025-12-18
+LGBZD865,Highland Motion LLC,,highlandmotion.example,Boston,MA,US,334519,1208,,,active,2025-04-04
+LG3HMTIP,Redwood Drives Corporation,,redwooddrives.example,New York,NY,US,333914,276,,,active,2026-08-08
+LGAL8ID9,Guardian Motion Inc,,guardianmotion.example,Cleveland,OH,US,333996,380,,,active,2025-09-09
+LGECUA5Y,Stellar Healthcare Corporation,,stellarhealthcare.example,Atlanta,GA,US,623110,647,,,active,2026-01-16
+LGEJFPA9,Ellison Distribution Inc,,ellisondistribution.example,Dallas,TX,US,423830,410,,,active,2026-05-16
+LG77Y3R8,Anvil Analytics Co.,,anvilanalytics.example,Los Angeles,CA,US,541512,439,,,active,2025-08-12
+LGAIBLYD,Hargrove Fluid Power LLC,,hargrovefluidpower.example,Columbus,OH,US,333914,45,,,active,2024-04-16
+LGA0HMIB,"Meadow Care Network Holdings, Inc.",,meadowcarenetworkholdings.example,Milwaukee,WI,US,621111,222,,,active,2025-07-25
+LGE77TL1,Sequoia Transport Corporation,,sequoiatransport.example,New York,NY,US,493110,1131,,,active,2025-07-03
+LG52KZTI,Riverbend Digital Group,,riverbenddigital.example,Cleveland,OH,US,541715,909,,,active,2024-08-19
+LGFGJ651,Northgate Transport Corporation,,northgatetransport.example,Detroit,MI,US,493110,50,,,active,2026-03-23
+LGG9HX3U,Wexmoor Freight Group,,wexmoorfreight.example,Milwaukee,WI,US,484121,448,,,active,2025-05-30
+LG2LCU13,Cornerstone Savings Bank,,cornerstonesavingsbank.example,Charlotte,NC,US,523940,2419,,,active,2025-02-04
+LGAE0666,Landmark Data Inc.,,landmarkdata.example,Minneapolis,MN,US,541715,522,,,active,2026-08-22
+LGEMJP4E,Liberty Wholesale Corporation,,libertywholesale.example,Cleveland,OH,US,423840,139,,,active,2026-08-20
+LGDDCXMV,Ironwood Fluid Power Inc.,,ironwoodfluidpower.example,Dayton,OH,US,333996,50,,,active,2026-02-10
+LG7AX7ZF,Horizon Fabrication Corp.,,horizonfabrication.example,Boston,MA,US,333914,73,,,active,2026-05-25
+LG3ODC4L,Bridgeway Health Partners Group,,bridgewayhealthpartners.example,Boston,MA,US,621111,286,,,active,2026-04-11
+LG946D61,Oakridge Credit Union,,oakridgecreditunion.example,San Francisco,CA,US,522110,518,,,active,2025-02-04
+LG2HM5MW,"Keystone AI Holdings, Inc.",,keystoneaiholdings.example,Indianapolis,IN,US,541715,277,,,active,2026-04-10
+LGBE6WAT,Bayside Systems Inc.,,baysidesystems.example,Nashville,TN,US,334513,1227,,,active,2025-09-16
+LGE63065,Patriot Healthcare LLC,,patriothealthcare.example,Detroit,MI,US,621111,579,,,active,2025-02-14
+LG5GO3N3,Alder Medical Center Inc.,,aldermedicalcenter.example,New York,NY,US,621111,2104,,,active,2025-03-19
+LG2O15HC,Kingsley Fabrication Inc.,,kingsleyfabrication.example,Houston,TX,US,335314,107,,,active,2025-11-10
+LG2QI6HG,Anchor Medical Center Co.,,anchormedicalcenter.example,Cleveland,OH,US,622110,1334,,,active,2025-09-05
+LG7ZPKBS,Sablecrest Care Network Corporation,,sablecrestcarenetwork.example,Denver,CO,US,623110,388,,,active,2025-02-25
+LG7TWZO4,Compass Technologies Inc.,,compasstechnologies.example,San Francisco,CA,US,541511,4611,,,active,2025-11-10
+LGEZXZSO,Forge Controls Inc,,forgecontrols.example,Grand Rapids,MI,US,333996,491,,,active,2025-05-21
+LG384V82,Hollis Financial Corporation,,hollisfinancial.example,Charlotte,NC,US,523940,139,,,active,2025-12-15
+LG82PS8K,Northwind Analytics Co.,,northwindanalytics.example,Indianapolis,IN,US,541512,2224,,,active,2026-02-13
+LG5R8G7J,Orion Software LLC,,orionsoftware.example,Atlanta,GA,US,541511,427,,,active,2026-01-26
+LG8QLYXJ,Cobalt Express Corporation,,cobaltexpress.example,Phoenix,AZ,US,488510,804,,,active,2025-08-13
+LGGE82L5,"Cardinal Logistics Holdings, Inc.",,cardinallogisticsholdings.example,Dallas,TX,US,493110,43,,,active,2025-11-27
+LGGEQFCJ,Sierra Machine Works Inc.,,sierramachineworks.example,Minneapolis,MN,US,334519,171,,,active,2025-03-24
+LGC0OQE6,Sentinel Analytics Corporation,,sentinelanalytics.example,Cleveland,OH,US,513210,4195,,,active,2024-11-04
+LGC5KGHK,Riverbend Healthcare Inc,,riverbendhealthcare.example,San Francisco,CA,US,622110,3199,,,active,2024-12-01
+LG4Z2ZP6,Landmark Fabrication Corp.,,landmarkfabrication.example,Boston,MA,US,333992,76,,,active,2025-07-01
+LGFIHTUA,Cedar Credit Union,,cedarcreditunion.example,New York,NY,US,522110,633,,,active,2025-07-23
+LGBWL2H4,Greenfield Sensors Co.,,greenfieldsensors.example,Chicago,IL,US,335999,359,,,active,2024-06-18
+LG8CD4GT,Southport Financial Group,,southportfinancial.example,Denver,CO,US,522130,559,,,active,2025-09-14
+LG96ZY1Q,Sablecrest Wholesale Inc.,,sablecrestwholesale.example,Nashville,TN,US,423610,285,LG2UPNJ1,LG2UPNJ1,active,2025-03-08
+LGCDE85W,Mesa Fabrication Inc,,mesafabrication.example,Houston,TX,US,335999,152,,,active,2025-04-01
+LGEDK6DT,Oakridge Medical Center LLC,,oakridgemedicalcenter.example,Indianapolis,IN,US,623110,2250,,,active,2025-01-16
+LGFH76FQ,Evergreen Automation Corp.,,evergreenautomation.example,Seattle,WA,US,333996,1214,,,active,2025-08-14
+LG65IJY9,Greenfield Fabrication LLC,,greenfieldfabrication.example,Columbus,OH,US,333249,593,,,active,2026-04-23
+LGF6PPLS,Prairie Medical Center Corp.,,prairiemedicalcenter.example,Milwaukee,WI,US,622110,2498,,,active,2025-09-02
+LGASZBO5,Meadow Logistics Inc,,meadowlogistics.example,Chicago,IL,US,484121,2676,,,active,2026-01-03
+LG3XI1EQ,"Ridgeview Automation Holdings, Inc.",,ridgeviewautomationholdings.example,San Francisco,CA,US,334513,355,,,active,2024-12-16
+LGB51M2Y,Prescott Data Group,,prescottdata.example,San Francisco,CA,US,541512,523,,,active,2026-05-27
+LGB5TSEO,Birch Transport Inc,,birchtransport.example,Dallas,TX,US,488510,291,,,active,2025-05-20
+LGAG95PO,Highland Supply Co,,highlandsupplyco.example,Chicago,IL,US,423830,68,,,active,2025-01-03
+LGDHV8FY,"Ashford Analytics Holdings, Inc.",,ashfordanalyticsholdings.example,Boston,MA,US,541715,1774,,,active,2024-12-30
+LG6QOMLF,Merrick Financial LLC,,merrickfinancial.example,Dallas,TX,US,522130,615,,,active,2026-08-05
+LG4UFLR0,Valley Capital Co.,,valleycapital.example,Nashville,TN,US,523940,362,,,active,2024-04-18
+LG4HKKM4,Langford Fabrication Group,,langfordfabrication.example,Dallas,TX,US,333914,84,,,active,2025-10-22
+LGBE9KR7,"Sunrise Transport Holdings, Inc.",,sunrisetransportholdings.example,Cleveland,OH,US,493110,475,,,active,2024-04-25
+LG3U6L9C,Alder Technologies Inc.,,aldertechnologies.example,Denver,CO,US,541715,341,,,active,2026-08-06
+LG3478HS,Alder Credit Union,,aldercreditunion.example,Columbus,OH,US,523940,51,,,active,2026-05-01
+LG8BX7SO,Apex Sensors Corporation,,apexsensors.example,Indianapolis,IN,US,334513,16275,,,active,2024-10-08
+LG99SFN1,Gateway Freight Inc.,,gatewayfreight.example,Los Angeles,CA,US,484121,1311,,,active,2024-06-26
+LG5XFBYL,"Ridgeview Industrial Supply Holdings, Inc.",,ridgeviewindustrialsupplyholdings.example,Detroit,MI,US,423610,399,,,active,2026-06-09
+LG8BA5CO,"Hillcrest Instruments Holdings, Inc.",,hillcrestinstrumentsholdings.example,Columbus,OH,US,335999,241,,,active,2025-08-15
+LGDZ9YRC,Hargrove Financial Corp.,,hargrovefinancial.example,Minneapolis,MN,US,522130,646,,,active,2024-06-29
+LG8KUWYR,Alder Labs Inc.,,alderlabs.example,Detroit,MI,US,541715,1320,,,active,2026-08-31
+LG6XWSF4,Tungsten Capital Inc,,tungstencapital.example,Phoenix,AZ,US,523940,127,,,active,2024-11-01
+LG42SYHA,Riverbend Credit Union,,riverbendcreditunion.example,Charlotte,NC,US,522110,765,,,active,2025-03-19
+LG9WKMEI,"Halvorsen Health Partners Holdings, Inc.",,halvorsenhealthpartnersholdings.example,Nashville,TN,US,621111,2356,,,active,2026-06-28
+LG4R52FU,Sterling Manufacturing Inc,,sterlingmanufacturing.example,Milwaukee,WI,US,333996,49,,,active,2025-11-12
+LGEGUBUN,Patriot Technologies Co.,,patriottechnologies.example,Detroit,MI,US,541512,247,,,active,2024-08-11
+LGBPC15P,Birch Care Network Group,,birchcarenetwork.example,Houston,TX,US,622110,1587,,,active,2025-06-14
+LG5I01SU,Oakridge Financial Group,,oakridgefinancial.example,Charlotte,NC,US,522130,2773,,,active,2026-04-07
+LG8WNF80,Brightwater AI Co.,,brightwaterai.example,Los Angeles,CA,US,541512,82,,,active,2025-07-18
+LGAMBKL9,Pinnacle Data Inc.,,pinnacledata.example,Los Angeles,CA,US,541715,221,,,active,2026-02-18
+LG5J66N4,Heron Wholesale Group,,heronwholesale.example,Cleveland,OH,US,423840,2772,,,active,2024-07-22
+LGDHSLI4,Cobalt Instruments LLC,,cobaltinstruments.example,Cleveland,OH,US,334513,137,,,active,2026-01-18
+LG7U7OPP,Apex Labs Corporation,,apexlabs.example,Indianapolis,IN,US,541512,1459,,,active,2024-11-28
+LG3RTAOO,Frontier Capital LLC,,frontiercapital.example,Chicago,IL,US,522130,995,,,active,2024-10-18
+LGGBTP8C,Milestone Health Inc.,,milestonehealth.example,Dayton,OH,US,622110,82,,,active,2025-07-19
+LGDA5R16,Quenby Robotics Corp.,,quenbyrobotics.example,Detroit,MI,US,333992,6624,,,active,2025-01-26
+LG3JCYLT,Blackstone Supply Co,,blackstonesupplyco.example,Phoenix,AZ,US,423840,193,,,active,2026-02-09
+LGCAE0H6,"Hollis Sensors Holdings, Inc.",,hollissensorsholdings.example,San Jose,CA,US,333249,253,,,active,2026-03-07
+LG6CVV46,Prescott Drives Corporation,,prescottdrives.example,Houston,TX,US,335314,1127,,,active,2024-07-27
+LGEB6WX6,Frontier Distribution Group,,frontierdistribution.example,Dallas,TX,US,423830,2200,,,active,2025-12-22
+LGFEYS86,Quantum Supply Co,,quantumsupplyco.example,Seattle,WA,US,423610,191,,,active,2026-02-03
+LGGB3YCF,Matrix Medical Center Co.,,matrixmedicalcenter.example,Atlanta,GA,US,621111,78,,,active,2024-10-14
+LG3UZIL5,Sequoia Logistics Inc.,,sequoialogistics.example,Nashville,TN,US,484121,125,,,active,2025-10-13
+LGG5U8ER,Cedar Machine Works Group,,cedarmachineworks.example,Milwaukee,WI,US,333996,134,,,active,2026-08-14
+LGDTSMQD,Westfield Express Co.,,westfieldexpress.example,Houston,TX,US,484121,104,,,active,2025-07-07
+LG6M4YKZ,Hargrove Distribution Inc.,,hargrovedistribution.example,San Francisco,CA,US,423610,238,,,active,2025-01-20
+LG821O0N,Kingsley Freight LLC,,kingsleyfreight.example,Dallas,TX,US,493110,2225,,,active,2026-07-16
+LG9NSWZQ,Summit Manufacturing Group,,summitmanufacturing.example,Seattle,WA,US,333996,62,,,active,2025-06-23
+LG2G3Y1I,Ironwood Engineering LLC,,ironwoodengineering.example,New York,NY,US,334519,416,,,active,2025-01-31
+LGEKXIPL,Bridgeway Financial Corporation,,bridgewayfinancial.example,Atlanta,GA,US,523940,160,,,active,2024-09-20
+LG8KTR9C,Kingsley Instruments LLC,,kingsleyinstruments.example,Minneapolis,MN,US,334513,379,,,active,2025-04-10
+LGFKBNW3,"Dunmere Care Network Holdings, Inc.",,dunmerecarenetworkholdings.example,Indianapolis,IN,US,621111,20,,,active,2025-08-20
+LG8P935F,"Crossroads Motion Holdings, Inc.",,crossroadsmotionholdings.example,Phoenix,AZ,US,333996,44,,,active,2025-07-13
+LG4ENW2Z,Cornerstone Financial Inc.,,cornerstonefinancial.example,New York,NY,US,522110,3989,,,active,2024-10-04
+LG6I1ML8,Brookside Financial LLC,,brooksidefinancial.example,Houston,TX,US,522130,101,,,active,2026-05-08
+LGGC5808,Riverbend Labs Corp.,,riverbendlabs.example,Denver,CO,US,513210,620,,,active,2025-12-12
+LG97OYAT,Meadow Systems Corp.,,meadowsystems.example,Detroit,MI,US,334519,562,,,active,2026-05-23
+LG3R86WJ,Hillcrest Savings Bank,,hillcrestsavingsbank.example,Indianapolis,IN,US,522110,854,,,active,2026-05-18
+LGADH6XQ,Sablecrest Systems Corp.,,sablecrestsystems.example,Detroit,MI,US,333914,2901,,,active,2025-11-05
+LG2MFCUA,Garrison Instruments Co.,,garrisoninstruments.example,New York,NY,US,334519,192,,,active,2026-04-13
+LGDQ84KL,Brookside Health Partners Corp.,,brooksidehealthpartners.example,Los Angeles,CA,US,622110,23,,,active,2025-05-28
+LGFBI7ML,Ashford Care Network LLC,,ashfordcarenetwork.example,Atlanta,GA,US,623110,339,,,active,2024-08-30
+LG4QJ4YY,Hillcrest Drives Inc.,,hillcrestdrives.example,Atlanta,GA,US,335999,771,,,active,2025-07-15
+LG27AQL8,Zenith Capital Corporation,,zenithcapital.example,Chicago,IL,US,523940,142,,,active,2025-09-10
+LG5PQT8K,Meadow Automation Group,,meadowautomation.example,Boston,MA,US,334513,132,,,active,2025-04-28
+LGDMZ40N,Bayside Controls Inc,,baysidecontrols.example,Columbus,OH,US,335314,345,,,active,2024-11-01
+LGAKSWJP,Heron Industrial Supply Group,,heronindustrialsupply.example,Columbus,OH,US,423840,425,,,active,2026-05-29
+LGB0LITK,Guardian Savings Bank,,guardiansavingsbank.example,New York,NY,US,523940,942,,,active,2025-09-05
+LG6BYVFR,Zenith Data Corporation,,zenithdata.example,Austin,TX,US,541512,2012,,,active,2025-06-15
+LG6A58QY,Carrington Distribution Co.,,carringtondistribution.example,Indianapolis,IN,US,423840,906,,,active,2025-08-31
+LGAFRWHF,Garrison Savings Bank,,garrisonsavingsbank.example,Houston,TX,US,522110,852,,,active,2025-08-28
+LG9D1MB1,Oakridge Industrial Supply Inc,,oakridgeindustrialsupply.example,Seattle,WA,US,423610,94,,,active,2024-12-18
+LG79F76V,"Garrison Capital Holdings, Inc.",,garrisoncapitalholdings.example,Chicago,IL,US,522110,347,,,active,2025-08-03
+LG2KHXKA,Ridgeview Credit Union,,ridgeviewcreditunion.example,Chicago,IL,US,522130,529,,,active,2025-05-15
+LGBKVM05,Harborview Capital Inc.,,harborviewcapital.example,Seattle,WA,US,522110,680,,,active,2024-10-09
+LGDLYJ51,Birch Controls Group,,birchcontrols.example,Seattle,WA,US,333249,625,,,active,2024-10-10
+LGDA573I,Summit Cloud LLC,,summitcloud.example,Los Angeles,CA,US,541511,73,,,active,2026-05-15
+LGEY9CCX,"Sequoia Wholesale Holdings, Inc.",,sequoiawholesaleholdings.example,New York,NY,US,423840,1728,,,active,2026-01-06
+LGBHAS3E,Pioneer Fabrication Group,,pioneerfabrication.example,St. Louis,MO,US,333914,2053,,,active,2026-03-31
+LG7TA0YA,Northgate Software Corp.,,northgatesoftware.example,Detroit,MI,US,541512,70,,,active,2025-01-18
+LGCZC7BR,Brightwater Care Network Inc,,brightwatercarenetwork.example,New York,NY,US,622110,342,,,active,2024-12-12
+LG8QGH1S,Hargrove Industrial Supply Corporation,,hargroveindustrialsupply.example,Columbus,OH,US,423830,180,,,active,2025-06-07
+LG3UEL8T,Cedar Credit Union,,cedarcreditunion.example,New York,NY,US,522110,126,,,inactive,2026-05-31
+LG4R8O9L,Ashford Medical Center Co.,,ashfordmedicalcenter.example,Dallas,TX,US,623110,131,,,active,2026-05-07
+LGCTIKFK,Brightwater Health LLC,,brightwaterhealth.example,Boston,MA,US,622110,1263,,,active,2024-12-11
+LG5KYR9Y,Ellison Fabrication Corp.,,ellisonfabrication.example,Indianapolis,IN,US,334513,93,,,active,2026-08-17
+LGD48PIT,Pinnacle Industrial Group,,pinnacleindustrial.example,Nashville,TN,US,335314,882,,,active,2024-08-17
+LGDBJYEK,Forge Healthcare Corporation,,forgehealthcare.example,Charlotte,NC,US,621111,99,,,active,2024-07-27
+LG6XJG8E,Mesa Industrial Supply Co.,,mesaindustrialsupply.example,Milwaukee,WI,US,423610,2098,,,active,2025-03-16
+LG9U54ST,Crestview Healthcare Inc,,crestviewhealthcare.example,Atlanta,GA,US,623110,965,,,active,2024-08-24
+LGEFXV6T,Beacon Engineering Inc,,beaconengineering.example,San Francisco,CA,US,333992,86,,,active,2026-02-19
+LG51I2PC,Prairie Distribution Corporation,,prairiedistribution.example,Dallas,TX,US,423830,92,,,active,2024-04-19
+LG5I85WN,Stellar Data Inc.,,stellardata.example,Houston,TX,US,541512,1438,,,active,2025-08-09
+LGE5IBSE,Foundry Fluid Power Group,,foundryfluidpower.example,Detroit,MI,US,333996,85,,,active,2025-12-06
+LGFN7T0I,Blackstone Express Corp.,,blackstoneexpress.example,Dayton,OH,US,484121,2105,,,active,2026-07-30
+LG737H31,Cornerstone Logistics Corporation,,cornerstonelogistics.example,Boston,MA,US,493110,918,,,active,2025-01-22
+LG49BF16,Nova Health Partners Co.,,novahealthpartners.example,Austin,TX,US,621111,859,,,active,2025-11-11
+LG7UHDOK,Greenfield Systems LLC,,greenfieldsystems.example,Houston,TX,US,334519,81,,,active,2026-04-08
+LGEPKPHU,Alder Controls Group,,aldercontrols.example,Houston,TX,US,335999,183,,,active,2024-09-14
+LGCLABP7,Osprey Digital Co.,,ospreydigital.example,Houston,TX,US,513210,880,,,active,2024-12-13
+LG4KJ8BD,Merrick Express Inc,,merrickexpress.example,Boston,MA,US,484121,217,,,active,2025-06-19
+LG6VCA0Q,Granite Bank,,granitebank.example,New York,NY,US,522130,58,,,active,2026-06-16
+LG6SBAST,Orion Analytics Inc,,orionanalytics.example,Chicago,IL,US,541512,273,,,active,2026-08-18
+LG9U31EX,Ledger Industrial Co.,,ledgerindustrial.example,Los Angeles,CA,US,333914,158,,,active,2025-03-19
+LG55O3RS,Highland Industrial Supply LLC,,highlandindustrialsupply.example,Detroit,MI,US,423840,957,,,active,2025-11-06
+LGEG4B35,Bridgeway Transport LLC,,bridgewaytransport.example,Pittsburgh,PA,US,488510,338,,,active,2026-06-29
+LGCE5SLF,Zenith Medical Center Inc,,zenithmedicalcenter.example,Dallas,TX,US,621111,1189,,,active,2026-07-18
+LG4WJV2G,Millbrook Industrial Supply Inc,,millbrookindustrialsupply.example,Dallas,TX,US,423610,551,,,active,2024-07-26
+LG2CIITP,Northwind Systems Inc,,northwindsystems.example,Detroit,MI,US,335999,57,,,active,2024-09-11
+LG7XPJDN,"Stellar Logistics Holdings, Inc.",,stellarlogisticsholdings.example,Milwaukee,WI,US,484121,188,,,active,2025-05-23
+LGB07OGW,Meadow Financial Group,,meadowfinancial.example,New York,NY,US,523940,167,,,active,2025-03-15
+LGE3BH1D,Prairie Cloud Co.,,prairiecloud.example,San Jose,CA,US,541715,63433,,,active,2026-01-31
+LG5NTNIV,Carrington Wholesale Co.,,carringtonwholesale.example,Austin,TX,US,423830,112,,,active,2025-12-08
+LGBRDBKF,"Hargrove Cloud Holdings, Inc.",,hargrovecloudholdings.example,Cleveland,OH,US,541512,450,,,active,2026-03-05
+LG7RRKAJ,Lantern Freight Co.,,lanternfreight.example,Phoenix,AZ,US,488510,465,,,active,2026-04-07
+LG5FKR2V,Fennimore Fluid Power Inc,,fennimorefluidpower.example,Minneapolis,MN,US,334513,181,,,active,2024-10-28
+LGG43DDY,"Halvorsen Drives Holdings, Inc.",,halvorsendrivesholdings.example,Cleveland,OH,US,333249,97,,,active,2024-11-29
+LGBJSB9F,"Eastgate Wholesale Holdings, Inc.",,eastgatewholesaleholdings.example,Dallas,TX,US,423830,273,,,active,2024-10-11
+LGAP2AOE,Juniper Engineering Corporation,,juniperengineering.example,Fort Wayne,IN,US,334513,117,,,active,2024-11-11
+LGEC0T58,Hollis Drives Corporation,,hollisdrives.example,Cleveland,OH,US,335999,1236,,,active,2026-01-16
+LG9VST6Z,Keystone Distribution Corp.,,keystonedistribution.example,Phoenix,AZ,US,423840,6337,,,active,2025-09-25
+LG27AT6R,Lakeshore Precision Inc.,,lakeshoreprecision.example,Pittsburgh,PA,US,333249,434,,,active,2024-05-04
+LG8NG5KD,Quenby Health Partners Group,,quenbyhealthpartners.example,San Francisco,CA,US,621111,3321,,,active,2026-02-02
+LG2QVGG8,Meadow Health Partners LLC,,meadowhealthpartners.example,Austin,TX,US,621111,799,,,active,2026-02-18
+LG7K8JWF,Osprey Bank,,ospreybank.example,Boston,MA,US,523940,196,,,active,2025-10-05
+LG7J2C1N,Beacon Supply Co,,beaconsupplyco.example,Indianapolis,IN,US,423610,196,,,active,2025-07-02
+LG2W33K5,Pinnacle Distribution Co.,,pinnacledistribution.example,Indianapolis,IN,US,423840,4482,,,active,2025-05-16
+LG9Y11TD,"Meadow AI Holdings, Inc.",,meadowaiholdings.example,Seattle,WA,US,541715,3293,,,active,2025-09-04
+LGFH2KQA,Pioneer Industrial Supply Inc.,,pioneerindustrialsupply.example,New York,NY,US,423610,198,,,active,2025-09-15
+LG43B6UO,Greystone Health Corporation,,greystonehealth.example,Phoenix,AZ,US,623110,261,,,active,2025-05-31
+LGCT0PV3,Highland Engineering Inc.,,highlandengineering.example,Dallas,TX,US,334513,210,,,active,2026-03-20
+LG56EUSQ,Whitestone Fabrication Group,,whitestonefabrication.example,Nashville,TN,US,335999,890,,,active,2025-03-22
+LG50NRUQ,Quantum Industrial Corp.,,quantumindustrial.example,Chicago,IL,US,333996,154,,,active,2024-08-19
+LGEKTW19,Hillcrest Data LLC,,hillcrestdata.example,Boston,MA,US,541715,2469,,,active,2025-07-10
+LGDBVPL0,Heritage Distribution Inc,,heritagedistribution.example,Detroit,MI,US,423830,179,,,active,2025-03-12
+LG8Z2IN4,Northwind Data Inc,,northwinddata.example,Atlanta,GA,US,541512,141,,,active,2025-07-05
+LGBMDSWL,Riverbend Express Group,,riverbendexpress.example,Chicago,IL,US,493110,7989,,,active,2024-05-01
+LG6WCIUN,Bradford Instruments LLC,,bradfordinstruments.example,Greenville,SC,US,335999,110,,,active,2024-09-17
+LGAAPVUG,Millbrook Express Group,,millbrookexpress.example,Columbus,OH,US,493110,478,,,active,2025-12-16
+LGD6PALK,Birch Capital Co.,,birchcapital.example,Phoenix,AZ,US,522110,240,,,active,2026-08-27
+LG5QVBOI,Keystone Fabrication Corp.,,keystonefabrication.example,Columbus,OH,US,335314,75,,,active,2025-10-01
+LG57XIJQ,Fennimore Capital Co.,,fennimorecapital.example,Seattle,WA,US,522130,654,,,active,2025-10-24
+LG6USSKQ,Crestview Credit Union,,crestviewcreditunion.example,Pittsburgh,PA,US,522130,1035,,,active,2024-05-10
+LG3I5GAL,"Patriot Fabrication Holdings, Inc.",,patriotfabricationholdings.example,New York,NY,US,333996,1468,,,active,2024-10-15
+LG9E367E,Trailhead Distribution LLC,,trailheaddistribution.example,Chicago,IL,US,423840,339,,,active,2025-04-01
+LGDIWKB9,Juniper Fluid Power Group,,juniperfluidpower.example,St. Louis,MO,US,335999,1372,,,active,2025-06-13
+LGB01KU1,Nova Credit Union,,novacreditunion.example,Detroit,MI,US,522110,63,,,active,2024-12-21
+LG5SU8ZP,Bradford Health Corporation,,bradfordhealth.example,St. Louis,MO,US,622110,1902,,,active,2025-06-30
+LGEX6CN8,Ashford Fluid Power Inc,,ashfordfluidpower.example,Chicago,IL,US,335314,92,,,active,2025-10-24
+LG1VVRG7,"Garrison Controls Holdings, Inc.",,garrisoncontrolsholdings.example,St. Louis,MO,US,333996,1614,,,active,2024-09-26
+LGAZE459,Vertex Labs LLC,,vertexlabs.example,Austin,TX,US,541715,719,,,active,2024-12-10
+LGF41XKT,Apex Digital Co.,,apexdigital.example,New York,NY,US,513210,83,,,active,2025-09-28
+LG7QX3CG,Orion Distribution Group,,oriondistribution.example,Rochester,NY,US,423830,235,,,active,2026-02-13
+LGBAO08E,Southport Systems LLC,,southportsystems.example,Phoenix,AZ,US,333249,430,,,active,2026-04-25
+LG49AWPI,Anchor Fluid Power Group,,anchorfluidpower.example,Phoenix,AZ,US,333249,363,,,active,2025-03-11
+LG2MS5HI,Zenith Digital Group,,zenithdigital.example,Atlanta,GA,US,541715,470,,,active,2025-06-01
+LG1RMAXW,Bridgeway Software LLC,,bridgewaysoftware.example,Dallas,TX,US,541511,709,,,active,2026-04-08
+LGF2TEKD,Lantern Motion Inc,,lanternmotion.example,Cleveland,OH,US,335999,881,,,active,2024-04-28
+LG4I2V03,"Lakeshore Data Holdings, Inc.",,lakeshoredataholdings.example,Houston,TX,US,541715,202,,,active,2024-08-20
+LGBFEAJ6,Alder Automation Co.,,alderautomation.example,San Francisco,CA,US,335999,435,,,active,2026-03-21
+LGAMLYNW,Polaris Instruments LLC,,polarisinstruments.example,Seattle,WA,US,335314,107,,,active,2024-10-09
+LGCV4PSS,Liberty Logistics LLC,,libertylogistics.example,Nashville,TN,US,493110,164,,,active,2025-11-22
+LG80BIFQ,Sunrise Industrial Supply Inc.,,sunriseindustrialsupply.example,Pittsburgh,PA,US,423610,1386,,,active,2026-05-06
+LGD7IKWT,Gateway Distribution Inc,,gatewaydistribution.example,Minneapolis,MN,US,423830,574,,,active,2025-06-15
+LG9BDK2P,Bridgeway Healthcare Corp.,,bridgewayhealthcare.example,Nashville,TN,US,623110,4039,,,active,2026-07-14
+LG6VC8WX,Highland Logistics Corporation,,highlandlogistics.example,Milwaukee,WI,US,484121,69,,,active,2025-01-06
+LG3H6XKU,Cardinal Drives Inc.,,cardinaldrives.example,New York,NY,US,334513,320,,,active,2025-09-18
+LG4EJJ90,Polaris Wholesale Group,,polariswholesale.example,New York,NY,US,423840,461,,,active,2026-08-12
+LGDG5RWO,Riverbend Motion Inc,,riverbendmotion.example,St. Louis,MO,US,333996,984,,,active,2025-01-02
+LG8RXBTL,"Seaside Controls Holdings, Inc.",,seasidecontrolsholdings.example,Seattle,WA,US,334519,107,,,active,2025-07-19
+LG5TMLAS,Polaris Drives Inc,,polarisdrives.example,Detroit,MI,US,333992,654,,,active,2025-07-26
+LG5K9G83,Hargrove Labs Co.,,hargrovelabs.example,Columbus,OH,US,541715,377,,,active,2024-05-18
+LGDRJ9DJ,"Whitman Health Partners Holdings, Inc.",,whitmanhealthpartnersholdings.example,Boston,MA,US,622110,1720,,,active,2025-07-12
+LGEF3KCS,Titan Health Partners Corp.,,titanhealthpartners.example,Atlanta,GA,US,623110,2564,,,active,2024-08-24
+LGCRZCDS,Fairview Freight Corporation,,fairviewfreight.example,Charlotte,NC,US,493110,997,,,active,2024-10-10
+LG9CK8IX,Pinnacle Process Equipment Co.,,pinnacleprocessequipment.example,Houston,TX,US,333996,2630,,,active,2024-12-20
+LG2RYP7A,Aspen Fabrication Corporation,,aspenfabrication.example,Houston,TX,US,333992,489,,,active,2026-07-28
+LG3M9F44,Forge Financial Corp.,,forgefinancial.example,Seattle,WA,US,523940,115,,,active,2026-08-29
+LG9J75KI,Prairie Precision Corporation,,prairieprecision.example,Grand Rapids,MI,US,334519,2806,,,active,2025-11-02
+LGC2JL1Z,Keystone Supply Co,,keystonesupplyco.example,San Francisco,CA,US,423830,762,,,active,2024-06-07
+LG8HX7IY,Carrington Medical Center Group,,carringtonmedicalcenter.example,St. Louis,MO,US,621111,310,,,active,2024-10-28
+LG3JHHAX,Merrick Labs Inc.,,merricklabs.example,Columbus,OH,US,541511,403,,,active,2025-05-28
+LG25YC7A,Sablecrest Express Inc.,,sablecrestexpress.example,Nashville,TN,US,488510,497,,,active,2026-09-21
+LG9CUFEY,Trailhead Cloud Co.,,trailheadcloud.example,Denver,CO,US,541511,678,,,active,2025-03-03
+LGD6NDSL,Patriot Industrial Supply Group,,patriotindustrialsupply.example,Houston,TX,US,423610,207,,,active,2026-08-08
+LGB0GC4F,Merrick Fluid Power Inc,,merrickfluidpower.example,Atlanta,GA,US,335314,939,,,active,2026-05-26
+LGG26RH9,"Westfield Health Holdings, Inc.",,westfieldhealthholdings.example,Atlanta,GA,US,622110,2344,,,active,2025-11-18
+LGDEJLDW,Valley Digital Group,,valleydigital.example,San Jose,CA,US,513210,227,,,active,2026-06-21
+LGGCJ4XY,Cornerstone Care Network Corporation,,cornerstonecarenetwork.example,Minneapolis,MN,US,621111,278,,,active,2025-02-18
+LGCEVR3J,Fairview Care Network Inc,,fairviewcarenetwork.example,Chicago,IL,US,622110,1860,,,active,2024-11-29
+LG428EKK,Benchmark Health Partners Inc.,,benchmarkhealthpartners.example,Seattle,WA,US,622110,347,,,active,2026-04-05
+LG84K8BY,Birch Logistics Inc.,,birchlogistics.example,Indianapolis,IN,US,493110,238,,,active,2024-04-14
+LGD3T39O,Hawthorne Motion Inc.,,hawthornemotion.example,Houston,TX,US,333249,990,,,active,2024-12-23
+LGD493ET,Cardinal Analytics Corporation,,cardinalanalytics.example,Los Angeles,CA,US,541511,150,,,active,2025-11-29
+LG5TG6HF,"Crossroads Data Holdings, Inc.",,crossroadsdataholdings.example,San Jose,CA,US,513210,234,,,active,2026-01-29
+LG2BQ541,Wexford Digital LLC,,wexforddigital.example,Houston,TX,US,541715,2548,,,active,2024-07-11
+LG61VQLK,Summit Digital Inc,,summitdigital.example,Atlanta,GA,US,513210,51,,,active,2025-04-07
+LG2HL186,"Mesa Care Network Holdings, Inc.",,mesacarenetworkholdings.example,Columbus,OH,US,622110,3836,,,active,2024-04-23
+LG9KKT4E,Merrick Supply Co,,merricksupplyco.example,Boston,MA,US,423840,71,,,active,2026-06-28
+LG6YDIMF,Mariner Instruments Corporation,,marinerinstruments.example,Chicago,IL,US,333914,450,,,active,2024-04-15
+LGEEJF55,Ironwood Health Partners Inc.,,ironwoodhealthpartners.example,Dallas,TX,US,623110,1374,,,active,2024-07-19
+LGE8SHB5,Heron Instruments LLC,,heroninstruments.example,Indianapolis,IN,US,335999,507,,,active,2024-10-01
+LGG4E44X,Crossroads Health Inc,,crossroadshealth.example,Grand Rapids,MI,US,623110,264,,,active,2024-09-11
+LGDVSTL2,"Crestview Analytics Holdings, Inc.",,crestviewanalyticsholdings.example,St. Louis,MO,US,541512,61,,,active,2026-02-02
+LG6G5Z6C,Hawthorne Drives Corporation,,hawthornedrives.example,Grand Rapids,MI,US,334519,6766,,,active,2026-02-16
+LG4YZ7E5,Tungsten Cloud Inc,,tungstencloud.example,Boston,MA,US,541715,33,,,inactive,2025-11-07
+LGG276G3,Riverbend Savings Bank,,riverbendsavingsbank.example,San Jose,CA,US,522110,1457,,,active,2026-07-18
+LGAZ14FA,"Dunmore Logistics Holdings, Inc.",,dunmorelogisticsholdings.example,Minneapolis,MN,US,484121,169,,,active,2024-07-15
+LG7KXTH2,Harborview Motion Group,,harborviewmotion.example,Nashville,TN,US,335999,404,,,active,2025-07-27
+LGF31UUS,Millbrook Digital Inc,,millbrookdigital.example,New York,NY,US,541512,4106,,,active,2025-07-07
+LG9GKJRA,Zenith Precision Group,,zenithprecision.example,Denver,CO,US,333914,6467,,,active,2025-04-24
+LG2WKR2K,Harbor Motion Co.,,harbormotion.example,New York,NY,US,334513,619,,,active,2024-10-11
+LG8J7373,Greenfield Care Network Co.,,greenfieldcarenetwork.example,Cleveland,OH,US,623110,270,,,active,2026-07-20
+LGD7VL9Q,Lakeshore Analytics Inc,,lakeshoreanalytics.example,New York,NY,US,541511,806,,,active,2026-07-04
+LG2Y38Q1,Vertex Manufacturing Inc.,,vertexmanufacturing.example,Seattle,WA,US,334519,745,,,active,2024-12-20
+LGG7E3U4,Fennimore AI Corporation,,fennimoreai.example,San Jose,CA,US,541511,150,,,active,2025-11-26
+LGC82CLL,"Tungsten Software Holdings, Inc.",,tungstensoftwareholdings.example,Pittsburgh,PA,US,541715,1677,,,active,2025-11-17
+LG5Y1YPN,Dunmore Health Partners LLC,,dunmorehealthpartners.example,Atlanta,GA,US,623110,193,,,active,2025-12-10
+LG79B0TD,Ironwood Systems LLC,,ironwoodsystems.example,Detroit,MI,US,333996,1888,,,active,2026-08-25
+LG3JSUFW,Lantern AI Co.,,lanternai.example,Atlanta,GA,US,541715,1267,,,active,2025-08-07
+LG3IET9W,Bayside Machine Works Inc.,,baysidemachineworks.example,Chicago,IL,US,333996,478,,,active,2026-06-12
+LGDNDLXF,Granite AI Group,,graniteai.example,Boston,MA,US,513210,65,,,active,2026-08-23
+LGD12YQH,"Sierra Wholesale Holdings, Inc.",,sierrawholesaleholdings.example,Atlanta,GA,US,423610,3431,,,active,2024-08-31
+LG4AFV7P,"Ashford Financial Holdings, Inc.",,ashfordfinancialholdings.example,Indianapolis,IN,US,522110,500,,,active,2024-09-27
+LG9FYHZX,"Compass Freight Holdings, Inc.",,compassfreightholdings.example,Austin,TX,US,488510,1120,,,active,2025-01-11
+LGB8PILV,Quenby Logistics Co.,,quenbylogistics.example,St. Louis,MO,US,493110,509,,,active,2025-05-30
+LGFT1OZ6,Birch Credit Union,,birchcreditunion.example,Indianapolis,IN,US,523940,77,,,active,2024-09-12
+LG7QK5KY,Ashford Healthcare Corp.,,ashfordhealthcare.example,Austin,TX,US,621111,356,,,active,2025-05-02
+LG9TI133,Willow Machine Works Inc,,willowmachineworks.example,Houston,TX,US,334519,2084,,,active,2026-04-02
+LG30A4RQ,Cardinal Health Inc.,,cardinalhealth.example,Pittsburgh,PA,US,622110,154,,,active,2025-06-29
+LGGFH89P,"Thornwick Industrial Group, Inc.",Thornwick|TIG,thornwickindustrial.example,Milwaukee,WI,US,333992,18400,,,active,2026-03-29
+LG5PGZBY,Wexmoor Industrial Supply Inc,,wexmoorindustrialsupply.example,Los Angeles,CA,US,423610,111,,,active,2025-08-04
+LG8V8IM3,Sunrise Analytics LLC,,sunriseanalytics.example,Boston,MA,US,541511,361,,,active,2024-11-17
+LG624HX5,Thornwick Industrial GmbH,,thornwickindustrial-de.example,Stuttgart,,DE,333992,2600,LGGFH89P,LGGFH89P,active,2026-02-24
+LG8N70DM,Fairview Engineering Corp.,,fairviewengineering.example,Dallas,TX,US,334519,133,,,active,2025-05-31
+LG7KN0N7,Prescott Analytics LLC,,prescottanalytics.example,Seattle,WA,US,541512,354,,,active,2026-06-03
+LG2ZS8CV,Pinnacle Credit Union,,pinnaclecreditunion.example,New York,NY,US,522130,521,,,active,2025-02-25
+LG2WEVYG,Compass Data Co.,,compassdata.example,Dallas,TX,US,541715,323,,,active,2026-03-01
+LGCA3W4A,Carrington Health Inc,,carringtonhealth.example,Denver,CO,US,623110,1361,,,active,2024-12-17
+LG4VEENG,Quantum Data Inc,,quantumdata.example,Charlotte,NC,US,541512,100,,,active,2024-08-12
+LG3CO2LI,Stellar Manufacturing Corporation,,stellarmanufacturing.example,Charlotte,NC,US,333992,193,,,active,2026-05-04
+LGDD4JZ2,"Stellar Instruments Holdings, Inc.",,stellarinstrumentsholdings.example,Houston,TX,US,333914,170,,,active,2026-04-24
+LG5DOILW,Summit Supply Co,,summitsupplyco.example,Chicago,IL,US,423610,1126,,,active,2025-05-20
+LGG7KBSV,Ironwood Bank,,ironwoodbank.example,Indianapolis,IN,US,522130,155,,,inactive,2024-12-13
+LGG6BZRD,Nimbus Healthcare Corp.,,nimbushealthcare.example,Atlanta,GA,US,622110,28,,,active,2024-08-03
+LGE63TG3,Apex Precision Group,,apexprecision.example,Dayton,OH,US,333996,101,,,active,2025-06-29
+LG1ZLZIN,Nimbus Labs Group,,nimbuslabs.example,Denver,CO,US,541512,391,,,active,2024-09-22
+LGAJAWIQ,Crossroads Health Inc,,crossroadshealth.example,Grand Rapids,MI,US,623110,52,,,inactive,2025-11-03
+LGALGTMR,Halvorsen Digital LLC,,halvorsendigital.example,Chicago,IL,US,541511,355,,,active,2026-07-25
+LGB6B8GL,"Quenby Healthcare Holdings, Inc.",,quenbyhealthcareholdings.example,Austin,TX,US,622110,3692,,,active,2025-10-26
+LGB77RS4,Cedar Transport LLC,,cedartransport.example,Houston,TX,US,493110,141,,,active,2024-08-30
+LG3BZSHQ,Landmark Freight Group,,landmarkfreight.example,Los Angeles,CA,US,488510,2537,,,active,2026-02-07
+LGFD44B4,Fennimore Manufacturing Inc.,,fennimoremanufacturing.example,Austin,TX,US,333249,1310,,,active,2024-05-18
+LGDMH5VP,Kingsley Industrial Supply Corporation,,kingsleyindustrialsupply.example,New York,NY,US,423830,786,,,active,2026-02-22
+LGC4U7KY,Brookside Engineering Co.,,brooksideengineering.example,Atlanta,GA,US,334513,106,,,active,2026-02-11
+LGB9AQPX,Sequoia Industrial Corporation,,sequoiaindustrial.example,Cleveland,OH,US,333996,762,,,active,2024-05-08
+LG9417R8,Compass Analytics Co.,,compassanalytics.example,Minneapolis,MN,US,513210,99,,,inactive,2025-09-11
+LG95OGCQ,Kingsley Capital Corp.,,kingsleycapital.example,Detroit,MI,US,523940,2824,,,active,2026-08-20
+LGFMYAZX,Polaris AI Co.,,polarisai.example,Dallas,TX,US,541512,738,,,active,2025-12-18
+LG6014VV,Bradford Digital Co.,,bradforddigital.example,Charlotte,NC,US,541715,189,,,active,2026-08-21
+LGEJDB50,Benchmark Controls Inc,,benchmarkcontrols.example,Boston,MA,US,334519,125,,,active,2025-02-28
+LGFRD490,Matrix Digital Co.,,matrixdigital.example,San Francisco,CA,US,541715,413,,,active,2024-11-01
+LGAO8CM1,Ledger Engineering Co.,,ledgerengineering.example,Atlanta,GA,US,333249,1036,,,active,2024-12-01
+LG7AJLU2,Osprey Labs Inc,,ospreylabs.example,Minneapolis,MN,US,513210,105,,,inactive,2025-02-07
+LG7EBHWG,Sunrise Software Co.,,sunrisesoftware.example,Charlotte,NC,US,541511,102,,,active,2026-01-26
+LG9WMBVG,Liberty Credit Union,,libertycreditunion.example,Nashville,TN,US,522110,71,,,active,2026-04-01
+LGEMQX6L,Northwind Labs Inc,,northwindlabs.example,Cleveland,OH,US,541715,54,,,active,2026-03-20
+LG5RBQ63,Whitestone Machine Works Corporation,,whitestonemachineworks.example,Phoenix,AZ,US,333914,93,,,active,2024-10-23
+LG8YAE7N,Dunmere Wholesale Corporation,,dunmerewholesale.example,Seattle,WA,US,423840,1111,,,active,2026-01-07
+LGBC9NG8,"Hargrove Wholesale Holdings, Inc.",,hargrovewholesaleholdings.example,Charlotte,NC,US,423840,478,,,active,2025-08-30
+LG6H4YPT,Ironwood Bank,,ironwoodbank.example,Indianapolis,IN,US,522130,775,,,active,2025-07-12
+LGF0QXJM,Millbrook AI Group,,millbrookai.example,Dallas,TX,US,541715,203,,,active,2026-08-28
+LGDHU0AJ,Quantum Precision LLC,,quantumprecision.example,Los Angeles,CA,US,333996,828,,,active,2025-07-03
+LG47FFHB,Oakridge Bank,,oakridgebank.example,Chicago,IL,US,523940,1149,,,active,2024-06-24
+LG6F22GY,Frontier Systems Group,,frontiersystems.example,Austin,TX,US,333249,204,,,active,2024-05-11
+LG2B9DWI,"Ironwood Manufacturing Holdings, Inc.",,ironwoodmanufacturingholdings.example,Atlanta,GA,US,333914,83,,,active,2025-12-02
+LGELE3UU,Bradford Wholesale Corporation,,bradfordwholesale.example,Grand Rapids,MI,US,423840,195,,,active,2025-02-14
+LGB3G9X6,Wexford Fluid Power Group,,wexfordfluidpower.example,Atlanta,GA,US,333996,1532,,,active,2025-10-19
+LGAJIWYL,Stonebridge Express LLC,,stonebridgeexpress.example,Atlanta,GA,US,493110,1308,,,active,2026-08-25
+LG7TRHGW,"Cobalt Industrial Supply Holdings, Inc.",,cobaltindustrialsupplyholdings.example,Boston,MA,US,423610,149,,,active,2024-10-15
+LG2HH235,Sunrise Drives Inc,,sunrisedrives.example,Atlanta,GA,US,335314,237,,,active,2025-03-22
+LG6KE71W,Vector Systems Co.,,vectorsystems.example,Chicago,IL,US,333914,676,,,active,2026-06-19
+LG3W4P8N,Carrington Sensors Inc.,,carringtonsensors.example,Chicago,IL,US,333996,410,,,active,2026-06-19
+LG3M0VND,Hillcrest Automation Inc.,,hillcrestautomation.example,Greenville,SC,US,334519,3219,,,active,2025-10-17
+LG7VB3AF,Birch Health Inc,,birchhealth.example,Atlanta,GA,US,623110,858,,,active,2025-05-07
+LG2SCBSI,Quenby Software LLC,,quenbysoftware.example,Los Angeles,CA,US,513210,1616,,,active,2024-05-30
+LGABV3U8,"Heritage Health Partners Holdings, Inc.",,heritagehealthpartnersholdings.example,Boston,MA,US,623110,617,,,active,2026-01-03
+LGE8WF5J,Crestview Instruments Corporation,,crestviewinstruments.example,Chicago,IL,US,335999,2179,,,active,2025-09-24
+LGG8T3YP,Nimbus Medical Center Group,,nimbusmedicalcenter.example,Boston,MA,US,621111,260,,,active,2026-01-09
+LG958M98,Ellison Systems Corporation,,ellisonsystems.example,St. Louis,MO,US,333914,398,,,active,2025-01-23
+LG6DSCWM,"Heritage Wholesale Holdings, Inc.",,heritagewholesaleholdings.example,San Jose,CA,US,423610,280,,,active,2026-05-28
+LGE5RTOA,Vertex Bank,,vertexbank.example,Dallas,TX,US,523940,1484,,,active,2026-09-05
+LG1RJ9CK,"Granite Motion Technologies, Inc.",GMT,granitemotiontechnologies.example,Rochester,NY,US,335314,5649,,,active,2025-05-30
+LG6SENB3,Hawthorne Savings Bank,,hawthornesavingsbank.example,Detroit,MI,US,522110,428,,,active,2025-01-21
+LGDMO8Z5,Canyon Technologies Co.,,canyontechnologies.example,Chicago,IL,US,513210,705,,,active,2026-09-11
+LGBUQFVO,Kingsley Health Partners Co.,,kingsleyhealthpartners.example,Dallas,TX,US,622110,794,,,active,2025-07-03
+LG8KK5K3,Hillcrest Software Inc.,,hillcrestsoftware.example,New York,NY,US,513210,2006,,,active,2025-07-25
+LG8E69HM,Greystone Motion Inc,,greystonemotion.example,Houston,TX,US,333914,465,,,active,2025-08-28
+LGDH32FS,Crestview Labs LLC,,crestviewlabs.example,Detroit,MI,US,541512,430,,,active,2024-07-24
+LG4UJEXS,Mariner Express Inc.,,marinerexpress.example,New York,NY,US,484121,809,,,active,2026-03-11
+LGBN99SP,Blackstone Industrial Supply LLC,,blackstoneindustrialsupply.example,Charlotte,NC,US,423610,227,,,active,2024-05-02
+LG4JEYR1,Ironwood Automation Corporation,,ironwoodautomation.example,San Francisco,CA,US,335314,876,,,active,2025-03-08
+LG2ZQ6MM,Brightwater Fluid Power Corporation,,brightwaterfluidpower.example,Indianapolis,IN,US,335314,1305,,,active,2026-06-02
+LGCUTX4T,Horizon Express Co.,,horizonexpress.example,Detroit,MI,US,493110,313,,,active,2024-07-15
+LG6CVRQ6,"Meadow Healthcare Holdings, Inc.",,meadowhealthcareholdings.example,New York,NY,US,623110,317,,,active,2024-09-26
+LGDNBPNN,Ledger Distribution Inc,,ledgerdistribution.example,Los Angeles,CA,US,423830,401,,,active,2025-05-28
+LG6BPZWV,Sierra Sensors LLC,,sierrasensors.example,Greenville,SC,US,333992,1251,,,active,2025-10-18
+LG9A3E5Q,Southport Data Co.,,southportdata.example,Chicago,IL,US,541715,35,,,active,2025-01-05
+LGF2SGMR,Gateway Logistics Inc,,gatewaylogistics.example,Charlotte,NC,US,484121,139,,,active,2025-08-31
+LG7CWPVO,Crossroads Fluid Power Corp.,,crossroadsfluidpower.example,Boston,MA,US,334519,1129,,,active,2024-09-02
+LGBYER1F,Eastgate Analytics Inc,,eastgateanalytics.example,Phoenix,AZ,US,541511,250,,,active,2026-05-31
+LG2E36WE,Carrington Engineering Corp.,,carringtonengineering.example,Los Angeles,CA,US,335999,1258,,,active,2024-06-16
+LG5Y9WIA,Cornerstone Labs Co.,,cornerstonelabs.example,Los Angeles,CA,US,541512,155,,,active,2026-03-29
+LG40CVFR,Merrick Credit Union,,merrickcreditunion.example,Los Angeles,CA,US,523940,3460,,,active,2024-12-15
+LGD5JP7B,Tungsten Industrial Supply Group,,tungstenindustrialsupply.example,Atlanta,GA,US,423840,298,LGFN7T0I,LGFN7T0I,active,2025-03-18
+LGBT4MNY,Beacon Transport Inc,,beacontransport.example,Chicago,IL,US,493110,670,,,active,2024-06-19
+LGF7JBDN,Merrick Care Network Corp.,,merrickcarenetwork.example,Houston,TX,US,623110,1846,,,active,2026-05-13
+LG26JPHX,"Cobalt Freight Holdings, Inc.",,cobaltfreightholdings.example,Chicago,IL,US,493110,92,,,active,2026-03-01
+LGAGAPOC,Whitman Machine Works Inc.,,whitmanmachineworks.example,Greenville,SC,US,333249,722,,,active,2026-01-25
+LG85B90T,Harbor Savings Bank,,harborsavingsbank.example,Cleveland,OH,US,523940,407,,,active,2024-09-15
+LG5F7PKO,Thornton Digital Inc.,,thorntondigital.example,Los Angeles,CA,US,513210,1129,,,active,2025-09-10
+LG21SA5W,Valley Healthcare Group,,valleyhealthcare.example,New York,NY,US,623110,433,,,active,2026-08-26
+LGGDSGQA,Pioneer Manufacturing Group,,pioneermanufacturing.example,Minneapolis,MN,US,334519,1798,,,active,2026-04-05
+LGFK3WAQ,Sierra Health Corporation,,sierrahealth.example,Los Angeles,CA,US,623110,4176,,,active,2025-10-23
+LG9MRUJ8,Ironwood Financial Co.,,ironwoodfinancial.example,Detroit,MI,US,523940,89,,,active,2025-02-10
+LGCACRC6,Hargrove Precision LLC,,hargroveprecision.example,New York,NY,US,333914,201,,,active,2024-11-26
+LGDQ8QK4,Meadow Fluid Power Group,,meadowfluidpower.example,Seattle,WA,US,334513,253,,,active,2024-07-24
+LG8XQ8EZ,Patriot Digital Corp.,,patriotdigital.example,Austin,TX,US,541715,173,,,active,2025-02-01
+LGDVEI9U,"Orion Digital Holdings, Inc.",,oriondigitalholdings.example,Detroit,MI,US,541512,466,,,active,2025-02-24
+LGBH3PPW,Zenith Health Corp.,,zenithhealth.example,New York,NY,US,622110,299,,,active,2026-02-05
+LGDH0DKX,Heron Express Co.,,heronexpress.example,Atlanta,GA,US,488510,1414,,,active,2024-06-26
+LG6H1SJY,Bridgeway Logistics Inc.,,bridgewaylogistics.example,San Francisco,CA,US,488510,105,,,active,2026-03-25
+LGASBXXN,"Blackstone Machine Works Holdings, Inc.",,blackstonemachineworksholdings.example,Cleveland,OH,US,333992,73,,,active,2026-09-11
+LGEMWCRB,Anvil Fabrication Inc,,anvilfabrication.example,Boston,MA,US,335999,2051,,,active,2025-03-05
+LG8QYNBU,Beacon Manufacturing Corporation,,beaconmanufacturing.example,Detroit,MI,US,334513,16,,,active,2025-06-21
+LG7IVUS0,Merrick Wholesale LLC,,merrickwholesale.example,St. Louis,MO,US,423830,173,,,active,2025-11-02
+LG8LCFR0,Blackstone Transport Inc,,blackstonetransport.example,New York,NY,US,493110,464,,,active,2026-09-11
+LGANTJHO,Milestone Healthcare Corporation,,milestonehealthcare.example,Minneapolis,MN,US,623110,567,,,active,2024-12-24
+LG6CHDO9,"Cornerstone Instruments Holdings, Inc.",,cornerstoneinstrumentsholdings.example,Atlanta,GA,US,333914,1125,,,active,2024-07-11
+LG4BIVWV,Wexmoor Machine Works Co.,,wexmoormachineworks.example,Houston,TX,US,335314,340,,,active,2024-11-14
+LG2XA7EY,Clearwater Data Inc,,clearwaterdata.example,Minneapolis,MN,US,541512,2888,,,active,2026-06-16
+LG2RZHC8,Merrick Data Inc,,merrickdata.example,Houston,TX,US,541715,319,,,active,2025-02-20
+LGBXX0K7,Valley Controls Corporation,,valleycontrols.example,Denver,CO,US,333914,318,,,active,2026-03-16
+LGC7U04P,"Vertex Fluid Power, Inc.",VFP,vertexfluidpower.example,Columbus,OH,US,333992,5366,,,active,2026-08-01
+LG736GIY,Stellar Financial Corp.,,stellarfinancial.example,Detroit,MI,US,523940,179,,,active,2026-06-21
+LG42K77F,Wexmoor Savings Bank,,wexmoorsavingsbank.example,Columbus,OH,US,522130,1271,,,active,2025-04-22
+LG845RI4,Osprey Savings Bank,,ospreysavingsbank.example,San Jose,CA,US,523940,303,,,active,2026-03-13
+LGBGC5K0,Redwood Industrial Supply Corp.,,redwoodindustrialsupply.example,Charlotte,NC,US,423610,136,,,active,2025-06-08
+LG3Q707S,Kingsley Bank,,kingsleybank.example,Indianapolis,IN,US,523940,179,,,active,2024-07-05
+LG7W6NS2,Mariner Financial Inc.,,marinerfinancial.example,New York,NY,US,522110,1471,,,active,2024-10-23
+LG9NUSMT,Dunmore Wholesale Corporation,,dunmorewholesale.example,Atlanta,GA,US,423840,682,,,active,2026-04-20
+LG7RY03D,Cobalt Capital Co.,,cobaltcapital.example,Dallas,TX,US,523940,698,,,active,2024-09-20
+LG1OGSH3,"Sierra Medical Center Holdings, Inc.",,sierramedicalcenterholdings.example,Milwaukee,WI,US,621111,430,,,active,2026-07-24
+LG39IG5M,Willow Distribution Group,,willowdistribution.example,New York,NY,US,423610,175,,,active,2025-11-26
+LG1PZ5R5,Titan Technologies Corp.,,titantechnologies.example,Chicago,IL,US,541512,2463,,,active,2025-08-17
+LGB9GH7G,Orion Machine Works Co.,,orionmachineworks.example,Phoenix,AZ,US,333914,237,,,active,2025-03-06
+LG8TPG16,Quantum Medical Center Corp.,,quantummedicalcenter.example,Detroit,MI,US,622110,425,,,active,2025-11-11
+LG4S8A4U,Blackstone Wholesale LLC,,blackstonewholesale.example,Detroit,MI,US,423610,965,,,active,2025-07-28
+LG3HOQ8U,Wexmoor Cloud Group,,wexmoorcloud.example,Indianapolis,IN,US,513210,1385,,,active,2025-08-06
+LG4TX27Y,Orion Financial Inc,,orionfinancial.example,Greenville,SC,US,522110,16683,,,active,2026-04-12
+LG892FE1,Patriot Capital Corp.,,patriotcapital.example,Pittsburgh,PA,US,522110,196,,,active,2026-07-18
+LG3CKM07,Whitman Drives Corporation,,whitmandrives.example,Chicago,IL,US,333992,895,,,active,2026-02-21
+LG4HDL3U,"Benchmark Industrial Supply Holdings, Inc.",,benchmarkindustrialsupplyholdings.example,Minneapolis,MN,US,423610,1472,,,active,2026-09-13
+LGEBQFBH,Carrington Savings Bank,,carringtonsavingsbank.example,Los Angeles,CA,US,523940,115,,,active,2024-06-01
+LG7N2GSU,"Pioneer Motion Holdings, Inc.",,pioneermotionholdings.example,Phoenix,AZ,US,333992,237,,,active,2025-05-15
+LG5LRTSS,Whitestone Care Network Inc.,,whitestonecarenetwork.example,Los Angeles,CA,US,622110,66,,,active,2026-01-29
+LGDJ8KGT,Ashford Labs Corporation,,ashfordlabs.example,Cleveland,OH,US,541512,4497,,,active,2024-05-20
+LG2BA0NW,"Mesa Precision Holdings, Inc.",,mesaprecisionholdings.example,Los Angeles,CA,US,334519,4169,,,active,2025-04-03
+LG2YP3UW,"Birch Data Holdings, Inc.",,birchdataholdings.example,Houston,TX,US,541715,3362,,,active,2026-08-15
+LG20ESOC,Millbrook Transport Corporation,,millbrooktransport.example,New York,NY,US,484121,166,,,active,2025-03-15
+LGDV151Y,Ridgeview Bank,,ridgeviewbank.example,Austin,TX,US,523940,2944,,,active,2024-04-26
+LG3GF9M7,Apex Analytics Co.,,apexanalytics.example,Detroit,MI,US,541512,1745,,,active,2024-08-02
+LG3DX8V6,Zenith Cloud Group,,zenithcloud.example,Pittsburgh,PA,US,513210,1045,,,active,2025-08-12
+LGCKFUIJ,Matrix Data Corp.,,matrixdata.example,Dayton,OH,US,513210,715,,,active,2026-02-16
+LGBWALXL,Alder Express Inc,,alderexpress.example,St. Louis,MO,US,484121,892,,,active,2025-12-28
+LGEPVR41,Dunmere Industrial Supply Corporation,,dunmereindustrialsupply.example,Chicago,IL,US,423610,1253,,,active,2026-07-29
+LG2M2EM7,"Bradford Freight Holdings, Inc.",,bradfordfreightholdings.example,Chicago,IL,US,488510,913,,,active,2024-06-30
+LG71BBTM,Highland Care Network Corporation,,highlandcarenetwork.example,Houston,TX,US,623110,7397,,,active,2025-07-29
+LGARA0CS,Fennimore Distribution LLC,,fennimoredistribution.example,San Jose,CA,US,423610,54,,,active,2024-10-06
+LG7ZPOWE,Ironwood Analytics LLC,,ironwoodanalytics.example,San Francisco,CA,US,541511,2314,,,active,2026-03-17
+LG7SECJG,Tungsten Cloud Inc,,tungstencloud.example,Boston,MA,US,541715,168,,,active,2024-07-21
+LGACTPVX,Benchmark Care Network Inc,,benchmarkcarenetwork.example,Seattle,WA,US,623110,310,,,active,2025-02-13
+LGDDXYT0,Northwind Distribution Corp.,,northwinddistribution.example,San Francisco,CA,US,423830,588,,,active,2025-03-02
+LG727CGS,Nova Sensors LLC,,novasensors.example,Houston,TX,US,334513,924,,,active,2026-05-13
+LG3T9GCS,Quantum Automation Inc.,,quantumautomation.example,Houston,TX,US,333996,3846,,,active,2026-09-19
+LGBEB0W2,Granite Data LLC,,granitedata.example,St. Louis,MO,US,513210,1433,,,active,2025-01-03
+LGG6CJN3,Prescott Industrial Supply Corp.,,prescottindustrialsupply.example,Phoenix,AZ,US,423610,1506,,,active,2024-08-16
+LG7FPEYE,Riverbend Cloud Corporation,,riverbendcloud.example,Cleveland,OH,US,541512,3909,,,active,2025-07-15
+LG3P84OT,Juniper Manufacturing LLC,,junipermanufacturing.example,Phoenix,AZ,US,333249,722,,,active,2026-01-28
+LG66E0J9,"Cornerstone Fabrication Holdings, Inc.",,cornerstonefabricationholdings.example,Seattle,WA,US,334519,1156,,,active,2026-01-22
+LG93UNHC,Foundry Labs Co.,,foundrylabs.example,Houston,TX,US,541511,158,,,active,2024-07-20
+LGFZL50O,Anchor Savings Bank,,anchorsavingsbank.example,Phoenix,AZ,US,523940,117,,,active,2026-04-30
+LG8Q91YU,"Cobalt Fabrication Holdings, Inc.",,cobaltfabricationholdings.example,Los Angeles,CA,US,335999,289,,,active,2026-01-13
+LG776R4M,Sequoia Drives LLC,,sequoiadrives.example,Seattle,WA,US,335999,4045,,,active,2026-06-23
+LGFM2J34,Dunmere Medical Center Co.,,dunmeremedicalcenter.example,St. Louis,MO,US,621111,706,,,active,2026-05-23
+LG8XZ2H2,Osprey Wholesale Group,,ospreywholesale.example,Phoenix,AZ,US,423610,248,,,active,2026-02-21
+LG4TVXAP,Quenby Data Inc.,,quenbydata.example,Indianapolis,IN,US,513210,53,,,active,2025-10-09
+LG9KD3OB,Apex Distribution Corporation,,apexdistribution.example,New York,NY,US,423610,884,,,active,2024-08-09
+LGEQQFDR,Fennimore Freight LLC,,fennimorefreight.example,Pittsburgh,PA,US,493110,586,,,active,2024-04-17
+LG8WMR4I,Landmark Industrial Supply Co.,,landmarkindustrialsupply.example,Dayton,OH,US,423610,124,,,active,2025-05-30
+LG34JK94,Ironwood Distribution Corporation,,ironwooddistribution.example,Houston,TX,US,423840,375,,,active,2024-05-03
+LG554OJJ,Ashford Health Co.,,ashfordhealth.example,Phoenix,AZ,US,622110,727,,,active,2025-07-03
+LGCR4ADI,Southport Bank,,southportbank.example,Nashville,TN,US,522130,172,,,active,2024-12-19
+LG336OBI,Juniper Drives Group,,juniperdrives.example,Charlotte,NC,US,333249,263,,,active,2025-09-02
+LG1W3PDK,Bridgeway Instruments Corporation,,bridgewayinstruments.example,Chicago,IL,US,335999,420,,,active,2024-08-01
+LG4DXYWS,"Trailhead Health Holdings, Inc.",,trailheadhealthholdings.example,Boston,MA,US,621111,88,,,active,2025-02-05
+LG1YV4J9,Liberty Industrial Group,,libertyindustrial.example,Atlanta,GA,US,334513,517,,,active,2025-09-05
+LGAG55VY,"Patriot Data Holdings, Inc.",,patriotdataholdings.example,New York,NY,US,541512,568,,,active,2024-06-06
+LGB89VF5,Cobalt Software Group,,cobaltsoftware.example,Boston,MA,US,541715,182,,,active,2025-08-09
+LGCPKDRI,Sablecrest Logistics Group,,sablecrestlogistics.example,Minneapolis,MN,US,488510,269,,,active,2026-03-14
+LGG7HNFQ,Mariner Controls LLC,,marinercontrols.example,Los Angeles,CA,US,334513,1865,,,active,2025-03-20
+LGEHL6RY,Silverline Systems Corporation,,silverlinesystems.example,Nashville,TN,US,333914,826,,,active,2025-11-14
+LGFEG60W,Hillcrest Financial LLC,,hillcrestfinancial.example,Phoenix,AZ,US,522130,92,,,active,2025-01-22
+LG3NKULS,Seaside Instruments Group,,seasideinstruments.example,Charlotte,NC,US,333249,188,,,active,2025-05-29
+LGG3DOVG,"Cornerstone Machine Works Holdings, Inc.",,cornerstonemachineworksholdings.example,Grand Rapids,MI,US,333249,1054,,,active,2025-10-05
+LG5R2SRI,Granite Health Group,,granitehealth.example,Atlanta,GA,US,623110,450,,,active,2025-03-05
+LG1WXC7Q,Ashford Sensors Group,,ashfordsensors.example,Greenville,SC,US,334519,250,,,active,2026-03-12
+LGGGIXAP,Vertex Sensors LLC,,vertexsensors.example,Indianapolis,IN,US,334519,1157,,,active,2025-10-22
+LG6KMFLB,Greenfield Health Partners Group,,greenfieldhealthpartners.example,Chicago,IL,US,623110,618,,,active,2025-04-23
+LGFHQY0E,Zenith Health Partners Inc.,,zenithhealthpartners.example,Phoenix,AZ,US,623110,219,,,active,2024-08-12
+LGBOKRMR,Merrick Manufacturing Corp.,,merrickmanufacturing.example,Phoenix,AZ,US,334513,759,,,active,2024-10-13
+LG7LEL6Q,"Anchor AI Holdings, Inc.",,anchoraiholdings.example,New York,NY,US,541512,52,,,active,2025-09-24
+LGAC1TH3,Stellar Drives LLC,,stellardrives.example,Pittsburgh,PA,US,333249,194,,,active,2025-08-28
+LGAV73B3,Ledger Systems Group,,ledgersystems.example,Los Angeles,CA,US,334519,241,,,active,2025-11-09
+LG6JCYMJ,Anvil Capital Co.,,anvilcapital.example,Denver,CO,US,522110,62,,,active,2026-02-18
+LG2WWKA2,Thornton Medical Center LLC,,thorntonmedicalcenter.example,Boston,MA,US,622110,98,,,active,2024-08-30
+LG36R2G4,Pinnacle Wholesale LLC,,pinnaclewholesale.example,Dallas,TX,US,423830,76,,,active,2024-12-24
+LGBV0MFB,Polaris Care Network Group,,polariscarenetwork.example,Nashville,TN,US,623110,25,,,active,2026-05-25
+LG63E39N,Lakeshore Fabrication Inc,,lakeshorefabrication.example,Boston,MA,US,333992,464,,,active,2026-04-04
+LGD8EMG7,Anvil Data Co.,,anvildata.example,Detroit,MI,US,541715,1026,,,active,2025-09-27
+LGGENP3K,Cedar Software Inc.,,cedarsoftware.example,Los Angeles,CA,US,541715,377,,,active,2024-07-25
+LGDMD42D,Northwind Drives Co.,,northwinddrives.example,Detroit,MI,US,335999,88,,,active,2026-01-29
+LG1Z26QR,Lantern Transport Inc.,,lanterntransport.example,San Francisco,CA,US,484121,121,,,active,2024-11-29
+LG985C4T,Whitestone Drives Corp.,,whitestonedrives.example,Los Angeles,CA,US,333996,435,,,active,2024-05-25
+LG3XIUHY,Liberty Freight LLC,,libertyfreight.example,Detroit,MI,US,484121,173,,,active,2026-05-03
+LGDCKMI7,Millbrook Savings Bank,,millbrooksavingsbank.example,Phoenix,AZ,US,522130,595,,,active,2024-06-15
+LGC0BQAM,"Quantum Analytics Holdings, Inc.",,quantumanalyticsholdings.example,Minneapolis,MN,US,541512,93,,,active,2025-10-21
+LG71R74C,Trailhead Instruments Corp.,,trailheadinstruments.example,Pittsburgh,PA,US,334519,60,,,active,2025-05-07
+LGBY2NCO,Forge Engineering Inc,,forgeengineering.example,Dallas,TX,US,334513,34,,,active,2025-02-01
+LGAHVWWF,Foundry Machine Works Corporation,,foundrymachineworks.example,Detroit,MI,US,334519,171,,,active,2025-09-16
+LG5SU1ZM,Landmark Systems Co.,,landmarksystems.example,Detroit,MI,US,333914,5002,,,active,2025-04-12
+LGBP29ZN,Evergreen Credit Union,,evergreencreditunion.example,Milwaukee,WI,US,523940,2522,,,active,2025-10-13
+LGFL3GFR,"Dunmere AI Holdings, Inc.",,dunmereaiholdings.example,Boston,MA,US,541511,190,,,active,2025-05-14
+LG21C774,Crossroads Capital Inc.,,crossroadscapital.example,Boston,MA,US,522130,1650,,,active,2025-12-23
+LGDNEJE1,Milestone Sensors Group,,milestonesensors.example,San Francisco,CA,US,333996,270,,,active,2024-10-18
+LG39ZLQN,Dunmere Capital Inc.,,dunmerecapital.example,Austin,TX,US,523940,822,,,active,2025-03-06
+LG8KYTNH,Lantern Analytics LLC,,lanternanalytics.example,Atlanta,GA,US,513210,55,,,active,2026-03-26
+LG1VKRKT,Landmark Drives Inc.,,landmarkdrives.example,Detroit,MI,US,334513,114,,,active,2024-08-23
+LGCMR0WX,Lakeshore Financial LLC,,lakeshorefinancial.example,Cleveland,OH,US,522110,3403,,,active,2026-08-17
+LGG64W1R,"Anchor Labs Holdings, Inc.",,anchorlabsholdings.example,Fort Wayne,IN,US,541512,476,,,active,2025-08-11
+LG5E7RN5,Landmark Health Corporation,,landmarkhealth.example,Detroit,MI,US,623110,2056,,,active,2026-03-20
+LG86W2TX,Landmark Supply Co,,landmarksupplyco.example,Columbus,OH,US,423840,246,,,active,2026-08-28
+LGF7O04W,Harborview Bank,,harborviewbank.example,Houston,TX,US,522130,703,,,active,2025-01-17
+LGAPQQD1,Ridgeview Data Corp.,,ridgeviewdata.example,Los Angeles,CA,US,541511,362,,,active,2025-11-29
+LGE73IO0,Carrington Bank,,carringtonbank.example,St. Louis,MO,US,523940,30,,,active,2024-07-22
+LGC2HJ8T,Hargrove Motion LLC,,hargrovemotion.example,San Jose,CA,US,333996,165,,,active,2026-02-13
+LGED9TIR,Mariner Credit Union,,marinercreditunion.example,Boston,MA,US,522110,1064,,,active,2026-08-25
+LGG84NHT,Valley Care Network Group,,valleycarenetwork.example,Dallas,TX,US,623110,935,,,active,2024-12-25
+LGG0I2T7,Thornton Financial Group,,thorntonfinancial.example,Detroit,MI,US,522110,183,,,active,2024-10-09
+LG3VDBH4,Carrington Motion Group,,carringtonmotion.example,San Jose,CA,US,334513,207,,,active,2025-11-28
+LGANKK49,Alder Analytics Inc.,,alderanalytics.example,New York,NY,US,513210,523,,,active,2024-08-01
+LGE1UWF6,Birch Precision Inc,,birchprecision.example,Boston,MA,US,334519,124,,,active,2026-09-16
+LGD4S3XP,Horizon Transport Co.,,horizontransport.example,Dallas,TX,US,488510,3478,,,active,2025-01-03
+LG8TMH5X,Sequoia Healthcare Corporation,,sequoiahealthcare.example,New York,NY,US,621111,7332,,,active,2025-10-27
+LG6BPAQZ,Compass Manufacturing Corp.,,compassmanufacturing.example,Dallas,TX,US,333992,1054,,,active,2025-03-28
+LGCZU33Z,Eastgate Health Partners Co.,,eastgatehealthpartners.example,Dallas,TX,US,622110,468,,,active,2024-07-07
+LG3WEQN0,Mesa Drives Inc,,mesadrives.example,Los Angeles,CA,US,333249,705,,,active,2026-04-08
+LG54WFRZ,Sentinel Engineering Co.,,sentinelengineering.example,New York,NY,US,335999,697,,,active,2025-03-06
+LGDU2K8E,Highland Financial Group,,highlandfinancial.example,Dallas,TX,US,522110,3701,,,active,2025-03-11
+LGC0SK0X,Halvorsen Healthcare LLC,,halvorsenhealthcare.example,Indianapolis,IN,US,621111,1272,,,active,2026-08-05
+LGCIK4XR,Thornton Capital Corp.,,thorntoncapital.example,Dallas,TX,US,522130,3235,,,active,2025-09-24
+LGDNBMIJ,Sterling Care Network Corp.,,sterlingcarenetwork.example,San Jose,CA,US,623110,1488,,,active,2025-10-21
+LGAV6193,Stonebridge Medical Center Co.,,stonebridgemedicalcenter.example,Houston,TX,US,622110,67,,,active,2025-08-24
+LG3FW4G4,Aspen Wholesale Inc,,aspenwholesale.example,Houston,TX,US,423830,321,,,active,2026-06-23
+LG7X25YH,Titan Wholesale Group,,titanwholesale.example,Boston,MA,US,423830,217,,,active,2026-01-27
+LG8589DF,Mariner Manufacturing Corporation,,marinermanufacturing.example,St. Louis,MO,US,333992,113,,,active,2026-03-04
+LGCL182I,Beacon Healthcare Inc.,,beaconhealthcare.example,Seattle,WA,US,621111,126,,,active,2025-11-21
+LG6KASIS,Mariner Industrial Inc,,marinerindustrial.example,Nashville,TN,US,335999,389,,,active,2024-09-07
+LG4TCZ2S,Benchmark Logistics Inc.,,benchmarklogistics.example,Fort Wayne,IN,US,484121,506,,,active,2024-05-24
+LG8WHZZ3,Lumen Transport Inc,,lumentransport.example,Chicago,IL,US,493110,322,,,active,2024-04-17
+LGDO84T3,Blackstone Controls Corp.,,blackstonecontrols.example,Seattle,WA,US,333249,275,,,active,2026-06-06
+LGF4RFVO,Falcon Supply Co,,falconsupplyco.example,Detroit,MI,US,423840,218,,,active,2025-04-13
+LGFY72B5,Halvorsen Motion Inc.,,halvorsenmotion.example,New York,NY,US,334519,1217,,,active,2024-10-20
+LG356RO8,Sequoia Fabrication Co.,,sequoiafabrication.example,Columbus,OH,US,333996,1481,,,active,2026-01-16
+LG9HBCLI,Northgate Express Corp.,,northgateexpress.example,Dallas,TX,US,484121,153,,,active,2025-01-14
+LG7PF29P,Sunrise Health Inc.,,sunrisehealth.example,Dallas,TX,US,621111,817,,,active,2026-04-27
+LGCC4YGL,Cobalt AI Co.,,cobaltai.example,Cleveland,OH,US,541512,164,,,active,2026-02-26
+LGGDTIKJ,Stellar Systems Corporation,,stellarsystems.example,San Francisco,CA,US,333914,253,,,active,2025-05-25
+LGDMVFU7,Bridgeway Fabrication Co.,,bridgewayfabrication.example,Atlanta,GA,US,333914,120,,,active,2025-04-23
+LG5NWOCU,Patriot Machine Works Corp.,,patriotmachineworks.example,Detroit,MI,US,333914,165,,,active,2026-02-01
+LG348CIN,Garrison Supply Co,,garrisonsupplyco.example,Milwaukee,WI,US,423840,146,,,active,2024-07-11
+LG8VMRZD,Whitestone Bank,,whitestonebank.example,Phoenix,AZ,US,522110,36897,,,active,2025-06-23
+LG4ROI1I,Aspen Industrial Group,,aspenindustrial.example,San Francisco,CA,US,333996,339,,,active,2024-09-29
+LGDCMKTL,Pinnacle Manufacturing LLC,,pinnaclemanufacturing.example,New York,NY,US,333996,3252,,,active,2024-08-31
+LG1QQ69F,Brookside Industrial Inc.,,brooksideindustrial.example,Chicago,IL,US,333249,779,,,active,2024-10-03
+LGBP7N14,Riverbend Transport Inc.,,riverbendtransport.example,Los Angeles,CA,US,484121,2340,,,active,2025-06-18
+LG1SY6JD,Southport Analytics Corporation,,southportanalytics.example,Detroit,MI,US,513210,530,,,active,2026-08-08
+LG527QIZ,Tungsten Systems Inc.,,tungstensystems.example,Columbus,OH,US,333996,64,,,active,2025-01-18
+LGEYK8F3,Highland Care Network Corporation,,highlandcarenetwork.example,Houston,TX,US,623110,1479,,,inactive,2024-09-10
+LG7U8ANL,Harbor Credit Union,,harborcreditunion.example,Los Angeles,CA,US,523940,159,,,active,2025-06-02
+LG711PM8,Redwood Supply Co,,redwoodsupplyco.example,Columbus,OH,US,423610,89,,,active,2025-02-17
+LG4T0HNG,Redwood Express LLC,,redwoodexpress.example,Columbus,OH,US,488510,305,,,active,2025-07-30
+LG1YTCQQ,"Patriot Medical Center Holdings, Inc.",,patriotmedicalcenterholdings.example,Phoenix,AZ,US,621111,10334,,,active,2026-06-06
+LG3XS5GP,Quenby Systems Inc.,,quenbysystems.example,San Francisco,CA,US,335999,101,,,active,2024-12-31
+LGA9E8NB,Beacon Medical Center Corp.,,beaconmedicalcenter.example,Columbus,OH,US,621111,914,,,active,2024-06-18
+LG824R32,Evergreen Fabrication Inc,,evergreenfabrication.example,Boston,MA,US,333992,686,,,active,2025-01-15
+LGF2PIV2,Gateway Data Group,,gatewaydata.example,Seattle,WA,US,541511,135,,,active,2024-12-01
+LG5XVW62,Crestview Precision Corporation,,crestviewprecision.example,Minneapolis,MN,US,334519,1583,,,active,2025-02-18
+LGARXPZ4,Milestone Care Network Group,,milestonecarenetwork.example,Phoenix,AZ,US,623110,596,,,active,2026-07-24
+LG52UP4R,Garrison Wholesale Co.,,garrisonwholesale.example,Seattle,WA,US,423610,1815,,,active,2025-11-22
+LG9SE1KP,Heritage Fluid Power LLC,,heritagefluidpower.example,Atlanta,GA,US,333914,144,,,active,2025-05-31
+LGB603OP,Oakridge Savings Bank,,oakridgesavingsbank.example,Nashville,TN,US,523940,106,,,active,2026-07-06
+LG2WM726,Wexmoor Labs Inc.,,wexmoorlabs.example,Los Angeles,CA,US,513210,90,,,active,2026-06-01
+LGD4P5ZT,Foundry Care Network Corporation,,foundrycarenetwork.example,Los Angeles,CA,US,622110,216,,,active,2025-11-20
+LGESAWXG,Garrison AI Group,,garrisonai.example,New York,NY,US,513210,700,,,active,2025-01-12
+LG9GHHP9,Ledger Savings Bank,,ledgersavingsbank.example,Detroit,MI,US,522130,95,,,active,2025-10-01
+LG1Z5AJ1,Granite Fabrication Corp.,,granitefabrication.example,Phoenix,AZ,US,334513,352,,,active,2026-05-12
+LG33CFEY,Hawthorne Engineering Corporation,,hawthorneengineering.example,Atlanta,GA,US,334513,273,,,active,2026-02-24
+LGFJJ2DL,Cobalt Wholesale Inc.,,cobaltwholesale.example,Seattle,WA,US,423830,991,,,active,2024-04-27
+LGAXFBEG,Westfield Freight Group,,westfieldfreight.example,Columbus,OH,US,484121,496,,,active,2025-06-07
+LG5VXWBM,Prescott Controls Group,,prescottcontrols.example,Dayton,OH,US,334519,119,,,active,2026-04-11
+LG1SWNDV,Greystone Freight LLC,,greystonefreight.example,Phoenix,AZ,US,488510,40,,,active,2026-04-25
+LG7GNWBI,Sierra Labs Group,,sierralabs.example,Columbus,OH,US,541715,44,,,active,2025-02-04
+LG325UUL,Matrix Logistics Co.,,matrixlogistics.example,Detroit,MI,US,484121,973,,,active,2025-05-20
+LG2UH5D1,Carrington Freight Inc.,,carringtonfreight.example,Nashville,TN,US,488510,115,,,active,2025-06-08
+LG9ECDTA,Wexford Controls LLC,,wexfordcontrols.example,Houston,TX,US,333249,476,,,active,2024-10-13
+LG47I0P9,Aspen Analytics Corp.,,aspenanalytics.example,Nashville,TN,US,513210,240,,,active,2024-12-24
+LG9Q8DJP,Lumen Express Corporation,,lumenexpress.example,Chicago,IL,US,488510,110,,,active,2026-08-07
+LGB1KKS4,Highland Digital Corporation,,highlanddigital.example,St. Louis,MO,US,541512,577,,,active,2026-04-12
+LG83HPFY,Alder Cloud LLC,,aldercloud.example,Detroit,MI,US,541511,467,,,active,2024-08-17
+LG2X1031,Lakeshore Express Inc.,,lakeshoreexpress.example,Chicago,IL,US,484121,270,,,active,2025-01-13
+LGE371IY,Aspen Systems Co.,,aspensystems.example,Nashville,TN,US,333914,264,,,active,2026-05-13
+LG1ZDV1K,Mariner Healthcare Corp.,,marinerhealthcare.example,Columbus,OH,US,621111,741,,,active,2026-04-06
+LGECX5NN,Hillcrest AI Inc.,,hillcrestai.example,Denver,CO,US,541715,399,,,active,2025-01-18
+LGE3ARDZ,Mariner Industrial Supply Co.,,marinerindustrialsupply.example,Chicago,IL,US,423610,1444,,,active,2025-11-29
+LGC969O0,Northwind Supply Co,,northwindsupplyco.example,Chicago,IL,US,423830,170,,,active,2024-05-22
+LG34WMOJ,Trailhead Freight Inc.,,trailheadfreight.example,Seattle,WA,US,484121,681,,,active,2026-05-01
+LGAUR7KV,Anchor Health Partners Group,,anchorhealthpartners.example,Houston,TX,US,621111,479,,,active,2025-04-03
+LG9FAE61,Whitestone Systems Group,,whitestonesystems.example,Atlanta,GA,US,334519,259,,,active,2025-11-16
+LG89MS16,Clearwater Healthcare Co.,,clearwaterhealthcare.example,Nashville,TN,US,621111,108,,,active,2025-06-22
+LGF35FWB,Heron Motion Group,,heronmotion.example,New York,NY,US,334519,570,,,active,2025-10-08
+LGGBVAPN,"Harborview Transport Holdings, Inc.",,harborviewtransportholdings.example,Chicago,IL,US,493110,35,,,active,2025-02-21
+LGC5U880,Birch Fabrication Co.,,birchfabrication.example,Pittsburgh,PA,US,333992,559,,,active,2024-12-30
+LGDQ32FK,Bradford Credit Union,,bradfordcreditunion.example,Los Angeles,CA,US,522130,503,,,active,2025-01-08
+LGCWVB2U,Nova Wholesale Inc,,novawholesale.example,Minneapolis,MN,US,423610,2379,,,active,2025-02-11
+LGA8ZS9D,Juniper Technologies Inc,,junipertechnologies.example,Chicago,IL,US,541512,1736,,,active,2025-06-18
+LG8YFUHB,Meadow Sensors Inc.,,meadowsensors.example,St. Louis,MO,US,333996,436,,,active,2025-11-05
+LGCGKNWU,Horizon Machine Works Co.,,horizonmachineworks.example,San Jose,CA,US,333992,201,,,active,2024-07-12
+LGDWWJ7E,Hillcrest Industrial Co.,,hillcrestindustrial.example,Chicago,IL,US,334519,5987,,,active,2026-06-25
+LGEQ4GU7,Lumen Data Group,,lumendata.example,Chicago,IL,US,541715,267,,,active,2025-12-05
+LG1TK8Y9,Pinnacle Sensors Inc.,,pinnaclesensors.example,Nashville,TN,US,335999,352,,,active,2024-12-02
+LG7IDV4M,Gateway Credit Union,,gatewaycreditunion.example,Seattle,WA,US,523940,1326,,,active,2026-07-15
+LGD4686K,Fennimore Health Partners LLC,,fennimorehealthpartners.example,Denver,CO,US,623110,20,,,active,2024-09-27
+LGC4MOO4,Osprey Sensors LLC,,ospreysensors.example,Columbus,OH,US,334513,1920,,,active,2026-09-21
+LGAW7LM9,Canyon Data Corporation,,canyondata.example,Atlanta,GA,US,541715,212,,,active,2025-08-28
+LG9YXSCJ,Highland Bank,,highlandbank.example,Austin,TX,US,522130,37,,,inactive,2024-06-07
+LG9YGUHX,Stonebridge Bank,,stonebridgebank.example,Los Angeles,CA,US,522110,299,,,active,2025-12-28
+LGEY4IUK,Redwood Bank,,redwoodbank.example,Los Angeles,CA,US,522130,251,,,active,2025-03-01
+LGF9OEEF,Titan Industrial Co.,,titanindustrial.example,Houston,TX,US,334519,415,,,active,2024-10-02
+LGEVK1GM,Evergreen Express LLC,,evergreenexpress.example,Seattle,WA,US,484121,108,,,active,2024-10-31
+LG4REWCE,"Gateway Wholesale Holdings, Inc.",,gatewaywholesaleholdings.example,Charlotte,NC,US,423610,774,,,active,2025-10-05
+LG4AN0FU,Riverbend Care Network Corp.,,riverbendcarenetwork.example,Milwaukee,WI,US,622110,448,,,active,2024-11-06
+LGG71UIW,Milestone Distribution Corp.,,milestonedistribution.example,Cleveland,OH,US,423840,238,,,active,2026-05-07
+LG3XK1HV,Dunmere Systems Pty Ltd,,dunmere-au.example,Sydney,NSW,AU,541512,240,,,active,2026-05-23
+LGC8426Q,Falcon Supply Co,,falconsupplyco.example,Detroit,MI,US,423840,43,,,inactive,2025-02-15
+LGEENDH1,Sierra Data Inc,,sierradata.example,Cleveland,OH,US,541715,3769,,,active,2025-08-09
+LGF2SBK6,Bridgeway Systems Inc.,,bridgewaysystems.example,Charlotte,NC,US,335999,1271,,,active,2025-06-13
+LGG9OWKJ,"Titan Medical Center Holdings, Inc.",,titanmedicalcenterholdings.example,Atlanta,GA,US,623110,83,,,active,2024-10-10
+LG4DKAMC,Hillcrest Fabrication Inc,,hillcrestfabrication.example,Atlanta,GA,US,333914,184,,,active,2024-12-09
+LGE8DV4R,Evergreen Health Co.,,evergreenhealth.example,Denver,CO,US,622110,921,,,active,2025-03-04
+LGEHWD6K,Sablecrest Capital Inc,,sablecrestcapital.example,Dallas,TX,US,522110,4582,,,active,2026-05-16
+LG54BO4C,Prairie Care Network LLC,,prairiecarenetwork.example,Minneapolis,MN,US,622110,103,,,active,2026-01-23
+LG3P1WKS,Vector Transport Inc.,,vectortransport.example,Milwaukee,WI,US,488510,604,,,active,2024-07-13
+LGCE1O5K,Fairview Medical Center Corp.,,fairviewmedicalcenter.example,New York,NY,US,622110,98,,,active,2026-07-29
+LGBJWVXH,Prairie Manufacturing Co.,,prairiemanufacturing.example,Chicago,IL,US,333249,169,,,active,2024-10-11
+LGFUVWDW,"Wexford Distribution Holdings, Inc.",,wexforddistributionholdings.example,Phoenix,AZ,US,423840,246,,,active,2024-07-26
+LG5KSLGU,Westfield Supply Co,,westfieldsupplyco.example,Charlotte,NC,US,423610,303,,,active,2025-08-06
+LGBI1C5N,Falcon Technologies Inc.,,falcontechnologies.example,Indianapolis,IN,US,541511,447,,,active,2024-12-15
+LG9HBNM6,Canyon Wholesale Corporation,,canyonwholesale.example,Phoenix,AZ,US,423610,467,,,active,2025-07-17
+LGDIK9CC,Merrick Healthcare Inc,,merrickhealthcare.example,Phoenix,AZ,US,623110,203,,,active,2024-12-24
+LGEC52FB,Evergreen Healthcare Corporation,,evergreenhealthcare.example,Phoenix,AZ,US,622110,5875,,,active,2026-08-17
+LG638WUJ,Clearwater Industrial LLC,,clearwaterindustrial.example,Minneapolis,MN,US,335314,1174,,,active,2025-10-05
+LGDOBIGJ,"Lumen AI Holdings, Inc.",,lumenaiholdings.example,Houston,TX,US,541512,1287,,,active,2024-07-18
+LG5F58N2,Granite Manufacturing Corp.,,granitemanufacturing.example,Boston,MA,US,335999,3414,,,active,2026-02-21
+LG6OPYFQ,Ridgeview Precision Inc,,ridgeviewprecision.example,Cleveland,OH,US,334519,345,,,active,2025-09-21
+LG9B278U,Merrick Machine Works LLC,,merrickmachineworks.example,New York,NY,US,334519,714,,,active,2026-03-29
+LGEENVCY,"Fennimore Automation, Inc.",,fennimoreautomation.example,Pittsburgh,PA,US,334513,7689,,,active,2024-08-23
+LGCV8AG4,Crestview Cloud Inc,,crestviewcloud.example,Boston,MA,US,541512,1466,,,active,2026-07-11
+LGBF9T6S,Juniper Cloud Inc,,junipercloud.example,Fort Wayne,IN,US,513210,439,,,active,2026-06-24
+LG4MK7OI,Summit Engineering Co.,,summitengineering.example,Atlanta,GA,US,334519,115,,,active,2025-09-16
+LG305MCR,Lakeshore Freight Inc.,,lakeshorefreight.example,Austin,TX,US,493110,268,,,active,2024-10-25
+LG6RNNRU,Fairview Healthcare Corporation,,fairviewhealthcare.example,Chicago,IL,US,623110,17264,,,active,2025-04-12
+LG3CAI48,Sequoia Care Network Group,,sequoiacarenetwork.example,Dallas,TX,US,623110,17321,,,active,2025-09-15
+LG9AL846,Keystone Financial Inc.,,keystonefinancial.example,Chicago,IL,US,523940,2065,,,active,2024-05-28
+LG9OPX4W,Alder Logistics Co.,,alderlogistics.example,Dallas,TX,US,488510,715,,,active,2024-09-14
+LG4R4QAV,"Sequoia Automation Holdings, Inc.",,sequoiaautomationholdings.example,Detroit,MI,US,335999,245,,,active,2026-02-24
+LG3OVDD2,Stonebridge Labs Co.,,stonebridgelabs.example,Atlanta,GA,US,541511,463,,,active,2025-03-12
+LG6VLDGD,Canyon Healthcare Co.,,canyonhealthcare.example,Columbus,OH,US,623110,1035,,,active,2025-02-17
+LGEF344V,Lakeshore Healthcare LLC,,lakeshorehealthcare.example,San Francisco,CA,US,623110,922,,,active,2024-08-14
+LG2YEC87,"Eastgate Fabrication Holdings, Inc.",,eastgatefabricationholdings.example,Detroit,MI,US,333996,753,,,active,2025-11-09
+LG557CKM,Northgate Capital Group,,northgatecapital.example,Boston,MA,US,522110,461,,,active,2025-12-29
+LGCWLBK8,"Cobalt Motion Holdings, Inc.",,cobaltmotionholdings.example,Nashville,TN,US,333914,175,,,active,2024-06-14
+LG3LPDVG,Foundry Healthcare LLC,,foundryhealthcare.example,Seattle,WA,US,622110,217,,,active,2026-03-04
+LG95C4H3,Eastgate Transport Inc,,eastgatetransport.example,Denver,CO,US,484121,1253,,,active,2025-02-12
+LGB0Z2IS,Orion Sensors LLC,,orionsensors.example,Chicago,IL,US,335314,251,,,active,2025-12-30
+LGB9WD94,Fairview Manufacturing Group,,fairviewmanufacturing.example,Seattle,WA,US,333996,441,,,active,2024-06-16
+LGCFTMPQ,"Anchor Motion Holdings, Inc.",,anchormotionholdings.example,Dayton,OH,US,333914,1790,,,active,2026-08-23
+LGELN3RY,Westfield Systems LLC,,westfieldsystems.example,Charlotte,NC,US,334519,38,,,active,2024-12-22
+LGC5A6M7,Lantern Supply Co,,lanternsupplyco.example,New York,NY,US,423830,82,,,active,2024-07-04
+LGBI52AJ,Willow Data Inc.,,willowdata.example,Seattle,WA,US,541512,1179,,,active,2025-12-10
+LG1W8VOT,Stonebridge Healthcare Corporation,,stonebridgehealthcare.example,Dallas,TX,US,621111,815,,,active,2026-02-27
+LGFWCXRD,Redwood Industrial Holdings Inc,,redwoodindustrialholdings.example,Minneapolis,MN,US,333914,55,,,inactive,2024-05-12
+LGEAX6FL,Hollis Fluid Power Corporation,,hollisfluidpower.example,Nashville,TN,US,333914,165,,,active,2025-05-06
+LG6ORW5S,Carrington Systems LLC,,carringtonsystems.example,Detroit,MI,US,333996,1240,,,active,2025-05-01
+LG9XTI88,Birch Health Partners Corp.,,birchhealthpartners.example,Detroit,MI,US,623110,611,,,active,2025-11-15
+LGE2WT3J,Alder Care Network Corp.,,aldercarenetwork.example,Phoenix,AZ,US,621111,647,,,active,2024-07-27
+LGANJJ72,Fairview Systems LLC,,fairviewsystems.example,San Jose,CA,US,333996,947,,,active,2024-09-23
+LGA9MFPZ,Lantern Fabrication Inc,,lanternfabrication.example,New York,NY,US,333996,81,,,active,2026-06-18
+LGDX21LV,Clearwater Industrial Supply Inc.,,clearwaterindustrialsupply.example,Detroit,MI,US,423840,383,,,active,2025-02-06
+LG5RAXSN,Kingsley Healthcare Inc,,kingsleyhealthcare.example,San Francisco,CA,US,621111,299,,,active,2025-12-13
+LG4MY88O,Patriot Distribution Corp.,,patriotdistribution.example,Boston,MA,US,423610,659,,,active,2026-06-17
+LG798INX,Riverbend Medical Center Corporation,,riverbendmedicalcenter.example,Dayton,OH,US,623110,187,,,active,2025-04-08
+LGCL9S86,Summit Industrial Inc.,,summitindustrial.example,Los Angeles,CA,US,333249,37,,,active,2026-09-15
+LG8NDEGU,Whitestone Automation LLC,,whitestoneautomation.example,Los Angeles,CA,US,335314,109,,,active,2024-11-15
+LGFKWDCL,Greenfield Medical Center Co.,,greenfieldmedicalcenter.example,Houston,TX,US,623110,164,,,active,2025-03-12
+LG4P7A27,Lumen Health Corporation,,lumenhealth.example,Los Angeles,CA,US,623110,654,,,active,2025-10-26
+LG276GCB,"Fairview Controls Holdings, Inc.",,fairviewcontrolsholdings.example,New York,NY,US,334519,204,,,active,2026-09-03
+LG8DZMTW,Evergreen Technologies Co.,,evergreentechnologies.example,Boston,MA,US,541512,293,,,active,2026-03-14
+LGC2AGUL,Pinnacle Industrial Supply Corporation,,pinnacleindustrialsupply.example,Columbus,OH,US,423610,642,,,active,2026-06-23
+LG4I8QFE,Trailhead Supply Co,,trailheadsupplyco.example,Phoenix,AZ,US,423840,568,,,active,2024-10-02
+LGE74P8C,Millbrook Health Inc.,,millbrookhealth.example,Chicago,IL,US,623110,155,,,active,2025-01-09
+LG5KBHKH,Thornton Wholesale Inc,,thorntonwholesale.example,Atlanta,GA,US,423840,180,,,active,2025-09-21
+LG59ENH9,Juniper Express Inc.,,juniperexpress.example,New York,NY,US,493110,225,,,active,2026-01-22
+LG4BVP9K,Crestview Industrial Corp.,,crestviewindustrial.example,Atlanta,GA,US,334513,743,,,active,2026-01-13
+LGDY8CSP,Brightwater Labs Group,,brightwaterlabs.example,St. Louis,MO,US,541511,4367,,,active,2026-06-22
+LG8UP3VR,Ridgeview Fluid Power Co.,,ridgeviewfluidpower.example,Chicago,IL,US,335314,622,,,active,2025-10-06
+LG8OY1NX,"Vector Labs Holdings, Inc.",,vectorlabsholdings.example,Pittsburgh,PA,US,541715,1033,,,active,2024-06-22
+LGAJWB9S,"Falcon Manufacturing Holdings, Inc.",,falconmanufacturingholdings.example,Los Angeles,CA,US,334519,1639,,,active,2026-02-21
+LG8SVNPA,Lumen Drives LLC,,lumendrives.example,Greenville,SC,US,335314,5885,,,active,2026-01-22
+LGDENCG0,Canyon Engineering Corporation,,canyonengineering.example,San Francisco,CA,US,333914,199,,,active,2025-03-28
+LG3XRC1T,Beacon Automation LLC,,beaconautomation.example,Dallas,TX,US,334519,173,,,active,2025-11-17
+LG6Q22P3,Benchmark Engineering Corporation,,benchmarkengineering.example,Atlanta,GA,US,333996,1127,,,active,2026-05-28
+LG6QFEKR,"Seaside Industrial Supply Holdings, Inc.",,seasideindustrialsupplyholdings.example,New York,NY,US,423840,225,,,active,2026-02-17
+LG6NYUEF,"Heron Capital Holdings, Inc.",,heroncapitalholdings.example,Phoenix,AZ,US,522110,1049,,,active,2026-05-14
+LG539N1H,Cardinal Wholesale Corp.,,cardinalwholesale.example,Detroit,MI,US,423840,371,,,active,2024-12-29
+LG5531QE,Hawthorne Industrial Corporation,,hawthorneindustrial.example,Seattle,WA,US,333996,422,,,active,2025-02-04
+LGBHO9T7,Northwind Controls LLC,,northwindcontrols.example,Cleveland,OH,US,334513,1900,LGGFH89P,LGGFH89P,active,2026-04-27
+LG9CBV6K,Sentinel Financial Corporation,,sentinelfinancial.example,Indianapolis,IN,US,522130,734,,,active,2026-06-23
+LGAEJWE3,Harborview Express Corp.,,harborviewexpress.example,Denver,CO,US,488510,147,,,active,2024-05-07
+LG590DZH,Gateway Care Network Co.,,gatewaycarenetwork.example,Detroit,MI,US,622110,634,,,active,2024-06-19
+LG1QIQK3,"Bridgeway Sensors Holdings, Inc.",,bridgewaysensorsholdings.example,St. Louis,MO,US,334513,16836,,,active,2025-05-16
+LG5SERJ3,"Frontier Automation Holdings, Inc.",,frontierautomationholdings.example,New York,NY,US,334513,1811,,,active,2025-12-17
+LGG1FIYB,Aspen Supply Co,,aspensupplyco.example,Detroit,MI,US,423610,761,,,active,2026-06-17
+LGDHZJMC,Fennimore Precision Inc.,,fennimoreprecision.example,Detroit,MI,US,334519,540,,,active,2026-02-04
+LG9QE15Y,Valley AI Inc,,valleyai.example,New York,NY,US,513210,884,,,active,2026-07-05
+LG42ECMA,Sunrise Financial LLC,,sunrisefinancial.example,Columbus,OH,US,522110,1131,,,active,2024-07-02
+LG74W2HW,Milestone AI Corporation,,milestoneai.example,San Francisco,CA,US,541512,406,,,active,2026-08-30
+LG5JF6C0,Summit Logistics Co.,,summitlogistics.example,Chicago,IL,US,493110,260,,,active,2024-08-19
+LGG8R0OC,Cobalt Distribution Inc,,cobaltdistribution.example,New York,NY,US,423610,436,,,active,2024-08-29
+LGC00FHS,Halvorsen Savings Bank,,halvorsensavingsbank.example,Los Angeles,CA,US,522130,70,,,active,2024-08-06
+LGG0S6GT,"Hollis Transport Holdings, Inc.",,hollistransportholdings.example,Phoenix,AZ,US,493110,101,,,active,2024-09-14
+LGFYSLYB,Thornton Industrial Supply Co.,,thorntonindustrialsupply.example,Boston,MA,US,423830,1114,,,active,2025-06-06
+LG8JX3R5,Polaris Logistics Corp.,,polarislogistics.example,Dayton,OH,US,484121,321,,,active,2025-05-15
+LG8MXTXJ,Nimbus Industrial Supply Group,,nimbusindustrialsupply.example,Minneapolis,MN,US,423610,158,,,active,2026-01-27
+LG8H6AD6,Silverline Transport Inc,,silverlinetransport.example,Houston,TX,US,488510,309,,,active,2026-04-04
+LG77QEKP,Kingsley Health Corporation,,kingsleyhealth.example,Rochester,NY,US,621111,322,,,active,2026-02-01
+LG4YGL1E,"Cardinal Healthcare Holdings, Inc.",,cardinalhealthcareholdings.example,Seattle,WA,US,621111,753,,,active,2025-05-28
+LGEP461T,Frontier Transport Inc.,,frontiertransport.example,Phoenix,AZ,US,484121,2271,,,active,2026-07-16
+LGFU1831,Sterling Industrial Supply LLC,,sterlingindustrialsupply.example,Pittsburgh,PA,US,423830,40,,,active,2025-01-18
+LG1QLSTT,Sentinel Fluid Power Corp.,,sentinelfluidpower.example,Phoenix,AZ,US,333249,27,,,active,2025-12-18
+LGA2FXRM,Halvorsen Logistics Corporation,,halvorsenlogistics.example,New York,NY,US,484121,304,,,active,2025-08-30
+LG9CM654,Seaside AI Co.,,seasideai.example,Charlotte,NC,US,541511,334,,,active,2024-09-26
+LGDVCBKI,Whitman Instruments Co.,,whitmaninstruments.example,Denver,CO,US,333249,112,,,active,2025-05-23
+LG1S90C0,Milestone Precision Co.,,milestoneprecision.example,Minneapolis,MN,US,333249,474,,,active,2024-07-01
+LG3PD2LI,Titan Savings Bank,,titansavingsbank.example,Dayton,OH,US,522130,46,,,active,2024-12-30
+LGDSGQOT,Willow Supply Co,,willowsupplyco.example,Phoenix,AZ,US,423610,3789,,,active,2026-07-23
+LG67NOJ9,"Lakeshore Instruments Holdings, Inc.",,lakeshoreinstrumentsholdings.example,New York,NY,US,334513,264,,,active,2025-11-08
+LG8OC1GA,Cardinal Capital Inc.,,cardinalcapital.example,Pittsburgh,PA,US,522130,2480,,,active,2025-09-04
+LGECN4FD,Matrix Freight LLC,,matrixfreight.example,Chicago,IL,US,484121,608,,,active,2025-11-21
+LGA555CM,Summit Health Partners Corp.,,summithealthpartners.example,New York,NY,US,623110,456,,,active,2026-07-08
+LGAFHOWA,Foundry Data Co.,,foundrydata.example,Houston,TX,US,541715,398,,,active,2024-09-30
+LG6XBAX5,Halvorsen Bank,,halvorsenbank.example,Columbus,OH,US,523940,1127,,,active,2025-06-24
+LG79R8HM,"Canyon Express Holdings, Inc.",,canyonexpressholdings.example,Houston,TX,US,484121,263,,,active,2024-12-10
+LGDJNLGS,Bayside Manufacturing LLC,,baysidemanufacturing.example,Minneapolis,MN,US,335999,930,,,active,2025-05-15
+LG3FYE64,Whitman Labs Corporation,,whitmanlabs.example,New York,NY,US,541511,84,,,active,2025-03-17
+LGDRAYIR,Beacon Distribution Corporation,,beacondistribution.example,Houston,TX,US,423610,201,,,active,2024-07-11
+LG82SVWN,Thornwick Credit Union,,thornwickcu.example,Fort Wayne,IN,US,522130,420,,,active,2024-11-30
+LG6J68W2,Silverline Logistics LLC,,silverlinelogistics.example,Chicago,IL,US,488510,422,,,active,2025-08-25
+LG75O36O,Keystone Logistics Corp.,,keystonelogistics.example,Atlanta,GA,US,484121,19768,,,active,2024-08-11
+LGB35LXV,Redwood Capital Inc.,,redwoodcapital.example,Indianapolis,IN,US,522130,2707,,,active,2026-07-18
+LGGDC572,Whitman Logistics LLC,,whitmanlogistics.example,Nashville,TN,US,488510,317,,,active,2025-08-28
+LG83V8D7,Riverbend Analytics Inc,,riverbendanalytics.example,New York,NY,US,541511,731,,,active,2025-10-10
+LG1SAU86,Millbrook Medical Center LLC,,millbrookmedicalcenter.example,Charlotte,NC,US,622110,23,,,active,2024-06-05
+LG2RE67K,Thornton Transport Group,,thorntontransport.example,Milwaukee,WI,US,493110,313,,,active,2024-08-07
+LG8F20DZ,"Langford Industrial Holdings, Inc.",,langfordindustrialholdings.example,Minneapolis,MN,US,333249,161,,,active,2026-02-14
+LGGBB7H4,Whitman Engineering Corp.,,whitmanengineering.example,Dayton,OH,US,335999,3841,,,active,2026-09-20
+LG2G1AVP,"Sterling Fabrication Holdings, Inc.",,sterlingfabricationholdings.example,Houston,TX,US,333249,691,,,active,2025-06-18
+LG5FY5FX,Lakeshore Supply Co,,lakeshoresupplyco.example,Houston,TX,US,423610,672,,,active,2024-09-15
+LGG8BPV5,"Sequoia Controls Holdings, Inc.",,sequoiacontrolsholdings.example,Austin,TX,US,334513,1008,,,active,2025-07-25
+LG5UOYU9,Wexford Drives Inc,,wexforddrives.example,Dallas,TX,US,333996,123,,,active,2026-03-18
+LGF2EX4V,Garrison Engineering LLC,,garrisonengineering.example,San Jose,CA,US,334519,6965,,,active,2024-06-18
+LG5TL7FO,Greenfield Labs Inc.,,greenfieldlabs.example,New York,NY,US,541511,116,,,active,2026-08-20
+LG4O5CBE,Compass Capital Co.,,compasscapital.example,New York,NY,US,522110,376,,,active,2025-09-29
+LG4H9YPX,Brightwater Savings Bank,,brightwatersavingsbank.example,Los Angeles,CA,US,522110,144,,,active,2024-11-14
+LG8J0903,Benchmark Data Inc,,benchmarkdata.example,Detroit,MI,US,513210,7623,,,active,2026-02-23
+LGAUT8NR,Hollis Industrial Supply LLC,,hollisindustrialsupply.example,Phoenix,AZ,US,423830,689,,,active,2026-09-09
+LG7YQ6C6,Fennimore Logistics Corp.,,fennimorelogistics.example,Columbus,OH,US,484121,174,,,active,2026-02-17
+LG1QLFME,Ellison Analytics Corp.,,ellisonanalytics.example,Cleveland,OH,US,513210,511,,,active,2026-04-05
+LGG1O80K,Gateway Sensors LLC,,gatewaysensors.example,San Jose,CA,US,333249,354,,,active,2026-03-12
+LG32NG6A,Dunmore Distribution Inc.,,dunmoredistribution.example,Los Angeles,CA,US,423840,1181,,,active,2024-10-03
+LGCXQ0MA,Forge Instruments Corp.,,forgeinstruments.example,Chicago,IL,US,333992,122,,,active,2024-10-05
+LGA6A08M,Dunmere Sensors Group,,dunmeresensors.example,Charlotte,NC,US,333914,170,,,active,2026-02-08
+LGC34QDC,Nimbus Capital Corp.,,nimbuscapital.example,Pittsburgh,PA,US,522130,625,,,active,2024-07-21
+LG7PM51Z,"Benchmark Medical Center Holdings, Inc.",,benchmarkmedicalcenterholdings.example,Detroit,MI,US,623110,855,,,active,2024-08-15
+LGDXGFI3,Canyon Sensors LLC,,canyonsensors.example,Rochester,NY,US,335999,502,,,active,2024-05-08
+LG5H2MBC,"Beacon Wholesale Holdings, Inc.",,beaconwholesaleholdings.example,San Francisco,CA,US,423830,1664,,,active,2026-03-25
+LG6WF9TE,Willow Wholesale Co.,,willowwholesale.example,San Francisco,CA,US,423840,1186,,,active,2025-01-29
+LGE9TMQ2,Highland Wholesale Group,,highlandwholesale.example,Austin,TX,US,423830,110,,,active,2024-11-05
+LG8SVN33,Lumen Industrial Supply Co.,,lumenindustrialsupply.example,San Jose,CA,US,423610,2012,,,active,2025-11-22
+LG5K429B,Northgate Systems LLC,,northgatesystems.example,Chicago,IL,US,335999,185,,,active,2024-08-01
+LGDWOCMD,Magnolia Health Partners Inc,,magnoliahealthpartners.example,Dallas,TX,US,623110,501,,,active,2025-12-09
+LG2A2DIB,Tungsten Precision Group,,tungstenprecision.example,New York,NY,US,335999,336,,,active,2026-09-19
+LGE3B88O,Whitman Medical Center Corporation,,whitmanmedicalcenter.example,St. Louis,MO,US,621111,2670,,,active,2024-08-29
+LG440VI2,Magnolia Health Inc,,magnoliahealth.example,Los Angeles,CA,US,622110,76,,,active,2025-01-20
+LG29AKQX,Clearwater Logistics Group,,clearwaterlogistics.example,Seattle,WA,US,484121,21,,,active,2025-05-15
+LGCFQMO9,Hawthorne Capital Inc.,,hawthornecapital.example,Austin,TX,US,523940,1494,,,active,2024-11-22
+LG9AKY1E,Sablecrest Manufacturing Inc.,,sablecrestmanufacturing.example,Detroit,MI,US,335314,4534,,,active,2026-02-26
+LG60PASV,Horizon Systems Co.,,horizonsystems.example,St. Louis,MO,US,333996,2080,,,active,2026-01-08
+LG46BFO0,Lumen Distribution Inc.,,lumendistribution.example,New York,NY,US,423830,711,,,active,2024-07-19
+LG9JWYO7,Oakridge Supply Co,,oakridgesupplyco.example,Rochester,NY,US,423840,19,,,active,2024-07-16
+LGA2FSXG,Silverline Technologies Group,,silverlinetechnologies.example,Detroit,MI,US,541715,564,,,active,2026-05-20
+LGADI6A3,Titan Data Corporation,,titandata.example,Milwaukee,WI,US,541511,289,,,active,2024-05-25
+LG9INHOH,Crossroads Industrial Corp.,,crossroadsindustrial.example,Cleveland,OH,US,335314,1707,,,active,2024-06-03
+LGDGPJO7,Orion Medical Center Co.,,orionmedicalcenter.example,Boston,MA,US,623110,245,,,active,2024-11-10
+LG9SJTQR,Harbor AI LLC,,harborai.example,Los Angeles,CA,US,541715,366,,,active,2025-07-20
+LG7FVVDS,Liberty Technologies Group,,libertytechnologies.example,Austin,TX,US,541511,343,,,active,2024-07-17
+LG9Z7NRN,Sablecrest Fluid Power Inc.,,sablecrestfluidpower.example,Charlotte,NC,US,334519,163,,,active,2025-06-17
+LG3KYAUZ,Sentinel Software Inc,,sentinelsoftware.example,Austin,TX,US,541511,2630,,,active,2025-10-05
+LGE1D15S,Meadow Fabrication Corporation,,meadowfabrication.example,Dayton,OH,US,334519,180,,,active,2026-03-21
+LG8W73KV,Horizon Engineering Inc.,,horizonengineering.example,Atlanta,GA,US,335999,302,,,active,2025-02-03
+LG71LZ96,Northstar Recruiting Inc.,,northstarrecruiting.example,Minneapolis,MN,US,561320,283,,,active,2026-01-09
+LG4AAI27,"Bayside Medical Center Holdings, Inc.",,baysidemedicalcenterholdings.example,Houston,TX,US,623110,703,,,active,2024-11-16
+LG5S4QV9,Landmark Controls Inc,,landmarkcontrols.example,Los Angeles,CA,US,335314,1486,,,active,2025-05-22
+LGFBNG9R,Prescott Fluid Power Co.,,prescottfluidpower.example,Detroit,MI,US,335999,454,,,active,2025-11-20
+LG3T52Q0,Hillcrest Motion Group,,hillcrestmotion.example,Houston,TX,US,335314,267,,,active,2024-05-01
+LGDDSQ8I,Patriot Supply Co,,patriotsupplyco.example,Denver,CO,US,423610,2523,,,active,2024-06-11
+LGB0U875,Nimbus Distribution Inc,,nimbusdistribution.example,Phoenix,AZ,US,423610,4076,,,active,2025-02-21
+LGELLU64,Dunmere Distribution LLC,,dunmeredistribution.example,Columbus,OH,US,423830,264,,,active,2025-09-07
+LGCP846B,Kingsley Systems Corp.,,kingsleysystems.example,Atlanta,GA,US,333996,149,,,active,2024-10-25
+LGD2CTGB,Sentinel Technologies Corporation,,sentineltechnologies.example,Cleveland,OH,US,513210,60,,,active,2025-03-28
+LGAZLEMG,Titan Precision Co.,,titanprecision.example,Columbus,OH,US,333992,93,,,active,2025-10-17
+LG94O9PZ,Northwind Bank,,northwindbank.example,Seattle,WA,US,522130,116,,,active,2026-09-01
+LGBZO3SD,Sierra Precision Co.,,sierraprecision.example,Phoenix,AZ,US,335314,1492,,,active,2025-10-08
+LGEZBW73,Osprey Systems Group,,ospreysystems.example,Milwaukee,WI,US,333914,207,,,active,2026-06-06
+LG6Y2V2V,Osprey Industrial Supply Group,,ospreyindustrialsupply.example,Atlanta,GA,US,423840,290,,,active,2026-02-15
+LGFBH2CF,Millbrook Fluid Power Co.,,millbrookfluidpower.example,Chicago,IL,US,333996,1028,,,active,2024-09-08
+LGF79YMH,"Harbor Freight Holdings, Inc.",,harborfreightholdings.example,Rochester,NY,US,493110,279,,,active,2025-07-31
+LGFZANA6,Bridgeway Industrial Supply Inc.,,bridgewayindustrialsupply.example,San Francisco,CA,US,423840,239,,,active,2025-04-17
+LGBLXYHS,Frontier Care Network Corp.,,frontiercarenetwork.example,Chicago,IL,US,621111,2952,,,active,2024-09-14
+LGCB97DX,Brookside Care Network Corp.,,brooksidecarenetwork.example,Dallas,TX,US,621111,913,,,active,2024-10-26
+LGCO9Y29,Highland Sensors Inc,,highlandsensors.example,Nashville,TN,US,334513,349,,,active,2024-08-23
+LGFG7Q2H,Wexmoor Automation Corp.,,wexmoorautomation.example,Denver,CO,US,333914,605,,,active,2025-08-18
+LG4IXFLU,Mariner Capital LLC,,marinercapital.example,Chicago,IL,US,523940,383,,,active,2026-08-03
+LGCWDAJI,Orion Labs Group,,orionlabs.example,Dallas,TX,US,541715,161,,,active,2025-07-13
+LG59KJ7D,Evergreen Distribution Co.,,evergreendistribution.example,Houston,TX,US,423840,286,,,active,2026-08-24
+LG6ZPUFQ,Highland Machine Works Corporation,,highlandmachineworks.example,Dallas,TX,US,334513,2095,,,active,2025-10-21
+LG32QN3T,Evergreen Financial Group,,evergreenfinancial.example,St. Louis,MO,US,522130,101,,,active,2025-10-10
+LGE2A8M5,Harborview Logistics Group,,harborviewlogistics.example,Minneapolis,MN,US,493110,892,,,active,2024-11-29
+LG2X42ZS,Benchmark Digital Co.,,benchmarkdigital.example,Phoenix,AZ,US,541715,2474,,,active,2024-09-07
+LG3Z1S6G,Willow Engineering Group,,willowengineering.example,Boston,MA,US,333992,1877,,,active,2026-09-21
+LGGJ1BU6,Langford Systems Corp.,,langfordsystems.example,Milwaukee,WI,US,333996,52,,,active,2025-12-06
+LG9IM8K9,Orion Controls Inc,,orioncontrols.example,Minneapolis,MN,US,334519,2601,,,active,2024-12-07
+LG497T77,Ironwood Precision Corporation,,ironwoodprecision.example,Chicago,IL,US,333996,9447,,,active,2024-05-05
+LGDW5PSF,Dunmere Technologies Inc.,,dunmeretechnologies.example,Phoenix,AZ,US,541512,2132,,,active,2024-08-09
+LG1ZHP39,Keystone Talent Partners,,keystonetalentpartners.example,Pittsburgh,PA,US,561320,176,,,active,2024-08-31
+LG3WGOWH,Cedar Drives Group,,cedardrives.example,New York,NY,US,333249,1255,,,active,2026-08-17
+LGAYIN34,Fairview Industrial Supply Inc,,fairviewindustrialsupply.example,Columbus,OH,US,423840,2392,,,active,2026-04-29
+LG8HK1BI,Magnolia Express Inc.,,magnoliaexpress.example,Greenville,SC,US,484121,213,,,active,2026-02-13
+LG84KQSL,Matrix Financial Group,,matrixfinancial.example,New York,NY,US,523940,941,,,active,2026-02-02
+LG295UNX,Westfield Logistics Corp.,,westfieldlogistics.example,Grand Rapids,MI,US,484121,4158,,,active,2026-01-03
+LGACBSCD,Northwind Health Inc.,,northwindhealth.example,Phoenix,AZ,US,622110,489,,,active,2026-06-12
+LGCQMMO0,"Meadow Controls Holdings, Inc.",,meadowcontrolsholdings.example,St. Louis,MO,US,334519,107,,,active,2025-10-25
+LG4UW5UM,Wexford AI LLC,,wexfordai.example,Milwaukee,WI,US,513210,219,,,active,2025-07-09
+LG96SES1,Northgate AI Corporation,,northgateai.example,St. Louis,MO,US,541715,202,,,active,2026-04-13
+LG250JNE,Bayside Health Corporation,,baysidehealth.example,Austin,TX,US,623110,402,,,active,2025-05-03
+LG24A46E,Polaris Capital LLC,,polariscapital.example,Phoenix,AZ,US,522130,7030,,,active,2026-09-16
+LGBB5PKC,Compass Cloud Inc.,,compasscloud.example,San Francisco,CA,US,541715,515,,,active,2025-09-30
+LG43S2XE,Valley Freight LLC,,valleyfreight.example,Phoenix,AZ,US,484121,825,,,active,2025-03-01
+LGDYOJAV,Blackstone Data LLC,,blackstonedata.example,St. Louis,MO,US,541511,1067,,,active,2026-05-13
+LGBGCCYW,Prairie Health Partners Corp.,,prairiehealthpartners.example,Houston,TX,US,622110,34,,,active,2025-11-20
+LGBIWTFT,Ashford Freight Inc.,,ashfordfreight.example,Indianapolis,IN,US,493110,331,,,active,2026-09-18

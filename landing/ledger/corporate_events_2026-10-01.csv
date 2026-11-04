@@ -1,0 +1,15 @@
+event_id,event_type,acquirer_registry_id,target_registry_id,announced_date,effective_date,status
+EV00000,acquisition,LGGFH89P,LGBHO9T7,2026-01-20,2026-08-17,completed
+EV00001,acquisition,LG1QLSTT,LG1SVAGE,2026-04-22,2026-06-21,completed
+EV00002,acquisition,LG2UPNJ1,LG96ZY1Q,2026-06-16,2026-09-16,completed
+EV00003,acquisition,LG9KKT4E,LG7PX0B3,2026-07-22,2026-08-22,completed
+EV00004,acquisition,LGG8WD45,LGAV1R3O,2026-04-15,2026-08-02,completed
+EV00005,acquisition,LGFN7T0I,LGD5JP7B,2026-03-20,2026-06-10,completed
+EV00006,acquisition,LGGENP3K,LG7QVRFV,2026-01-15,2026-03-01,completed
+EV00007,acquisition,LGA9MFPZ,LG35DHRB,2026-01-24,2026-05-01,completed
+EV00008,acquisition,LGCTIKFK,LG2PA1E2,2025-12-03,2026-02-15,completed
+EV00009,acquisition,LGD22ZW8,LG6AS5VE,2025-10-15,2026-02-11,completed
+EV00010,acquisition,LGG3WA4Y,LG333B5S,2025-10-13,2026-01-12,completed
+EV00011,acquisition,LGCTDEUK,LGC5QLI5,2025-11-12,2026-01-12,completed
+EV00012,acquisition,LGDO84T3,LGC2P798,2026-01-11,2026-04-22,completed
+EV00013,acquisition,LGGFH89P,LGEENVCY,2026-08-05,,announced

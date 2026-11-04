@@ -1,0 +1,17 @@
+{
+  "delivery_date": "2026-11-01",
+  "producer_version": "beacon-export 4.6",
+  "taxonomy_versions": {
+    "skills": "2026.3",
+    "occupations": "BOT 7.3",
+    "occupation_codes": "SOC 2018, OEWS structure",
+    "employers": "2026.3"
+  },
+  "reclassification_release": true,
+  "row_counts": {
+    "postings": 71239,
+    "deletes": 901
+  },
+  "coverage": "United States job postings",
+  "notes": "postings/: every posting inserted or changed since the previous delivery (full row). deletes.parquet: postings withdrawn since the previous delivery. A reclassification release re-emits every posting with the current classifiers."
+}

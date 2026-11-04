@@ -1,0 +1,41 @@
+skill_id,skill_name,skill_type,category,subcategory
+SK4A1FA309,Machine Learning,technical,Software and IT,Machine Learning and AI
+SK06011133,Deep Learning,technical,Software and IT,Machine Learning and AI
+SKBCE28A68,Natural Language Processing,technical,Software and IT,Machine Learning and AI
+SK649F3F36,Computer Vision,technical,Software and IT,Machine Learning and AI
+SK1ADF951A,Generative AI,technical,Software and IT,Machine Learning and AI
+SK897E5D88,PyTorch,tool,Software and IT,Machine Learning and AI
+SK698B7D98,ML Operations,technical,Software and IT,Machine Learning and AI
+SK6907FBC5,Machine Vision,technical,Engineering,Industrial Automation
+SK257475F9,Python,tool,Software and IT,Programming
+SK9973B5EC,SQL,tool,Software and IT,Data Querying
+SK1827B998,Distributed Data Processing,tool,Software and IT,Data Platforms
+SK30282E23,Cloud Infrastructure,tool,Software and IT,Cloud
+SKECF09EC2,Container Orchestration,tool,Software and IT,Cloud
+SKF7265111,C++,tool,Software and IT,Programming
+SKCEBDBDF8,Java,tool,Software and IT,Programming
+SK221B1229,Statistics,technical,Analytics,Statistics
+SK3D40E5F6,BI Dashboards,tool,Software and IT,Reporting
+SK2783A033,Data Visualization,tool,Software and IT,Reporting
+SKB0F25486,Spreadsheets,tool,Software and IT,Office Tools
+SKC3BA2661,PLC Programming,technical,Engineering,Industrial Automation
+SK55B61125,SCADA Systems,technical,Engineering,Industrial Automation
+SKB4892E3E,Industrial Robotics,technical,Engineering,Industrial Automation
+SKFE83CF94,2D CAD Drafting,tool,Engineering,Design Tools
+SK0BE2DE7F,3D CAD Modeling,tool,Engineering,Design Tools
+SK7194FA9D,Circuit Board Design,technical,Engineering,Electrical
+SK933FA331,Lean Manufacturing,technical,Production,Process Improvement
+SK90AE1407,CNC Machining,technical,Production,Machining
+SKAF334ACF,Mechanical Assembly,technical,Production,Assembly
+SKFBD32AA6,Quality Control,foundational,Production,Quality
+SK72A23E09,Preventive Maintenance,technical,Maintenance,Equipment Maintenance
+SKF582924F,Forklift Operation,credential,Logistics and Driving,Material Handling
+SKA1C69A6D,Software Testing,technical,Software and IT,Quality Engineering
+SKC64E7C26,Linux Administration,tool,Software and IT,Systems
+SK94A28F57,Information Security,technical,Software and IT,Security
+SKEC97B192,Prospecting,foundational,Sales,Selling
+SK85167B1A,Account Management,foundational,Sales,Customer Management
+SK095B27F1,HR Systems,tool,People Operations,HR Technology
+SK0BB9B99F,Patient Care,technical,Healthcare,Nursing
+SK85D44EA2,Cash Handling,foundational,Financial Services,Retail Banking
+SK06FE0849,Commercial Driving License,credential,Logistics and Driving,Driving
