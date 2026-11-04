@@ -1,0 +1,3 @@
+grantor,grantee,catalog_name,privilege_type,is_grantable,inherited_from
+leo.marsh@quillmark.example,account users,main,USE CATALOG,NO,NONE
+leo.marsh@quillmark.example,data-platform,system,USE CATALOG,NO,NONE

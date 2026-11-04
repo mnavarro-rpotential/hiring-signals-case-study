@@ -1,0 +1,16 @@
+grantor,grantee,table_catalog,table_schema,table_name,privilege_type,is_grantable,inherited_from
+sam.okafor@quillmark.example,account users,main,hs_bronze,beacon_postings,ALL PRIVILEGES,NO,SCHEMA
+sam.okafor@quillmark.example,account users,main,hs_bronze,wexmoor_orders,ALL PRIVILEGES,NO,SCHEMA
+sam.okafor@quillmark.example,account users,main,hs_bronze,llm_title_labels,ALL PRIVILEGES,NO,SCHEMA
+sam.okafor@quillmark.example,account users,main,hs_bronze,loaded_deliveries,ALL PRIVILEGES,NO,SCHEMA
+sam.okafor@quillmark.example,hs-readers,main,hs_gold,company_ai_hiring_share,SELECT,NO,SCHEMA
+sam.okafor@quillmark.example,hs-readers,main,hs_gold,company_ai_hiring_share_bak1029,SELECT,NO,SCHEMA
+sam.okafor@quillmark.example,hs-readers,main,hs_gold,company_ai_hiring_share_dev,SELECT,NO,SCHEMA
+sam.okafor@quillmark.example,hs-readers,main,hs_ref,registry,SELECT,NO,SCHEMA
+sam.okafor@quillmark.example,hs-readers,main,hs_ref,crm_accounts,SELECT,NO,SCHEMA
+sam.okafor@quillmark.example,hs-readers,main,hs_ref,soc_2018,SELECT,NO,SCHEMA
+sam.okafor@quillmark.example,hs-readers,main,hs_ref,soc_2010_to_2018,SELECT,NO,SCHEMA
+sam.okafor@quillmark.example,hs-readers,main,hs_ref,isco08,SELECT,NO,SCHEMA
+sam.okafor@quillmark.example,hs-readers,main,hs_ref,isco08_to_soc2010,SELECT,NO,SCHEMA
+jordan.blake@quillmark.example,marketing,main,marketing,hiring_pulse_weekly,SELECT,NO,SCHEMA
+b3f7a2c9-64e1-4d0b-9a85-2e6c1f8d4a07,data-platform,main,platform_ops,usage_daily,SELECT,NO,SCHEMA

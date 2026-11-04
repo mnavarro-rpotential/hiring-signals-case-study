@@ -1,0 +1,9 @@
+catalog_name,schema_name,schema_owner,comment,created,created_by,last_altered,last_altered_by
+main,default,leo.marsh@quillmark.example,Default schema (auto-created),2025-11-18 16:04:51,leo.marsh@quillmark.example,2025-11-18 16:04:51,leo.marsh@quillmark.example
+main,hiring_signals,sam.okafor@quillmark.example,Landing volume for raw files,2026-06-02 20:41:12,sam.okafor@quillmark.example,2026-06-02 20:41:12,sam.okafor@quillmark.example
+main,hs_bronze,sam.okafor@quillmark.example,,2026-06-02 20:44:37,sam.okafor@quillmark.example,2026-06-02 20:44:37,sam.okafor@quillmark.example
+main,hs_gold,sam.okafor@quillmark.example,,2026-06-02 20:44:52,sam.okafor@quillmark.example,2026-06-02 20:44:52,sam.okafor@quillmark.example
+main,hs_ref,sam.okafor@quillmark.example,,2026-06-02 20:45:01,sam.okafor@quillmark.example,2026-06-02 20:45:01,sam.okafor@quillmark.example
+main,hs_silver,sam.okafor@quillmark.example,,2026-06-02 20:44:45,sam.okafor@quillmark.example,2026-06-02 20:44:45,sam.okafor@quillmark.example
+main,marketing,jordan.blake@quillmark.example,,2026-09-25 17:40:09,leo.marsh@quillmark.example,2026-09-25 17:41:30,leo.marsh@quillmark.example
+main,platform_ops,b3f7a2c9-64e1-4d0b-9a85-2e6c1f8d4a07,Workspace usage and ops tables,2026-09-21 18:19:55,b3f7a2c9-64e1-4d0b-9a85-2e6c1f8d4a07,2026-09-21 18:19:55,b3f7a2c9-64e1-4d0b-9a85-2e6c1f8d4a07

@@ -1,0 +1,24 @@
+table_catalog,table_schema,table_name,table_type,is_insertable_into,commit_action,table_owner,comment,created,created_by,last_altered,last_altered_by,data_source_format
+main,hs_bronze,beacon_postings,MANAGED,YES,PRESERVE,sam.okafor@quillmark.example,Beacon Labor Data postings (licensed feed). Appended per monthly delivery.,2026-06-02 21:15:03,sam.okafor@quillmark.example,2026-11-03 12:00:22,sam.okafor@quillmark.example,DELTA
+main,hs_bronze,wexmoor_orders,MANAGED,YES,PRESERVE,sam.okafor@quillmark.example,"Wexmoor Workforce Group job orders, US and EU. Appended per export.",2026-06-02 21:15:03,sam.okafor@quillmark.example,2026-11-03 12:07:26,sam.okafor@quillmark.example,DELTA
+main,hs_bronze,llm_title_labels,MANAGED,YES,PRESERVE,sam.okafor@quillmark.example,LLM title classifications,2026-08-14 22:03:40,sam.okafor@quillmark.example,2026-11-03 12:07:27,sam.okafor@quillmark.example,DELTA
+main,hs_bronze,loaded_deliveries,MANAGED,YES,PRESERVE,sam.okafor@quillmark.example,,2026-06-02 21:15:03,sam.okafor@quillmark.example,2026-11-03 12:00:23,sam.okafor@quillmark.example,DELTA
+main,hs_silver,postings,MANAGED,YES,PRESERVE,sam.okafor@quillmark.example,,2026-06-02 21:15:03,sam.okafor@quillmark.example,2026-11-03 12:07:30,sam.okafor@quillmark.example,DELTA
+main,hs_silver,title_labels,MANAGED,YES,PRESERVE,sam.okafor@quillmark.example,,2026-06-02 21:15:03,sam.okafor@quillmark.example,2026-11-03 12:07:30,sam.okafor@quillmark.example,DELTA
+main,hs_silver,postings_flagged,MANAGED,YES,PRESERVE,sam.okafor@quillmark.example,,2026-06-02 21:15:03,sam.okafor@quillmark.example,2026-11-03 12:07:30,sam.okafor@quillmark.example,DELTA
+main,hs_silver,wexmoor_orders,MANAGED,YES,PRESERVE,sam.okafor@quillmark.example,,2026-06-02 21:15:03,sam.okafor@quillmark.example,2026-11-03 12:07:30,sam.okafor@quillmark.example,DELTA
+main,hs_silver,wexmoor_orders_flagged,MANAGED,YES,PRESERVE,sam.okafor@quillmark.example,,2026-06-02 21:15:03,sam.okafor@quillmark.example,2026-11-03 12:07:30,sam.okafor@quillmark.example,DELTA
+main,hs_silver,company_matches,MANAGED,YES,PRESERVE,sam.okafor@quillmark.example,,2026-06-02 21:15:03,sam.okafor@quillmark.example,2026-11-03 12:07:30,sam.okafor@quillmark.example,DELTA
+main,hs_silver,hiring_signals,MANAGED,YES,PRESERVE,sam.okafor@quillmark.example,,2026-06-02 21:15:03,sam.okafor@quillmark.example,2026-11-03 12:07:30,sam.okafor@quillmark.example,DELTA
+main,hs_silver,hiring_signals_test,MANAGED,YES,PRESERVE,sam.okafor@quillmark.example,,2026-10-23 18:22:04,sam.okafor@quillmark.example,2026-10-23 18:22:04,sam.okafor@quillmark.example,DELTA
+main,hs_gold,company_ai_hiring_share,MANAGED,YES,PRESERVE,sam.okafor@quillmark.example,AI hiring share by company and quarter. Source for customer reports.,2026-06-02 21:15:03,sam.okafor@quillmark.example,2026-11-03 12:07:36,sam.okafor@quillmark.example,DELTA
+main,hs_gold,company_ai_hiring_share_bak1029,MANAGED,YES,PRESERVE,sam.okafor@quillmark.example,,2026-10-29 19:07:44,sam.okafor@quillmark.example,2026-10-29 19:07:44,sam.okafor@quillmark.example,DELTA
+main,hs_gold,company_ai_hiring_share_dev,MANAGED,YES,PRESERVE,sam.okafor@quillmark.example,dev copy,2026-10-26 20:41:17,sam.okafor@quillmark.example,2026-10-26 20:41:17,sam.okafor@quillmark.example,DELTA
+main,hs_ref,registry,MANAGED,YES,PRESERVE,sam.okafor@quillmark.example,Ledger Business Registry snapshot,2026-06-02 21:15:03,sam.okafor@quillmark.example,2026-11-03 12:00:09,sam.okafor@quillmark.example,DELTA
+main,hs_ref,crm_accounts,MANAGED,YES,PRESERVE,sam.okafor@quillmark.example,,2026-06-02 21:15:03,sam.okafor@quillmark.example,2026-11-03 12:00:09,sam.okafor@quillmark.example,DELTA
+main,hs_ref,soc_2018,MANAGED,YES,PRESERVE,sam.okafor@quillmark.example,,2026-06-02 21:15:03,sam.okafor@quillmark.example,2026-11-03 12:00:09,sam.okafor@quillmark.example,DELTA
+main,hs_ref,soc_2010_to_2018,MANAGED,YES,PRESERVE,sam.okafor@quillmark.example,,2026-06-02 21:15:03,sam.okafor@quillmark.example,2026-11-03 12:00:09,sam.okafor@quillmark.example,DELTA
+main,hs_ref,isco08,MANAGED,YES,PRESERVE,sam.okafor@quillmark.example,,2026-06-02 21:15:03,sam.okafor@quillmark.example,2026-11-03 12:00:09,sam.okafor@quillmark.example,DELTA
+main,hs_ref,isco08_to_soc2010,MANAGED,YES,PRESERVE,sam.okafor@quillmark.example,,2026-06-02 21:15:03,sam.okafor@quillmark.example,2026-11-03 12:00:09,sam.okafor@quillmark.example,DELTA
+main,marketing,hiring_pulse_weekly,MANAGED,YES,PRESERVE,jordan.blake@quillmark.example,,2026-09-28 20:02:26,jordan.blake@quillmark.example,2026-11-02 13:07:48,jordan.blake@quillmark.example,DELTA
+main,platform_ops,usage_daily,MANAGED,YES,PRESERVE,b3f7a2c9-64e1-4d0b-9a85-2e6c1f8d4a07,Daily DBUs and list cost by SKU and team tag,2026-09-21 18:20:03,b3f7a2c9-64e1-4d0b-9a85-2e6c1f8d4a07,2026-11-04 05:03:51,b3f7a2c9-64e1-4d0b-9a85-2e6c1f8d4a07,DELTA

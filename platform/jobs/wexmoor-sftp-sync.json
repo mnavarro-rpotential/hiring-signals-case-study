@@ -1,0 +1,49 @@
+{
+  "job_id": 306118842950117,
+  "creator_user_name": "sam.okafor@quillmark.example",
+  "run_as_user_name": "sam.okafor@quillmark.example",
+  "run_as_owner": true,
+  "created_time": 1781022725000,
+  "settings": {
+    "name": "wexmoor-sftp-sync",
+    "description": "Mirror the Wexmoor SFTP drop to the landing volume",
+    "email_notifications": {},
+    "webhook_notifications": {},
+    "notification_settings": {
+      "no_alert_for_skipped_runs": false,
+      "no_alert_for_canceled_runs": false
+    },
+    "timeout_seconds": 0,
+    "schedule": {
+      "quartz_cron_expression": "0 0 2 * * ?",
+      "timezone_id": "America/Chicago",
+      "pause_status": "UNPAUSED"
+    },
+    "max_concurrent_runs": 1,
+    "tasks": [
+      {
+        "task_key": "sync_drop",
+        "run_if": "ALL_SUCCESS",
+        "notebook_task": {
+          "notebook_path": "/Users/sam.okafor@quillmark.example/wexmoor/sftp_sync",
+          "source": "WORKSPACE",
+          "base_parameters": {
+            "target": "/Volumes/main/hiring_signals/landing/wexmoor_mirror"
+          }
+        },
+        "existing_cluster_id": "0614-191522-k1x9vq7z",
+        "timeout_seconds": 0,
+        "email_notifications": {},
+        "webhook_notifications": {}
+      }
+    ],
+    "format": "MULTI_TASK",
+    "queue": {
+      "enabled": false
+    },
+    "run_as": {
+      "user_name": "sam.okafor@quillmark.example"
+    },
+    "edit_mode": "EDITABLE"
+  }
+}

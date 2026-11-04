@@ -1,0 +1,9 @@
+price_start_time,price_end_time,account_id,sku_name,cloud,currency_code,usage_unit,pricing
+2026-09-01 00:00:00,,4c9e1f2a-7b3d-4e58-a6c0-91d27f5e8b34,PREMIUM_ALL_PURPOSE_COMPUTE,AWS,USD,DBU,"{""default"":""0.630"",""promotional"":{""default"":""0.630""},""effective_list"":{""default"":""0.630""}}"
+2026-09-01 00:00:00,,4c9e1f2a-7b3d-4e58-a6c0-91d27f5e8b34,PREMIUM_ALL_PURPOSE_COMPUTE_(PHOTON),AWS,USD,DBU,"{""default"":""0.630"",""promotional"":{""default"":""0.630""},""effective_list"":{""default"":""0.630""}}"
+2026-09-01 00:00:00,,4c9e1f2a-7b3d-4e58-a6c0-91d27f5e8b34,PREMIUM_JOBS_COMPUTE,AWS,USD,DBU,"{""default"":""0.180"",""promotional"":{""default"":""0.180""},""effective_list"":{""default"":""0.180""}}"
+2026-09-01 00:00:00,,4c9e1f2a-7b3d-4e58-a6c0-91d27f5e8b34,PREMIUM_JOBS_COMPUTE_(PHOTON),AWS,USD,DBU,"{""default"":""0.180"",""promotional"":{""default"":""0.180""},""effective_list"":{""default"":""0.180""}}"
+2026-09-01 00:00:00,,4c9e1f2a-7b3d-4e58-a6c0-91d27f5e8b34,PREMIUM_JOBS_SERVERLESS_COMPUTE_US_EAST_OHIO,AWS,USD,DBU,"{""default"":""0.410"",""promotional"":{""default"":""0.410""},""effective_list"":{""default"":""0.410""}}"
+2026-09-01 00:00:00,,4c9e1f2a-7b3d-4e58-a6c0-91d27f5e8b34,PREMIUM_ALL_PURPOSE_SERVERLESS_COMPUTE_US_EAST_OHIO,AWS,USD,DBU,"{""default"":""0.880"",""promotional"":{""default"":""0.880""},""effective_list"":{""default"":""0.880""}}"
+2026-09-01 00:00:00,,4c9e1f2a-7b3d-4e58-a6c0-91d27f5e8b34,PREMIUM_SERVERLESS_SQL_COMPUTE_US_EAST_OHIO,AWS,USD,DBU,"{""default"":""0.740"",""promotional"":{""default"":""0.740""},""effective_list"":{""default"":""0.740""}}"
+2026-09-01 00:00:00,,4c9e1f2a-7b3d-4e58-a6c0-91d27f5e8b34,PREMIUM_SQL_PRO_COMPUTE_US_EAST_OHIO,AWS,USD,DBU,"{""default"":""0.610"",""promotional"":{""default"":""0.610""},""effective_list"":{""default"":""0.610""}}"

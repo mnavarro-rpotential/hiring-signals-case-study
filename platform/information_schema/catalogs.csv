@@ -1,0 +1,3 @@
+catalog_name,catalog_owner,comment,created,created_by,last_altered,last_altered_by
+main,leo.marsh@quillmark.example,Main catalog (auto-created),2025-11-18 16:04:51,leo.marsh@quillmark.example,2025-11-18 16:04:51,leo.marsh@quillmark.example
+system,System user,System catalog (auto-created),2025-11-18 16:04:51,System user,2025-11-18 16:04:51,System user

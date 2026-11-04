@@ -1,0 +1,18 @@
+grantor,grantee,catalog_name,schema_name,privilege_type,is_grantable,inherited_from
+sam.okafor@quillmark.example,account users,main,hs_bronze,ALL PRIVILEGES,NO,NONE
+sam.okafor@quillmark.example,hs-readers,main,hs_gold,USE SCHEMA,NO,NONE
+sam.okafor@quillmark.example,hs-readers,main,hs_gold,SELECT,NO,NONE
+sam.okafor@quillmark.example,hs-readers,main,hs_ref,USE SCHEMA,NO,NONE
+sam.okafor@quillmark.example,hs-readers,main,hs_ref,SELECT,NO,NONE
+jordan.blake@quillmark.example,marketing,main,marketing,USE SCHEMA,NO,NONE
+jordan.blake@quillmark.example,marketing,main,marketing,SELECT,NO,NONE
+b3f7a2c9-64e1-4d0b-9a85-2e6c1f8d4a07,data-platform,main,platform_ops,USE SCHEMA,NO,NONE
+b3f7a2c9-64e1-4d0b-9a85-2e6c1f8d4a07,data-platform,main,platform_ops,SELECT,NO,NONE
+leo.marsh@quillmark.example,data-platform,system,access,USE SCHEMA,NO,NONE
+leo.marsh@quillmark.example,data-platform,system,access,SELECT,NO,NONE
+leo.marsh@quillmark.example,data-platform,system,billing,USE SCHEMA,NO,NONE
+leo.marsh@quillmark.example,data-platform,system,billing,SELECT,NO,NONE
+leo.marsh@quillmark.example,data-platform,system,compute,USE SCHEMA,NO,NONE
+leo.marsh@quillmark.example,data-platform,system,compute,SELECT,NO,NONE
+leo.marsh@quillmark.example,data-platform,system,lakeflow,USE SCHEMA,NO,NONE
+leo.marsh@quillmark.example,data-platform,system,lakeflow,SELECT,NO,NONE
