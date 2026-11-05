@@ -1,5 +1,4 @@
-warehouse.duckdb
-warehouse.duckdb.wal
+warehouse.duckdb*
 reports/*
 !reports/sent/
 logs/pipeline_runs.jsonl
