@@ -1,6 +1,6 @@
 # Hiring Signals metric definitions
 
-*Owner: Dana Whitfield (Product). Last edited 2026-05-12.*
+*Owner: Dana Whitfield (Product). Last edited 2026-10-26.*
 
 Everything on this page is decided except the one item under **Open question**.
 
@@ -37,14 +37,24 @@ For a company and a calendar quarter:
 
 ### AI role
 
-Any role that **involves AI**: building, deploying or operating AI/ML systems, or working with
-AI as a core part of the job (AI tools, AI-powered products). We decide from the role, not
-from the company.
+A role whose core work is **building, training, deploying or operating AI/ML systems**.
+"Operating" means owning a production ML system: deploying it, monitoring it and retraining it.
+We decide from the work the posting or order describes, not from the title alone.
+
+| Counts | Doesn't count |
+|---|---|
+| ML engineers and applied scientists who build and ship models | Analysts or developers who use AI assistants or Copilot |
+| Data scientists whose models are deployed | Data scientists who only do reporting and BI |
+| MLOps / ML platform engineers | Writing prompts for a vendor's chatbot |
+| Computer-vision engineers who train vision models | Machine-vision setup with rule-based tools and no trained models |
+| A data engineer who owns an ML scoring job that runs in production | A data engineer who maintains feature tables but doesn't own models |
+| An embedded engineer who owns on-device ML models | Selling, configuring or demoing AI-powered products |
+| Building ML document classifiers or bots | Rule-based robotic process automation ("intelligent automation" with no ML) |
 
 ## Peer comparison
 
-- **Peer group**: 12 companies in industrial automation and controls, including the customer.
-  Product maintains the list.
+- **Peer group**: the 12 companies in `config/peers.yaml` (industrial automation and controls),
+  including the customer. Product maintains the list.
 - **Peer median**: the median AI share across the peer group for the period.
 - **Rank**: position within the peer group by AI share; 1 = highest.
 - **n_peers**: the number of peer companies with a share for the period, normally 12.
@@ -61,4 +71,5 @@ changes, the customer gets the new number with a note saying what changed.
 
 - **Do US temporary staffing orders count as hiring?** Wexmoor US orders with
   `ORDER_TYPE = Temp` are short-term placements. Temp-to-perm and perm orders count, and EU orders
-  count whatever their contract type. Product hasn't decided about US temp orders.
+  count whatever their contract type (decided when Wexmoor EU orders were added in June). Product
+  hasn't decided about US temp orders.

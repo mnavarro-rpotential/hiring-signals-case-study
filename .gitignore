@@ -2,6 +2,7 @@ warehouse.duckdb*
 reports/*
 !reports/sent/
 logs/pipeline_runs.jsonl
+release/
 .venv/
 __pycache__/
 .pytest_cache/
